@@ -2170,5 +2170,367 @@
    ]
   },
   "seconds_mean": 5.3
+ },
+ "qwen4-35b-a3b": {
+  "n": 66,
+  "ocr": {
+   "clean": {
+    "n": 12,
+    "cer_mean": 0.2843,
+    "cer_median": 0.1683,
+    "word_f1_mean": 0.58,
+    "word_precision_mean": 0.608,
+    "foreign": 0,
+    "truncated": 0,
+    "reversed_words": 152,
+    "reversed_numbers": 17,
+    "pages_with_reversed": 5
+   },
+   "scan": {
+    "n": 12,
+    "cer_mean": 0.2783,
+    "cer_median": 0.269,
+    "word_f1_mean": 0.649,
+    "word_precision_mean": 0.652,
+    "foreign": 1,
+    "truncated": 0,
+    "reversed_words": 4,
+    "reversed_numbers": 0,
+    "pages_with_reversed": 4
+   }
+  },
+  "qa": {
+   "all": {
+    "correct": 37,
+    "n": 42
+   },
+   "num": {
+    "correct": 21,
+    "n": 22
+   },
+   "id": {
+    "correct": 8,
+    "n": 8
+   },
+   "text": {
+    "correct": 6,
+    "n": 9
+   },
+   "date": {
+    "correct": 2,
+    "n": 3
+   }
+  },
+  "per_doc": {
+   "invoice|clean": {
+    "cer": 0.0453,
+    "word_precision": 0.889,
+    "word_recall": 0.718,
+    "word_f1": 0.794,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 0,
+    "reversed_numbers": 0
+   },
+   "invoice|scan": {
+    "cer": 0.3319,
+    "word_precision": 0.519,
+    "word_recall": 0.526,
+    "word_f1": 0.522,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 1,
+    "reversed_numbers": 0
+   },
+   "invoice|qa": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "form|clean": {
+    "cer": 0.7857,
+    "word_precision": 0.185,
+    "word_recall": 0.185,
+    "word_f1": 0.185,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 45,
+    "reversed_numbers": 0
+   },
+   "form|scan": {
+    "cer": 0.5022,
+    "word_precision": 0.731,
+    "word_recall": 0.704,
+    "word_f1": 0.717,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 0,
+    "reversed_numbers": 0
+   },
+   "form|qa": [
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "letter|clean": {
+    "cer": 0.1642,
+    "word_precision": 0.672,
+    "word_recall": 0.647,
+    "word_f1": 0.659,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 0,
+    "reversed_numbers": 1
+   },
+   "letter|scan": {
+    "cer": 0.2786,
+    "word_precision": 0.545,
+    "word_recall": 0.541,
+    "word_f1": 0.543,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 0,
+    "reversed_numbers": 0
+   },
+   "letter|qa": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "statement|clean": {
+    "cer": 0.4811,
+    "word_precision": 0.49,
+    "word_recall": 0.485,
+    "word_f1": 0.487,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 1,
+    "reversed_numbers": 16
+   },
+   "statement|scan": {
+    "cer": 0.388,
+    "word_precision": 0.573,
+    "word_recall": 0.567,
+    "word_f1": 0.57,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 0,
+    "reversed_numbers": 0
+   },
+   "statement|qa": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "procedure|clean": {
+    "cer": 0.1849,
+    "word_precision": 0.727,
+    "word_recall": 0.684,
+    "word_f1": 0.705,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 0,
+    "reversed_numbers": 0
+   },
+   "procedure|scan": {
+    "cer": 0.2593,
+    "word_precision": 0.552,
+    "word_recall": 0.52,
+    "word_f1": 0.536,
+    "foreign": true,
+    "truncated": false,
+    "reversed_words": 0,
+    "reversed_numbers": 0
+   },
+   "procedure|qa": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "pricelist|clean": {
+    "cer": 0.0802,
+    "word_precision": 0.814,
+    "word_recall": 0.558,
+    "word_f1": 0.662,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 0,
+    "reversed_numbers": 0
+   },
+   "pricelist|scan": {
+    "cer": 0.0169,
+    "word_precision": 0.942,
+    "word_recall": 0.942,
+    "word_f1": 0.942,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 0,
+    "reversed_numbers": 0
+   },
+   "pricelist|qa": [
+    true,
+    true,
+    true
+   ],
+   "mixed|clean": {
+    "cer": 0.0404,
+    "word_precision": 0.977,
+    "word_recall": 0.977,
+    "word_f1": 0.977,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 0,
+    "reversed_numbers": 0
+   },
+   "mixed|scan": {
+    "cer": 0.0526,
+    "word_precision": 0.943,
+    "word_recall": 0.943,
+    "word_f1": 0.943,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 0,
+    "reversed_numbers": 0
+   },
+   "mixed|qa": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "niqqud|clean": {
+    "cer": 0.0,
+    "word_precision": 1.0,
+    "word_recall": 1.0,
+    "word_f1": 1.0,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 0,
+    "reversed_numbers": 0,
+    "cer_with_niqqud": 0.0843
+   },
+   "niqqud|scan": {
+    "cer": 0.2387,
+    "word_precision": 0.667,
+    "word_recall": 0.645,
+    "word_f1": 0.656,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 0,
+    "reversed_numbers": 0,
+    "cer_with_niqqud": 0.4291
+   },
+   "niqqud|qa": [
+    true,
+    true
+   ],
+   "article|clean": {
+    "cer": 0.6781,
+    "word_precision": 0.059,
+    "word_recall": 0.059,
+    "word_f1": 0.059,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 89,
+    "reversed_numbers": 0
+   },
+   "article|scan": {
+    "cer": 0.0687,
+    "word_precision": 0.817,
+    "word_recall": 0.824,
+    "word_f1": 0.82,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 1,
+    "reversed_numbers": 0
+   },
+   "article|qa": [
+    true,
+    true,
+    true
+   ],
+   "smallprint|clean": {
+    "cer": 0.1554,
+    "word_precision": 0.659,
+    "word_recall": 0.632,
+    "word_f1": 0.645,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 0,
+    "reversed_numbers": 0
+   },
+   "smallprint|scan": {
+    "cer": 0.709,
+    "word_precision": 0.229,
+    "word_recall": 0.222,
+    "word_f1": 0.226,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 1,
+    "reversed_numbers": 0
+   },
+   "smallprint|qa": [
+    true,
+    true,
+    true
+   ],
+   "receipt|clean": {
+    "cer": 0.6233,
+    "word_precision": 0.189,
+    "word_recall": 0.121,
+    "word_f1": 0.147,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 17,
+    "reversed_numbers": 0
+   },
+   "receipt|scan": {
+    "cer": 0.0,
+    "word_precision": 1.0,
+    "word_recall": 1.0,
+    "word_f1": 1.0,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 0,
+    "reversed_numbers": 0
+   },
+   "receipt|qa": [
+    true,
+    true,
+    true
+   ],
+   "note|clean": {
+    "cer": 0.1724,
+    "word_precision": 0.636,
+    "word_recall": 0.636,
+    "word_f1": 0.636,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 0,
+    "reversed_numbers": 0
+   },
+   "note|scan": {
+    "cer": 0.4943,
+    "word_precision": 0.306,
+    "word_recall": 0.333,
+    "word_f1": 0.319,
+    "foreign": false,
+    "truncated": false,
+    "reversed_words": 1,
+    "reversed_numbers": 0
+   },
+   "note|qa": [
+    true,
+    true
+   ]
+  },
+  "seconds_mean": 2.8
  }
 }

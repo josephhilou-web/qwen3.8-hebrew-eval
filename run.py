@@ -10,6 +10,8 @@ Modes (think / nothink use the model maker's own recommended sampling, chosen wi
   tuned    enable_thinking=False, the same for every model: temp 0.3, top_p 0.95, top_k 20, min_p 0.05, presence 0,
            plus the Hebrew system prompt in system_he.txt (settings that cut Hebrew errors in earlier tests)
 think and nothink have no system prompt: they measure the models out of the box.
+  plain    enable_thinking=False, greedy (temperature 0), no system prompt: for the knowledge questions, where the
+           Hebrew system prompt turned out to change Qwen4's facts (added 2026-12-04)
 
 Backends:
   mlx     local MLX model through mlx_lm's BatchGenerator (groups of --batch prompts, no slot refill:
@@ -33,6 +35,7 @@ MODES = {
     "think": dict(temp=1.0, top_p=0.95, top_k=20, min_p=0.0, presence=0.0,
                   kwargs={"enable_thinking": True, "reasoning_effort": "medium"}),
     "nothink": dict(temp=0.7, top_p=0.80, top_k=20, min_p=0.0, presence=1.5, kwargs={"enable_thinking": False}),
+    "plain": dict(temp=0.0, top_p=1.0, top_k=0, min_p=0.0, presence=0.0, kwargs={"enable_thinking": False}),
     "tuned": dict(temp=0.3, top_p=0.95, top_k=20, min_p=0.05, presence=0.0, kwargs={"enable_thinking": False},
                   system=(Path(__file__).parent / "system_he.txt").read_text(encoding="utf-8").strip()),
 }
@@ -181,8 +184,15 @@ def main():
     ap.add_argument("--max-tokens", type=int, default=16000)
     ap.add_argument("--batch", type=int, default=8)
     ap.add_argument("--parallel", type=int, default=4)
+    ap.add_argument("--effort", default="medium",
+                    help="reasoning_effort in think mode; Qwen4's template accepts only off/low/high/xhigh (use high)")
+    ap.add_argument("--system-file", default="", help="use this file as the tuned-mode system prompt instead of system_he.txt")
     a = ap.parse_args()
     m = dict(MODES[a.mode])
+    if a.system_file:
+        m["system"] = Path(a.system_file).read_text(encoding="utf-8").strip()
+    if a.mode == "think":
+        m["kwargs"] = {**m["kwargs"], "reasoning_effort": a.effort}
     if a.sampling == "gemma" and a.mode != "tuned":
         m.update(GEMMA)
 

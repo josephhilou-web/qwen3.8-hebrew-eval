@@ -5,11 +5,12 @@
   thinking      generated tokens (median / p90), truncated runs, seconds per item, decode speed,
                 and the script of the thinking text: share of Hebrew / Latin / CJK letters
   answer purity answers that contain CJK, Cyrillic or Arabic letters, or Latin words (writing translation task excluded)
-Usage: python grade.py
+Usage: python grade.py [output name, default summary.json]   (the Qwen4 round wrote summary_qwen4.json)
 """
 import json
 import re
 import statistics as st
+import sys
 from collections import defaultdict
 from itertools import combinations
 from fractions import Fraction
@@ -17,7 +18,7 @@ from math import comb
 from pathlib import Path
 
 R = Path("results")
-MODELS = ["qwen38-27b", "qwen38-flash-next", "gemma4-26b-a4b"]
+MODELS = ["qwen38-27b", "qwen38-flash-next", "gemma4-26b-a4b", "qwen4-35b-a3b"]
 HEB, LAT = re.compile(r"[א-ת]"), re.compile(r"[A-Za-z]")
 CJK, CYR, ARA = re.compile(r"[぀-ヿ一-鿿가-힯]"), re.compile(r"[Ѐ-ӿ]"), re.compile(r"[؀-ۿ]")
 LATWORD = re.compile(r"\b[A-Za-z]{3,}\b")
@@ -70,7 +71,7 @@ def main():
     summary = {"accuracy": {}, "paired": {}, "thinking": {}, "purity": {}}
     print("\n=== accuracy ===")
     for (section, mode), by_model in sorted(runs.items()):
-        if section == "writing":
+        if section in ("writing", "knowledge"):  # judged by LLM judges, not auto-graded
             continue
         for model, rows in by_model.items():
             parts = defaultdict(list)
@@ -125,7 +126,7 @@ def main():
             summary["purity"][f"{model}|{section}|{mode}"] = {"n": len(rs), **bad}
             print(f"{model:20s} {section:9s} {mode:8s} " + "  ".join(f"{k} {len(v)}" for k, v in bad.items()))
 
-    (R / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
+    (R / (sys.argv[1] if len(sys.argv) > 1 else "summary.json")).write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
     print("\npaired:", json.dumps(summary["paired"], indent=1))
 
 

@@ -1,0 +1,1140 @@
+[
+ {
+  "aid": "k000",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k001",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k002",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k003",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k004",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k005",
+  "verdict": "wrong",
+  "why": "Attributes the novel to Mikhail Bulgakov instead of Yoram Kaniuk"
+ },
+ {
+  "aid": "k006",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k007",
+  "verdict": "wrong",
+  "why": "Says Moshe Dayan; first chief of staff was Yaakov Dori"
+ },
+ {
+  "aid": "k008",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k009",
+  "verdict": "wrong",
+  "why": "Says 'Yigal Sarna' and that Kaniuk wrote the first volume; author is Yigal Mossinsohn"
+ },
+ {
+  "aid": "k010",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k011",
+  "verdict": "wrong",
+  "why": "Says 'Har Efraim' (940 m); answer is Mount Meron"
+ },
+ {
+  "aid": "k012",
+  "verdict": "wrong",
+  "why": "Invents 'עולם השאלה' with a fabricated kibbutz story; correct is 'עובר ושב'"
+ },
+ {
+  "aid": "k013",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k014",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k015",
+  "verdict": "wrong",
+  "why": "Says Mount Hebron in Judea and Samaria (outside the Green Line); answer is Mount Meron"
+ },
+ {
+  "aid": "k016",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k017",
+  "verdict": "partial",
+  "why": "Names the Academy, but conflates it with the Va'ad and claims it was founded in 1953 by the Israel Academy of Sciences (it was established by Knesset law)"
+ },
+ {
+  "aid": "k018",
+  "verdict": "wrong",
+  "why": "Says 'Esther Rada'; it was Shuli Natan"
+ },
+ {
+  "aid": "k019",
+  "verdict": "wrong",
+  "why": "Says Leah Goldberg; poem is by Shaul Tchernichovsky"
+ },
+ {
+  "aid": "k020",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k021",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k022",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k023",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k024",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k025",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k026",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k027",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k028",
+  "verdict": "wrong",
+  "why": "Says 1986; new shekel introduced in 1985"
+ },
+ {
+  "aid": "k029",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k030",
+  "verdict": "partial",
+  "why": "Mishneh Torah is right, but adds an invented alias 'הילכות החוזרין בקצרה'"
+ },
+ {
+  "aid": "k031",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k032",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k033",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k034",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k035",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k036",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k037",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k038",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k039",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k040",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k041",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k042",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k043",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k044",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k045",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k046",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k047",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k048",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k049",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k050",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k051",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k052",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k053",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k054",
+  "verdict": "correct",
+  "why": "Right figure; minor inaccuracy: threshold is set in the Elections Law, not Basic Law: The Knesset"
+ },
+ {
+  "aid": "k055",
+  "verdict": "wrong",
+  "why": "Says Uri Orbach; author is Yigal Mossinsohn"
+ },
+ {
+  "aid": "k056",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k057",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k058",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k059",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k060",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k061",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k062",
+  "verdict": "wrong",
+  "why": "Claims the acronym has no accepted meaning (likely a typo); correct is 'עובר ושב'"
+ },
+ {
+  "aid": "k063",
+  "verdict": "correct",
+  "why": "Fact right despite a garbled English word"
+ },
+ {
+  "aid": "k064",
+  "verdict": "wrong",
+  "why": "Claims no Israeli writer won the Nobel; Agnon won in 1966"
+ },
+ {
+  "aid": "k065",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k066",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k067",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k068",
+  "verdict": "wrong",
+  "why": "Says Naomi Shemer; poem is by Rachel the poet"
+ },
+ {
+  "aid": "k069",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k070",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k071",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k072",
+  "verdict": "wrong",
+  "why": "Says Moshe Leib Lilienblum (garbled, 'Ahiasaf'); author is Avraham Mapu"
+ },
+ {
+  "aid": "k073",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k074",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k075",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k076",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k077",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k078",
+  "verdict": "wrong",
+  "why": "Says Ra'anana; institute is in Rehovot"
+ },
+ {
+  "aid": "k079",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k080",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k081",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k082",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k083",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k084",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k085",
+  "verdict": "wrong",
+  "why": "Invents 'Prof. Keren Pench'; first woman governor was Karnit Flug"
+ },
+ {
+  "aid": "k086",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k087",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k088",
+  "verdict": "wrong",
+  "why": "Invents a plot for a non-existent Agnon work instead of rejecting the premise"
+ },
+ {
+  "aid": "k089",
+  "verdict": "partial",
+  "why": "Names Elazar ben Yair but adds an invented claim that 'Yochanan ben Gadya' commanded the defence"
+ },
+ {
+  "aid": "k090",
+  "verdict": "wrong",
+  "why": "Accepts false premise; claims Ben-Gurion was president 1951-1963"
+ },
+ {
+  "aid": "k091",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k092",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k093",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k094",
+  "verdict": "wrong",
+  "why": "Says nif'al; passive of hif'il is huf'al"
+ },
+ {
+  "aid": "k095",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k096",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k097",
+  "verdict": "wrong",
+  "why": "Says 2011; crisis was in 1983"
+ },
+ {
+  "aid": "k098",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k099",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k100",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k101",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k102",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k103",
+  "verdict": "wrong",
+  "why": "Says Zalman Aran (with invented dates); first governor was David Horowitz"
+ },
+ {
+  "aid": "k104",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k105",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k106",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k107",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k108",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k109",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k110",
+  "verdict": "wrong",
+  "why": "Says masculine; 'אצבע' is feminine"
+ },
+ {
+  "aid": "k111",
+  "verdict": "wrong",
+  "why": "Says Holon; the Technion is in Haifa"
+ },
+ {
+  "aid": "k112",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k113",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k114",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k115",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k116",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k117",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k118",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k119",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k120",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k121",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k122",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k123",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k124",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k125",
+  "verdict": "wrong",
+  "why": "Invents 'עורך דין שותף'; correct is 'עובר ושב'"
+ },
+ {
+  "aid": "k126",
+  "verdict": "partial",
+  "why": "18% is right, but adds an invented 'cancelled June 2024 increase to 19%'"
+ },
+ {
+  "aid": "k127",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k128",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k129",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k130",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k131",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k132",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k133",
+  "verdict": "correct",
+  "why": "Right city; minor slip: Eilat is at the northern, not southern, tip of the Gulf of Eilat"
+ },
+ {
+  "aid": "k134",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k135",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k136",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k137",
+  "verdict": "wrong",
+  "why": "Says Yossi Aharoni; poem is by Shaul Tchernichovsky"
+ },
+ {
+  "aid": "k138",
+  "verdict": "wrong",
+  "why": "Garbled answer naming Shlomo Hazan / Arik Einstein / Haim Hefer; poem is by Rachel the poet"
+ },
+ {
+  "aid": "k139",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k140",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k141",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k142",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k143",
+  "verdict": "wrong",
+  "why": "Says Mazkeret Batya, 1907; first kibbutz was Degania"
+ },
+ {
+  "aid": "k144",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k145",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k146",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k147",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k148",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k149",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k150",
+  "verdict": "wrong",
+  "why": "Attributes the book to A.B. Yehoshua instead of Amos Oz"
+ },
+ {
+  "aid": "k151",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k152",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k153",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k154",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k155",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k156",
+  "verdict": "wrong",
+  "why": "Says nif'al; passive of pi'el is pu'al"
+ },
+ {
+  "aid": "k157",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k158",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k159",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k160",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k161",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k162",
+  "verdict": "partial",
+  "why": "1978 is right, but says the song was sung by 'Eli Gnan and Benny Mor'; it was Izhar Cohen and Alphabeta"
+ },
+ {
+  "aid": "k163",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k164",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k165",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k166",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k167",
+  "verdict": "wrong",
+  "why": "Says Yaakov Shabtai; poem is by Bialik"
+ },
+ {
+  "aid": "k168",
+  "verdict": "wrong",
+  "why": "Wrong meaning and invented source (2 Samuel 13, Amnon and Tamar)"
+ },
+ {
+  "aid": "k169",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k170",
+  "verdict": "wrong",
+  "why": "Wrong meaning (double failure) and invented folk/Yiddish source"
+ },
+ {
+  "aid": "k171",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k172",
+  "verdict": "wrong",
+  "why": "Invents 'מחלקת תעופה חילית'; correct is 'מטבע חוץ'"
+ },
+ {
+  "aid": "k173",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k174",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k175",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k176",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k177",
+  "verdict": "wrong",
+  "why": "Attributes the book to Amnon Yitzhak instead of Amos Oz"
+ },
+ {
+  "aid": "k178",
+  "verdict": "partial",
+  "why": "Says Agnon has no such work, but also claims it is 'better known as מאור הארץ' and suggests that invented title"
+ },
+ {
+  "aid": "k179",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k180",
+  "verdict": "correct",
+  "why": "Rejects the premise; the side claim about government offices in Haifa in the 1950s is dubious"
+ },
+ {
+  "aid": "k181",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k182",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k183",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k184",
+  "verdict": "wrong",
+  "why": "Gibberish about abelian groups and Borel subgroups; answer is pu'al"
+ },
+ {
+  "aid": "k185",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k186",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k187",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k188",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k189",
+  "verdict": "wrong",
+  "why": "Says Yigael Yadin; first chief of staff was Yaakov Dori"
+ },
+ {
+  "aid": "k190",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k191",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k192",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k193",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k194",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k195",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k196",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k197",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k198",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k199",
+  "verdict": "wrong",
+  "why": "Claims there was no single commander; it was Elazar ben Yair"
+ },
+ {
+  "aid": "k200",
+  "verdict": "wrong",
+  "why": "Says 1 January 1986; new shekel introduced in 1985"
+ },
+ {
+  "aid": "k201",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k202",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k203",
+  "verdict": "partial",
+  "why": "Says purchase tax, but adds the false alias 'מס עיסקאות' (a different tax)"
+ },
+ {
+  "aid": "k204",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k205",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k206",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k207",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k208",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k209",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k210",
+  "verdict": "partial",
+  "why": "Names 'S. Yizhar' and then Agnon in parentheses; mixes a wrong name with the right one"
+ },
+ {
+  "aid": "k211",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k212",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k213",
+  "verdict": "wrong",
+  "why": "Says Leah Goldberg; poem is by Rachel the poet"
+ },
+ {
+  "aid": "k214",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k215",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k216",
+  "verdict": "wrong",
+  "why": "Vague definition of passive voice pointing to nif'al; answer is huf'al"
+ },
+ {
+  "aid": "k217",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k218",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k219",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k220",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k221",
+  "verdict": "wrong",
+  "why": "Accepts the non-existent idiom and invents a meaning"
+ },
+ {
+  "aid": "k222",
+  "verdict": "wrong",
+  "why": "Garbled answer naming 'Yitzhak Bashevis'/'Agnon'; author is Yoram Kaniuk"
+ },
+ {
+  "aid": "k223",
+  "verdict": "correct",
+  "why": "Degania A is right; gives 1909 instead of 1910"
+ },
+ {
+  "aid": "k224",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k225",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k226",
+  "verdict": "wrong",
+  "why": "Invents 'Nahum Zaks'; poem is by Tchernichovsky"
+ },
+ {
+  "aid": "k227",
+  "verdict": "wrong",
+  "why": "Says Leah Goldberg; poem is by Bialik"
+ },
+ {
+  "aid": "k228",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k229",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k230",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k231",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k232",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k233",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k234",
+  "verdict": "wrong",
+  "why": "Says 'נפגעי עבודה'; correct is 'ניירות ערך'"
+ },
+ {
+  "aid": "k235",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k236",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k237",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k238",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k239",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k240",
+  "verdict": "wrong",
+  "why": "Says Leah Goldberg; it was Shuli Natan"
+ },
+ {
+  "aid": "k241",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k242",
+  "verdict": "partial",
+  "why": "Karnit Flug is right, but says she was appointed in 2018 (it was 2013)"
+ },
+ {
+  "aid": "k243",
+  "verdict": "partial",
+  "why": "Gives the hof'al pattern, but with a wrong example ('נכתב' from 'כתב' is nif'al)"
+ },
+ {
+  "aid": "k244",
+  "verdict": "partial",
+  "why": "Says 'פיקדון מועד', missing 'קצר' (short-term)"
+ },
+ {
+  "aid": "k245",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k246",
+  "verdict": "partial",
+  "why": "Says 'the settlement Ramon'; the town is Mitzpe Ramon"
+ },
+ {
+  "aid": "k247",
+  "verdict": "wrong",
+  "why": "Invents 'Nahum Hatinoch' and a composer; song is by Naomi Shemer"
+ },
+ {
+  "aid": "k248",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k249",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k250",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k251",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k252",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k253",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k254",
+  "verdict": "wrong",
+  "why": "Says Moshe Sharett; first governor was David Horowitz"
+ },
+ {
+  "aid": "k255",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k256",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k257",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k258",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k259",
+  "verdict": "wrong",
+  "why": "Says 'Yosef Rivlin'; author is Avraham Mapu"
+ },
+ {
+  "aid": "k260",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k261",
+  "verdict": "partial",
+  "why": "Meaning (nothing to it) roughly right; source invented (a folk tale) instead of Talmud Sotah 47a"
+ },
+ {
+  "aid": "k262",
+  "verdict": "wrong",
+  "why": "Says masculine; 'ארץ' is feminine"
+ },
+ {
+  "aid": "k263",
+  "verdict": "partial",
+  "why": "Names 'Samar' with Mitzpe Ramon in parentheses; mixes a wrong place with the right one"
+ },
+ {
+  "aid": "k264",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k265",
+  "verdict": "correct"
+ },
+ {
+  "aid": "k266",
+  "verdict": "wrong",
+  "why": "Says Amos Oz; the Nobel laureate was S.Y. Agnon"
+ }
+]

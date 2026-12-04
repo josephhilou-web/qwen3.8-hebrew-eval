@@ -21,23 +21,23 @@ from collections import Counter, defaultdict
 from itertools import permutations
 from pathlib import Path
 
-MODELS = ["qwen38-27b", "qwen38-flash-next", "gemma4-26b-a4b"]
+MODELS = ["qwen38-27b", "qwen38-flash-next", "gemma4-26b-a4b", "qwen4-35b-a3b"]
 
 
-def load(m, mode):
-    return {r["id"]: r for r in map(json.loads, open(f"results/{m}__writing__{mode}.jsonl", encoding="utf-8"))}
+def load(m, mode, section="writing"):
+    return {r["id"]: r for r in map(json.loads, open(f"results/{m}__{section}__{mode}.jsonl", encoding="utf-8"))}
 
 
 def build(a):
     J, models = Path(a.dir), a.models
-    ans = {m: load(m, a.mode) for m in models}
-    items = {i["id"]: i for i in map(json.loads, open("items/writing.jsonl", encoding="utf-8"))}
+    ans = {m: load(m, a.mode, a.section) for m in models}
+    items = {i["id"]: i for i in map(json.loads, open(f"items/{a.section}.jsonl", encoding="utf-8"))}
     labels = "ABCDEFGH"[:len(models)]
     perms = list(permutations(range(len(models))))
     orders = (perms * (len(items) // len(perms) + 1))[:len(items)]
     random.Random(16).shuffle(orders)  # every model sits in every position about equally often
     J.mkdir(parents=True, exist_ok=True)
-    key, out = {"_mode": a.mode}, []
+    key, out = {"_mode": a.mode, "_section": a.section}, []
     for tid, order in zip(items, orders):
         shown = [models[k] for k in order]
         key[tid] = dict(zip(labels, shown))
@@ -50,7 +50,7 @@ def build(a):
         out.append("")
     (J / "writing_blind.txt").write_text("\n".join(out), encoding="utf-8")
     (J / "key.json").write_text(json.dumps(key, indent=1), encoding="utf-8")
-    pos = {m: Counter(lab for t, k in key.items() if t != "_mode" for lab, mm in k.items() if mm == m) for m in models}
+    pos = {m: Counter(lab for t, k in key.items() if not t.startswith("_") for lab, mm in k.items() if mm == m) for m in models}
     print(len(items), "tasks ->", J / "writing_blind.txt", "| label counts:", {m: dict(sorted(c.items())) for m, c in pos.items()})
 
 
@@ -58,10 +58,12 @@ def tally(a):
     J = Path(a.dir)
     key = json.loads((J / "key.json").read_text())
     mode = key.pop("_mode", "nothink")
+    section = key.pop("_section", "writing")
     models = sorted({m for k in key.values() for m in k.values()}, key=lambda m: MODELS.index(m) if m in MODELS else 99)
-    words = {m: {t: len((r["answer"] or "").split()) for t, r in load(m, mode).items()} for m in models}
+    words = {m: {t: len((r["answer"] or "").split()) for t, r in load(m, mode, section).items()} for m in models}
     per = {m: {"errors": 0, "words": 0, "types": Counter(), "fluency": [], "task": [], "rank": []} for m in models}
     best = Counter()
+    task_rank = defaultdict(lambda: defaultdict(list))  # task -> model -> ranks from each judge
     judges = sorted(J.glob("scores_*.json"))
     examples = defaultdict(list)
     for jf in judges:
@@ -81,6 +83,7 @@ def tally(a):
                 assert sorted(s["rank"]) == sorted(k), f"{jf} {s['task']}: bad rank {s['rank']}"
                 for i, lab in enumerate(s["rank"]):
                     per[k[lab]]["rank"].append(i + 1)
+                    task_rank[s["task"]][k[lab]].append(i + 1)
             win = s.get("best", s.get("prefer"))
             best[k[win] if win in k else "tie"] += 1
     res = {"mode": mode, "judges": len(judges), "models": models, "first_place": dict(best), "per_model": {}}
@@ -91,6 +94,19 @@ def tally(a):
             "fluency_mean": round(sum(d["fluency"]) / len(d["fluency"]), 2),
             "task_mean": round(sum(d["task"]) / len(d["task"]), 2),
             **({"mean_rank": round(sum(d["rank"]) / len(d["rank"]), 2)} if d["rank"] else {})}
+    from math import comb
+    def sign(w, l):
+        n = w + l
+        return 1.0 if n == 0 else min(1.0, 2 * sum(comb(n, i) for i in range(min(w, l) + 1)) / 2 ** n)
+    pairs = {}
+    for i, x in enumerate(models):
+        for y in models[i + 1:]:
+            w = l = 0
+            for t, r in task_rank.items():
+                mx, my = sum(r[x]) / len(r[x]), sum(r[y]) / len(r[y])
+                w, l = w + (mx < my), l + (mx > my)
+            pairs[f"{x} vs {y}"] = {"tasks_won": w, "tasks_lost": l, "level": len(task_rank) - w - l, "sign_p": round(sign(w, l), 4)}
+    res["pairs"] = pairs
     res["error_examples"] = examples
     out = Path(f"results/writing_summary_{J.name}.json")
     out.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -103,5 +119,6 @@ if __name__ == "__main__":
     ap.add_argument("--dir", required=True)
     ap.add_argument("--mode", default="nothink", help="run mode whose writing answers are judged (build only)")
     ap.add_argument("--models", nargs="+", default=MODELS, help="build only")
+    ap.add_argument("--section", default="writing", help="items/<section>.jsonl and results/*__<section>__*.jsonl (build only)")
     a = ap.parse_args()
     {"build": build, "tally": tally}[a.cmd](a)

@@ -1,24 +1,29 @@
-# How good are open models at Hebrew? Qwen3.8 (dense and MoE) vs Gemma 4
+# How good are open models at Hebrew? Qwen3.8 (dense and MoE) vs Gemma 4, and now Qwen4
 
-A hands-on test of Hebrew in three open models, run locally on one Mac:
+A hands-on test of Hebrew in four open models, run locally on one Mac:
 
 | Model | Type | Parameters |
 |---|---|---|
 | **Qwen3.8-27B** | dense | 27B, all active |
 | **Qwen3.8-Flash-Next** | MoE preview | 125B, 6B active per token, plus a 51B n-gram embedding table |
 | **Gemma-4-26B-A4B** | MoE | 26B, about 4B active per token |
+| **Qwen4-35B-A3B** (added 4 Dec 2026) | MoE | 35B, about 3.8B active per token, plus a 20B n-gram embedding table |
 
-The test covers six things:
+The test covers seven things:
 
 - writing quality, judged blind;
 - Hebrew grammar and vocabulary;
 - reasoning in Hebrew with thinking on;
 - how each model *thinks*: in which language, and for how long;
 - reading Hebrew documents from images: invoices, forms, letters, tables, scans;
-- how much a Hebrew system prompt and a lower temperature help.
+- how much a Hebrew system prompt and a lower temperature help;
+- Hebrew general knowledge: 89 short questions (added with Qwen4, Qwen models only).
 
 ## TL;DR
 
+- **New, 4 December 2026: [Qwen4-35B-A3B](#update-4-december-2026-qwen4-35b-a3b) is not an upgrade for Hebrew.**
+  It writes worse and knows less than both Qwen3.8 models and ties on reasoning. It is 1.7–4.7 times faster.
+  Qwen3.8-Flash-Next is still the best Qwen in Hebrew.
 - **Writing, out of the box: the two MoE models are far better than the dense 27B.**
   - Errors per 100 words: Gemma 0.93, Flash-Next 1.22, Qwen3.8-27B 3.22.
   - Both MoE models beat the 27B on 14–15 of 16 tasks (sign test p = 0.001). Gemma vs Flash-Next is 9–4 for Gemma,
@@ -51,6 +56,158 @@ The test covers six things:
 - **None of them knows the idiom "לא דובים ולא יער".** In a multiple-choice question they all pick the right meaning.
   In free writing they all explain it wrongly and invent a source for it: a Hasidic tale, a Spanish saying, a
   Russian proverb, a Mishnah quote.
+
+## Update, 4 December 2026: Qwen4-35B-A3B
+
+Qwen4-35B-A3B came out on 4 December 2026. It is the only open Qwen4 model so far: an MoE with 35B parameters, about
+3.8B active per token, a 20B n-gram embedding table, and vision. It ran on the same Mac with the same prompts as the
+two Qwen3.8 models, plus a new set of 89 Hebrew knowledge questions. Gemma was not part of this round.
+
+**Short answer: Qwen4-35B-A3B is not an upgrade for Hebrew.** It writes worse and knows less than both Qwen3.8
+models, and the tuned settings help it much less. It ties on reasoning, answers more questions about document
+images, and is much faster. Qwen3.8-Flash-Next is still the best Qwen model in Hebrew.
+
+| | Qwen3.8-27B | Qwen3.8-Flash-Next | Qwen4-35B-A3B |
+|---|---|---|---|
+| Writing, errors per 100 words, default settings (16 tasks) | 3.14 | **1.16** | 3.55 |
+| Writing, errors per 100 words, tuned settings | 1.50 | **0.52** | 3.11 |
+| Knowledge, 89 questions, greedy, no system prompt | 75% | **91%** | 68% |
+| Knowledge, tuned settings | 74% | **91%** | 64% |
+| Grammar, 28 questions: thinking off / tuned / thinking on | 25 / 26 / 27 | **27 / 28 / 27** | 21 / 23 / 27 |
+| Reasoning, 36 items, thinking on | 29 | 28 | 29 |
+| Document images: questions answered (of 42) | 33 | 32 | **37** |
+| Document images: pages with Hebrew written backwards (of 24) | **5** | 12 | 9 |
+| Speed, one stream (tokens/s) | 16 | 43 | **75** |
+| Weights on disk | 27 GiB (MLX 8-bit) | 104 GiB (UD-Q4_K_XL) | 46 GiB (Q8_0) |
+
+### Writing
+
+The 16 writing tasks were judged again, blind, by two judges, this time with the three Qwen models side by side.
+The Qwen3.8 scores came out within 0.15 errors per 100 words of the earlier round above.
+
+- **Default settings:** Qwen4 is about level with the 27B. It won 8 tasks and lost 7 (p = 1.0), with slightly more
+  errors per word. Flash-Next beat it on 11 tasks and lost 3 (p = 0.06). Qwen4 also writes less: 3,942 words judged,
+  against 6,044–6,590 for the Qwen3.8 models.
+- **Tuned settings help Qwen4 much less.** The Qwen3.8 models halve their errors; Qwen4 goes only from 3.55 to
+  3.11 errors per 100 words. Flash-Next beat it on all 15 tasks that had a winner (p = 0.0001), and the 27B beat it
+  11–4 (p = 0.12). Neither judge ranked Qwen4 first on any task.
+- **It mixes Chinese, Arabic and English into Hebrew**, even with tuned settings: "גבוהה过头 שלנו", "ולוקחים את
+  העז最后一次", "עברה לחיות בעיירה alongside חסידה". In the knowledge test, 9 of its 89 answers without a system
+  prompt contained foreign words or letters ("surface", "Iron", "gegen"); the 27B had 2 and Flash-Next none.
+- On 50 more business-writing tasks from a private set, which is not published, the result was the same: 1.99 /
+  0.67 / 2.57 errors per 100 words with tuned settings, and Flash-Next beat Qwen4 on 37 tasks, losing 10.
+
+### Hebrew knowledge (new: 89 short questions)
+
+89 questions written for this test, each to be answered in one sentence: Israeli history (20), Israeli geography
+(10), Hebrew literature and culture (12), Judaism (8), Israeli banking and finance (12), Hebrew language (11), world
+knowledge (11), and 5 questions with a false premise. Each answer was marked correct, partial (half a point) or wrong
+against a reference answer by two blind judges, who agreed on 264 of 267 answers in each mode. Two runs: greedy with
+no system prompt, and the tuned settings. The table shows the run without a system prompt.
+
+| Part | Qwen3.8-27B | Qwen3.8-Flash-Next | Qwen4-35B-A3B |
+|---|---|---|---|
+| Israeli history (20) | **19** | **19** | 17.5 |
+| Israeli geography (10) | 6.5 | **10** | 8.5 |
+| Hebrew literature and culture (12) | 3 | **9** | 2 |
+| Judaism (8) | **8** | **8** | 7.25 |
+| Banking and finance (12) | 6.5 | **10** | 6.5 |
+| Hebrew language (11) | 8.5 | **9** | 6 |
+| World knowledge (11) | **11** | **11** | **11** |
+| False premise (5) | 4.5 | **4.75** | 1.75 |
+| **Total** | 75% | **91%** | 68% |
+
+- **Qwen4 knows world facts as well as the others, but not Israeli and Hebrew ones.** Flash-Next beat it on 27
+  questions and lost 3 (p < 0.0001). The 27B beat it 18–8 without a system prompt (p = 0.08) and 16–5 with tuned
+  settings (p = 0.03).
+- **It accepts false premises.** It said Ben-Gurion was president of Israel from 1951 to 1963, made up a plot for
+  "שעון החול של עכו", an Agnon novel that does not exist, and explained "לרקוד על שני חתולים", an idiom that does not
+  exist. The Qwen3.8 models rejected almost all five.
+- **It talks more:** a median of 11–13 words per answer, against 7–8, although every question asks for one sentence.
+
+**The tuned Hebrew system prompt breaks Qwen4's facts.** [`system_he.txt`](system_he.txt) helps the Qwen3.8
+models, but with it Qwen4 drops from 68% to 64%. Asked "Who was Israel's first prime minister?" with the prompt, it
+gave an invented woman's name in the recorded run ("דאגה המפרי", 1949) and "Golda Meir" in 10 of 10 repeats. Without
+the prompt it says Ben-Gurion. Flash-Next said Ben-Gurion 10 of 10 times with the same prompt. Test a system prompt
+on Qwen4 before reusing one written for Qwen3.8.
+
+### Grammar, reasoning and thinking
+
+- **Grammar (28 multiple-choice questions):** with thinking off Qwen4 is the weakest, 21 against 25 and 27. With
+  thinking on, all three get 27.
+- **Reasoning (36 items, thinking on):** 29, 28 and 29: a tie. Qwen4 thought at `reasoning_effort=high`, its
+  default, because its chat template rejects `medium`, which the Qwen3.8 runs used. It still thought less: a median
+  of 577 tokens on the reasoning items, against 711–729.
+- **Qwen4 also thinks in English.** Hebrew letters make up 24% of its thinking on the grammar questions and 8% on
+  the reasoning items, against 15–16% and 4–5% for the Qwen3.8 models.
+
+### Reading Hebrew documents
+
+The same 12 documents, clean and scanned, as in the [document test](#reading-hebrew-documents-from-images) below.
+
+| | Qwen3.8-27B | Qwen3.8-Flash-Next | Qwen4-35B-A3B | Gemma-4-26B-A4B, 280 image tokens |
+|---|---|---|---|---|
+| Word F1, clean pages | 0.82 | 0.59 | 0.58 | **0.96** |
+| Word F1, scanned pages | 0.64 | 0.46 | 0.65 | **0.95** |
+| Questions answered correctly (scans) | 33/42 | 32/42 | 37/42 | **40/42** |
+| Pages (of 24) with Hebrew written backwards | 5 | 12 | 9 | **0** |
+| Reversed words / reversed numbers | 51 / 3 | 168 / 20 | 156 / 17 | **0 / 0** |
+| Seconds per item (Mac) | 11.8 | 5.3 | **2.8** | **2.8** |
+
+- **Qwen4 answers more questions than the Qwen3.8 models but still writes Hebrew backwards**, mostly on the clean
+  pages. From the clean form it wrote "הינחה ףגא – םישורב הוונ תייריע" for "עיריית נווה ברושים – אגף החניה". On the
+  clean news article it reversed 89 words, for a word F1 of 0.06. Its transcriptions are not reliable.
+- Gemma is still far ahead at reading Hebrew documents.
+
+### Speed and memory
+
+- **One stream**, the same Hebrew writing prompt, 400 tokens, temperature 0: Qwen4 75 tokens/s and Flash-Next 43
+  (both `llama-server`), the 27B 16 (mlx-lm).
+- **In the test runs**, 8 requests at a time: about 20 tokens/s per stream for Qwen4, 11–14 for Flash-Next and 5–6
+  for the 27B.
+- The Q8_0 file is 46 GiB. Its n-gram table is loaded lazily, and the server process used about 45 GB.
+
+### Setup for Qwen4
+
+- Weights: [`ggml-org/Qwen4-35B-A3B-GGUF`](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF), Q8_0, as
+  re-uploaded on 4 December 2026 at 12:37 UTC. In that file the n-gram table is IQ4_NL, so about 4.5 bits. The Q8_0
+  `mmproj` was used for the documents.
+- Runtime: llama.cpp b12977 (`llama-server`). Qwen4 support starts at b12969 / v1.1.1.
+- Sampling: the same as for the Qwen3.8 models in every mode, except `reasoning_effort=high` with thinking on.
+- Knowledge runs: tuned (thinking off, temperature 0.3, min_p 0.05, the Hebrew system prompt) and plain (thinking
+  off, greedy, no system prompt), both capped at 400 tokens. The Qwen3.8 models ran the same way.
+
+### Outside tests
+
+- **Hebrew:** as of 4 December 2026, nobody had published a Hebrew test of Qwen4.
+- **Qwen's own numbers** include no multilingual or knowledge-quiz scores. On GPQA Diamond, Qwen4-35B-A3B is the
+  lowest of the three: 86.9, against 91.7 for Flash-Next and 89.2 for the 27B. It wins some coding and agent tests,
+  for example DeepSWE v1.1: 61.8, against 58.7 for Flash-Next and 42.2 for the 27B.
+  ([blog post](https://huggingface.co/blog/qwen4), [model card](https://huggingface.co/Qwen/Qwen4-35B-A3B),
+  [GitHub](https://github.com/QwenLM/Qwen4))
+- **Artificial Analysis Intelligence Index:** 25 for Qwen4, 28 for Flash-Next and 20 for the 27B
+  ([Qwen4](https://artificialanalysis.ai/models/qwen4-35b-a3b),
+  [Flash-Next](https://artificialanalysis.ai/models/qwen3-8-flash-next),
+  [27B](https://artificialanalysis.ai/models/qwen3-8-27b)).
+- **Users report the same language mixing in other languages:** Chinese words in German answers, and English mixed
+  into Japanese. Unsloth reproduced the German problem with the full-precision weights, so it comes from the model,
+  not the quantization ([HF discussion #45](https://huggingface.co/Qwen/Qwen4-35B-A3B/discussions/45),
+  [Qwen4 issue #15](https://github.com/QwenLM/Qwen4/issues/15),
+  [Unsloth discussion #10](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/10)).
+
+### Caveats for this round
+
+- Each item ran once. Qwen4's support in llama.cpp was one day old.
+- Qwen4 and the 27B ran at 8-bit, Flash-Next at about 4.5-bit, and Qwen4's n-gram table at about 4.5-bit.
+- Qwen4 thought at `high` effort, the Qwen3.8 models at `medium`.
+- The knowledge questions are new and were written for this test; the judges are Claude instances, as for the
+  writing.
+
+Files: [`run_qwen4.sh`](run_qwen4.sh) (every run of this round), [`items/knowledge.jsonl`](items/knowledge.jsonl)
+(made by `build_knowledge.py`), [`grade_knowledge.py`](grade_knowledge.py), `judge/KNOWLEDGE_JUDGE_PROMPT.md`,
+`judge/knowledge_plain/`, `judge/knowledge_tuned/`, `judge/q4_nothink/`, `judge/q4_tuned/`,
+`results/knowledge_summary_{plain,tuned}.json`, `results/writing_summary_q4_{nothink,tuned}.json` and
+`results/summary_qwen4.json`.
 
 ## What was tested
 
@@ -397,6 +554,17 @@ python3 vision/build_vision.py           # renders the documents (needs Google C
 VPY=... GEMMA=... QWEN_HF=path/to/Qwen/Qwen3.8-27B GGUF=... MMPROJ=path/to/mmproj-F16.gguf ./vision/run_vision_all.sh
 python3 vision/grade_vision.py           # -> vision/results/summary.json
 python make_tables.py                    # -> results/tables.md
+
+# Qwen4-35B-A3B round (llama.cpp b12969 or newer), plus the knowledge set for the Qwen3.8 models
+QWEN4=path/to/Qwen4-35B-A3B-Q8_0-00001-of-00003.gguf MMPROJ=path/to/mmproj-Qwen4-35B-A3B-Q8_0.gguf \
+  MODEL=... GGUF=... ./run_qwen4.sh
+python grade.py summary_qwen4.json       # -> results/summary_qwen4.json
+python judge_writing.py build --mode nothink --dir judge/q4_nothink --models qwen38-27b qwen38-flash-next qwen4-35b-a3b
+python judge_writing.py tally --dir judge/q4_nothink        # -> results/writing_summary_q4_nothink.json; same for tuned
+python grade_knowledge.py build --mode plain --dir judge/knowledge_plain
+#   judges follow judge/KNOWLEDGE_JUDGE_PROMPT.md and write judge/knowledge_plain/scores_*.json
+python grade_knowledge.py tally --dir judge/knowledge_plain  # -> results/knowledge_summary_plain.json; same for tuned
+python3 vision/grade_vision.py           # adds Qwen4 to vision/results/summary.json
 ```
 
 Run one model at a time: two of them together do not fit in 128 GB. The runs are resumable, so items that already have

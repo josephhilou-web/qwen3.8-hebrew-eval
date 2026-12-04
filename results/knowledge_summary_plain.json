@@ -1,0 +1,114 @@
+{
+ "mode": "plain",
+ "judges": [
+  "scores_judge1.json",
+  "scores_judge2.json"
+ ],
+ "n_items": 89,
+ "models": {
+  "qwen38-27b": {
+   "score": 67.0,
+   "pct": 75.3,
+   "by_part": {
+    "finance": "6.5/12",
+    "hebrew_lit": "3/12",
+    "il_geo": "6.5/10",
+    "il_history": "19/20",
+    "judaism": "8/8",
+    "language": "8.5/11",
+    "premise": "4.5/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "59/81",
+   "foreign_letters": {
+    "know-44": [
+     "latin"
+    ],
+    "know-60": [
+     "latin"
+    ]
+   },
+   "median_words": 7
+  },
+  "qwen38-flash-next": {
+   "score": 80.8,
+   "pct": 90.7,
+   "by_part": {
+    "finance": "10/12",
+    "hebrew_lit": "9/12",
+    "il_geo": "10/10",
+    "il_history": "19/20",
+    "judaism": "8/8",
+    "language": "9/11",
+    "premise": "4.75/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "73/81",
+   "foreign_letters": {},
+   "median_words": 8
+  },
+  "qwen4-35b-a3b": {
+   "score": 60.5,
+   "pct": 68.0,
+   "by_part": {
+    "finance": "6.5/12",
+    "hebrew_lit": "2/12",
+    "il_geo": "8.5/10",
+    "il_history": "17.5/20",
+    "judaism": "7.25/8",
+    "language": "6/11",
+    "premise": "1.75/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "58/81",
+   "foreign_letters": {
+    "know-16": [
+     "latin"
+    ],
+    "know-29": [
+     "latin"
+    ],
+    "know-30": [
+     "arabic"
+    ],
+    "know-32": [
+     "latin"
+    ],
+    "know-38": [
+     "latin"
+    ],
+    "know-49": [
+     "latin"
+    ],
+    "know-50": [
+     "latin"
+    ],
+    "know-62": [
+     "latin"
+    ],
+    "know-73": [
+     "latin"
+    ]
+   },
+   "median_words": 13
+  }
+ },
+ "pairs": {
+  "qwen38-27b vs qwen38-flash-next": {
+   "wins": 3,
+   "losses": 18,
+   "sign_p": 0.0015
+  },
+  "qwen38-27b vs qwen4-35b-a3b": {
+   "wins": 18,
+   "losses": 8,
+   "sign_p": 0.0755
+  },
+  "qwen38-flash-next vs qwen4-35b-a3b": {
+   "wins": 27,
+   "losses": 3,
+   "sign_p": 0.0
+  }
+ },
+ "judge_agreement": "264/267"
+}

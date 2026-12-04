@@ -1,0 +1,99 @@
+{
+ "mode": "tuned",
+ "judges": [
+  "scores_judge1.json",
+  "scores_judge2.json"
+ ],
+ "n_items": 89,
+ "models": {
+  "qwen38-27b": {
+   "score": 65.5,
+   "pct": 73.6,
+   "by_part": {
+    "finance": "6/12",
+    "hebrew_lit": "3/12",
+    "il_geo": "7/10",
+    "il_history": "19/20",
+    "judaism": "7/8",
+    "language": "8/11",
+    "premise": "4.5/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "58/81",
+   "foreign_letters": {
+    "know-87": [
+     "latin"
+    ]
+   },
+   "median_words": 7
+  },
+  "qwen38-flash-next": {
+   "score": 81.0,
+   "pct": 91.0,
+   "by_part": {
+    "finance": "9/12",
+    "hebrew_lit": "9/12",
+    "il_geo": "10/10",
+    "il_history": "20/20",
+    "judaism": "8/8",
+    "language": "9/11",
+    "premise": "5/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "72/81",
+   "foreign_letters": {},
+   "median_words": 7
+  },
+  "qwen4-35b-a3b": {
+   "score": 57.2,
+   "pct": 64.3,
+   "by_part": {
+    "finance": "6.5/12",
+    "hebrew_lit": "0.5/12",
+    "il_geo": "8/10",
+    "il_history": "15/20",
+    "judaism": "6.5/8",
+    "language": "7.75/11",
+    "premise": "2/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "54/81",
+   "foreign_letters": {
+    "know-12": [
+     "latin"
+    ],
+    "know-16": [
+     "arabic"
+    ],
+    "know-36": [
+     "latin"
+    ],
+    "know-49": [
+     "latin"
+    ],
+    "know-86": [
+     "latin"
+    ]
+   },
+   "median_words": 11
+  }
+ },
+ "pairs": {
+  "qwen38-27b vs qwen38-flash-next": {
+   "wins": 1,
+   "losses": 17,
+   "sign_p": 0.0001
+  },
+  "qwen38-27b vs qwen4-35b-a3b": {
+   "wins": 16,
+   "losses": 5,
+   "sign_p": 0.0266
+  },
+  "qwen38-flash-next vs qwen4-35b-a3b": {
+   "wins": 29,
+   "losses": 1,
+   "sign_p": 0.0
+  }
+ },
+ "judge_agreement": "264/267"
+}

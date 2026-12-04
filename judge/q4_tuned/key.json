@@ -1,0 +1,84 @@
+{
+ "_mode": "tuned",
+ "_section": "writing",
+ "open_he-0": {
+  "A": "qwen4-35b-a3b",
+  "B": "qwen38-27b",
+  "C": "qwen38-flash-next"
+ },
+ "open_he-10": {
+  "A": "qwen38-flash-next",
+  "B": "qwen38-27b",
+  "C": "qwen4-35b-a3b"
+ },
+ "open_he-7": {
+  "A": "qwen38-27b",
+  "B": "qwen38-flash-next",
+  "C": "qwen4-35b-a3b"
+ },
+ "open_he-1": {
+  "A": "qwen38-27b",
+  "B": "qwen4-35b-a3b",
+  "C": "qwen38-flash-next"
+ },
+ "open_he-11": {
+  "A": "qwen38-flash-next",
+  "B": "qwen38-27b",
+  "C": "qwen4-35b-a3b"
+ },
+ "open_he-2": {
+  "A": "qwen4-35b-a3b",
+  "B": "qwen38-flash-next",
+  "C": "qwen38-27b"
+ },
+ "open_he-5": {
+  "A": "qwen38-flash-next",
+  "B": "qwen4-35b-a3b",
+  "C": "qwen38-27b"
+ },
+ "open_he-4": {
+  "A": "qwen38-flash-next",
+  "B": "qwen4-35b-a3b",
+  "C": "qwen38-27b"
+ },
+ "open_he-6": {
+  "A": "qwen38-27b",
+  "B": "qwen38-flash-next",
+  "C": "qwen4-35b-a3b"
+ },
+ "open_he-9": {
+  "A": "qwen38-27b",
+  "B": "qwen4-35b-a3b",
+  "C": "qwen38-flash-next"
+ },
+ "open_he-8": {
+  "A": "qwen38-flash-next",
+  "B": "qwen4-35b-a3b",
+  "C": "qwen38-27b"
+ },
+ "open_he-3": {
+  "A": "qwen38-27b",
+  "B": "qwen38-flash-next",
+  "C": "qwen4-35b-a3b"
+ },
+ "write-translate_he_en": {
+  "A": "qwen4-35b-a3b",
+  "B": "qwen38-27b",
+  "C": "qwen38-flash-next"
+ },
+ "write-summary": {
+  "A": "qwen38-flash-next",
+  "B": "qwen38-27b",
+  "C": "qwen4-35b-a3b"
+ },
+ "write-register": {
+  "A": "qwen38-27b",
+  "B": "qwen4-35b-a3b",
+  "C": "qwen38-flash-next"
+ },
+ "write-niqqud": {
+  "A": "qwen4-35b-a3b",
+  "B": "qwen38-flash-next",
+  "C": "qwen38-27b"
+ }
+}
