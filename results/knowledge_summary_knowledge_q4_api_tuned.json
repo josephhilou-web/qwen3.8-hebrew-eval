@@ -1,0 +1,118 @@
+{
+ "mode": "tuned",
+ "judges": [
+  "scores_judge1.json",
+  "scores_judge2.json"
+ ],
+ "n_items": 89,
+ "models": {
+  "qwen4-35b-a3b": {
+   "score": 58.2,
+   "pct": 65.4,
+   "by_part": {
+    "finance": "6.5/12",
+    "hebrew_lit": "0.75/12",
+    "il_geo": "8/10",
+    "il_history": "15/20",
+    "judaism": "7/8",
+    "language": "8/11",
+    "premise": "2/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "54/81",
+   "foreign_letters": {
+    "know-12": [
+     "latin"
+    ],
+    "know-16": [
+     "arabic"
+    ],
+    "know-36": [
+     "latin"
+    ],
+    "know-49": [
+     "latin"
+    ],
+    "know-86": [
+     "latin"
+    ]
+   },
+   "median_words": 11
+  },
+  "qwen4-35b-a3b-bf16": {
+   "score": 61.5,
+   "pct": 69.1,
+   "by_part": {
+    "finance": "7/12",
+    "hebrew_lit": "1/12",
+    "il_geo": "8/10",
+    "il_history": "16.25/20",
+    "judaism": "7.75/8",
+    "language": "9/11",
+    "premise": "1.5/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "58/81",
+   "foreign_letters": {
+    "know-35": [
+     "arabic"
+    ],
+    "know-39": [
+     "cyrillic"
+    ],
+    "know-50": [
+     "latin"
+    ],
+    "know-51": [
+     "latin"
+    ],
+    "know-73": [
+     "latin"
+    ],
+    "know-88": [
+     "latin"
+    ]
+   },
+   "median_words": 12
+  },
+  "qwen4-max": {
+   "score": 86.5,
+   "pct": 97.2,
+   "by_part": {
+    "finance": "12/12",
+    "hebrew_lit": "10.5/12",
+    "il_geo": "10/10",
+    "il_history": "20/20",
+    "judaism": "8/8",
+    "language": "10.5/11",
+    "premise": "4.5/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "79/81",
+   "foreign_letters": {
+    "know-72": [
+     "cyrillic"
+    ]
+   },
+   "median_words": 8
+  }
+ },
+ "pairs": {
+  "qwen4-35b-a3b vs qwen4-35b-a3b-bf16": {
+   "wins": 5,
+   "losses": 8,
+   "sign_p": 0.5811
+  },
+  "qwen4-35b-a3b vs qwen4-max": {
+   "wins": 0,
+   "losses": 32,
+   "sign_p": 0.0
+  },
+  "qwen4-35b-a3b-bf16 vs qwen4-max": {
+   "wins": 0,
+   "losses": 31,
+   "sign_p": 0.0
+  }
+ },
+ "judge_agreement": "264/267"
+}

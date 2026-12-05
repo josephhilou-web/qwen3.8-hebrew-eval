@@ -1,0 +1,100 @@
+{
+ "_mode": "nothink",
+ "_section": "writing",
+ "open_he-0": {
+  "A": "qwen4-35b-a3b",
+  "B": "qwen4-max",
+  "C": "qwen38-flash-next",
+  "D": "qwen4-35b-a3b-bf16"
+ },
+ "open_he-10": {
+  "A": "qwen4-35b-a3b",
+  "B": "qwen4-35b-a3b-bf16",
+  "C": "qwen38-flash-next",
+  "D": "qwen4-max"
+ },
+ "open_he-7": {
+  "A": "qwen4-35b-a3b-bf16",
+  "B": "qwen38-flash-next",
+  "C": "qwen4-35b-a3b",
+  "D": "qwen4-max"
+ },
+ "open_he-1": {
+  "A": "qwen38-flash-next",
+  "B": "qwen4-35b-a3b",
+  "C": "qwen4-max",
+  "D": "qwen4-35b-a3b-bf16"
+ },
+ "open_he-11": {
+  "A": "qwen38-flash-next",
+  "B": "qwen4-35b-a3b-bf16",
+  "C": "qwen4-35b-a3b",
+  "D": "qwen4-max"
+ },
+ "open_he-2": {
+  "A": "qwen38-flash-next",
+  "B": "qwen4-max",
+  "C": "qwen4-35b-a3b-bf16",
+  "D": "qwen4-35b-a3b"
+ },
+ "open_he-5": {
+  "A": "qwen4-35b-a3b",
+  "B": "qwen4-35b-a3b-bf16",
+  "C": "qwen4-max",
+  "D": "qwen38-flash-next"
+ },
+ "open_he-4": {
+  "A": "qwen4-35b-a3b-bf16",
+  "B": "qwen4-35b-a3b",
+  "C": "qwen4-max",
+  "D": "qwen38-flash-next"
+ },
+ "open_he-6": {
+  "A": "qwen38-flash-next",
+  "B": "qwen4-35b-a3b",
+  "C": "qwen4-35b-a3b-bf16",
+  "D": "qwen4-max"
+ },
+ "open_he-9": {
+  "A": "qwen4-35b-a3b-bf16",
+  "B": "qwen38-flash-next",
+  "C": "qwen4-max",
+  "D": "qwen4-35b-a3b"
+ },
+ "open_he-8": {
+  "A": "qwen38-flash-next",
+  "B": "qwen4-35b-a3b-bf16",
+  "C": "qwen4-max",
+  "D": "qwen4-35b-a3b"
+ },
+ "open_he-3": {
+  "A": "qwen4-35b-a3b",
+  "B": "qwen38-flash-next",
+  "C": "qwen4-35b-a3b-bf16",
+  "D": "qwen4-max"
+ },
+ "write-translate_he_en": {
+  "A": "qwen38-flash-next",
+  "B": "qwen4-max",
+  "C": "qwen4-35b-a3b",
+  "D": "qwen4-35b-a3b-bf16"
+ },
+ "write-summary": {
+  "A": "qwen4-35b-a3b-bf16",
+  "B": "qwen4-35b-a3b",
+  "C": "qwen38-flash-next",
+  "D": "qwen4-max"
+ },
+ "write-register": {
+  "A": "qwen4-35b-a3b",
+  "B": "qwen38-flash-next",
+  "C": "qwen4-max",
+  "D": "qwen4-35b-a3b-bf16"
+ },
+ "write-niqqud": {
+  "A": "qwen4-35b-a3b",
+  "B": "qwen4-max",
+  "C": "qwen4-35b-a3b-bf16",
+  "D": "qwen38-flash-next"
+ }
+}

@@ -21,6 +21,10 @@ The test covers seven things:
 
 ## TL;DR
 
+- **New, 5 December 2026: [quantization is not what holds these models back](#update-5-december-2026-hosted-models-and-quantization).**
+  Flash-Next on Alibaba's own servers scores the same as our 4-bit build. Qwen4-35B-A3B at full precision (BF16) is
+  as weak in Hebrew as at 8-bit. Alibaba's closed Qwen4-Max, tested as a reference, is the best Hebrew writer so far
+  (0.11 errors per 100 words with tuned settings), but it is available only through Alibaba's API.
 - **New, 4 December 2026: [Qwen4-35B-A3B](#update-4-december-2026-qwen4-35b-a3b) is not an upgrade for Hebrew.**
   It writes worse and knows less than both Qwen3.8 models and ties on reasoning. It is 1.7–4.7 times faster.
   Qwen3.8-Flash-Next is still the best Qwen in Hebrew.
@@ -56,6 +60,95 @@ The test covers seven things:
 - **None of them knows the idiom "לא דובים ולא יער".** In a multiple-choice question they all pick the right meaning.
   In free writing they all explain it wrongly and invent a source for it: a Hasidic tale, a Spanish saying, a
   Russian proverb, a Mishnah quote.
+
+## Update, 5 December 2026: hosted models and quantization
+
+Every local run used compressed weights. Flash-Next ran at about 4.5-bit (unsloth UD-Q4_K_XL: experts about 5.1 bits,
+n-gram table IQ4_NL), Qwen4-35B-A3B at Q8_0 with an IQ4_NL n-gram table. To see whether that holds them back, the
+whole test ran again on hosted, less compressed versions through [OpenRouter](https://openrouter.ai). The items,
+prompts, settings and token limits were the same, and each run was pinned to one provider with no fallback
+(`run.py --backend openrouter`). Qwen4-Max, Alibaba's closed flagship, ran the same way as a reference.
+
+Writing and knowledge were judged in new blind rounds, two judges each, with the local runs mixed in, so every
+comparison in a table below comes from a single round.
+
+**Short answer: quantization is not the problem.**
+
+- Hosted Flash-Next scores the same as our 4-bit build.
+- Qwen4-35B-A3B at full BF16 precision is as weak in Hebrew as at 8-bit, so its problems come from the model.
+- Qwen4-Max is by far the best Hebrew writer in this test, but its weights are not public. It runs only on
+  Alibaba's API, so it cannot run on your own hardware.
+
+### Flash-Next: local 4-bit vs Alibaba's servers
+
+| | Local, UD-Q4_K_XL | Alibaba |
+|---|---|---|
+| Writing, errors per 100 words, tuned settings | 0.66 | 0.60 |
+| Writing, errors per 100 words, default settings | 1.31 | 1.07 |
+| Writing, tasks won (tuned / default) | 6 / 8 | 6 / 7 |
+| Fluency, 1–5 (tuned / default) | 4.41 / 3.91 | 4.38 / 4.09 |
+| Knowledge, greedy, no system prompt | 90.4% | 89.3% |
+| Knowledge, tuned settings | 91.0% | 88.2% |
+| Grammar, 28 questions: thinking off / tuned / thinking on | 27 / 28 / 27 | 27 / 28 / 27 |
+| Reasoning, 36 items, thinking on | 28 | 28 |
+
+- None of the differences is significant. The sign tests give p = 1.0 for writing (both settings) and for knowledge
+  without a prompt, and p = 0.25 for knowledge with tuned settings (3–0).
+- **The one visible effect of compression:** with default settings, the 4-bit build made more spelling mistakes
+  and invented words: 30 against 7, counting both judges. An example is "מדעי המחדרה" for "מדעי המחשב". With tuned
+  settings the gap closes, at 5 against 4.
+- **Both versions get the same knowledge questions wrong**, for example who won the Nobel Prize in Literature
+  (Agnon), the meaning of "לא דובים ולא יער" and the expansions of פק"מ and עו"ש. Those errors come from the model, not the compression.
+- Alibaba does not say at what precision it serves the model. A Featherless FP8 endpoint was listed but had no
+  capacity all day.
+
+### Qwen4: 8-bit, full precision and Qwen4-Max
+
+| | Flash-Next, local 4-bit | Qwen4-35B-A3B, local Q8_0 | Qwen4-35B-A3B, BF16 (Featherless) | Qwen4-Max (Alibaba) |
+|---|---|---|---|---|
+| Writing, errors per 100 words, tuned settings | 0.56 | 3.11 | 2.55 | **0.11** |
+| Writing, errors per 100 words, default settings | 1.21 | 3.32 | 3.16 | **0.54** |
+| Fluency, 1–5 (tuned / default) | 4.44 / 3.91 | 3.03 / 2.81 | 3.22 / 3.34 | **4.91 / 4.69** |
+| Knowledge, greedy, no system prompt | 91%\* | 68.3% | 65.4% | **96.1%** |
+| Knowledge, tuned settings | 91%\* | 65.4% | 69.1% | **97.2%** |
+| Hebrew literature, of 12 (no system prompt) | 9\* | 2 | 1.5 | **10.5** |
+| False premises rejected, of 5 (no system prompt) | 4.75\* | 2 | 1.5 | 4.5 |
+| Grammar, 28 questions: thinking off / tuned / thinking on | 27 / **28** / 27 | 21 / 23 / 27 | 23 / 20 / 25 | **28** / 27 / **28** |
+| Reasoning, 36 items, thinking on | 28 | 29 | **30** | **30** |
+
+\* Flash-Next's knowledge scores come from the 4 December round. This round judged only the three Qwen4 versions on
+knowledge. The judges agree on almost every knowledge verdict (264 and 265 of 267 here), so the rounds compare well.
+
+- **BF16 vs Q8_0: a draw.**
+  - In writing, BF16 won 9 tasks and lost 7 with tuned settings (p = 0.80), and won 10 and lost 6 with default
+    settings (p = 0.45).
+  - In knowledge, it won 7 questions and lost 10 without a prompt, and won 8 and lost 5 with tuned settings.
+  - It still mixes other scripts into Hebrew: "הוא חוזר最后一次 אחרי העז", "להחליף כוח אדם without פגיעה בשירות",
+    "(הاسم העט)" and "רחל שпиזאק". This matches the reports of the same problem in German and Japanese.
+  - With the Hebrew system prompt, the local Q8_0 build named "דאגה המפרי" as Israel's first prime minister.
+- **Qwen4-Max** is a different and much larger model, not a setting of Qwen4-35B-A3B. Alibaba does not publish its
+  size. It beat Flash-Next in writing on all 16 tasks with tuned settings, and on 14 of 16 with default
+  settings (p = 0.004).
+  - With tuned settings, the two judges together found 4 errors in about 3,600 words.
+  - It also knows Hebrew literature (10.5 of 12, against 2 for Qwen4-35B-A3B) and rejects false premises.
+  - It barely mixes in other scripts.
+  - It is slow on Alibaba's API: about 20 seconds for a short knowledge answer, with 8 requests at a time.
+- **Caveats:**
+  - Each item ran once, and the sets are small.
+  - A hosted endpoint cannot be inspected. OpenRouter lists Featherless as BF16; Alibaba's precision is not stated.
+  - Alibaba's endpoints do not accept min_p, so the Alibaba runs (Flash-Next and Qwen4-Max) used tuned settings
+    without it.
+  - The three hosted runs cost $0.39 in total.
+
+Files:
+
+- [`run_openrouter.sh`](run_openrouter.sh) runs the whole test on a hosted model.
+- `results/qwen38-flash-next-alibaba__*`, `results/qwen4-35b-a3b-bf16__*` and `results/qwen4-max__*` hold the
+  answers.
+- The judge folders are `judge/fn_api_*`, `judge/knowledge_fn_api_*`, `judge/q4_api_*` and
+  `judge/knowledge_q4_api_*`.
+- The summaries are `results/writing_summary_{fn,q4}_api_*.json`,
+  `results/knowledge_summary_knowledge_{fn,q4}_api_*.json` and `results/summary_q4_api.json`.
 
 ## Update, 4 December 2026: Qwen4-35B-A3B
 
@@ -198,7 +291,9 @@ The same 12 documents, clean and scanned, as in the [document test](#reading-heb
 ### Caveats for this round
 
 - Each item ran once. Qwen4's support in llama.cpp was one day old.
-- Qwen4 and the 27B ran at 8-bit, Flash-Next at about 4.5-bit, and Qwen4's n-gram table at about 4.5-bit.
+- Qwen4 and the 27B ran at 8-bit, Flash-Next at about 4.5-bit, and Qwen4's n-gram table at about 4.5-bit. The
+  [5 December update](#update-5-december-2026-hosted-models-and-quantization) checked this against hosted, less
+  compressed versions and found no real difference.
 - Qwen4 thought at `high` effort, the Qwen3.8 models at `medium`.
 - The knowledge questions are new and were written for this test; the judges are Claude instances, as for the
   writing.
@@ -565,6 +660,19 @@ python grade_knowledge.py build --mode plain --dir judge/knowledge_plain
 #   judges follow judge/KNOWLEDGE_JUDGE_PROMPT.md and write judge/knowledge_plain/scores_*.json
 python grade_knowledge.py tally --dir judge/knowledge_plain  # -> results/knowledge_summary_plain.json; same for tuned
 python3 vision/grade_vision.py           # adds Qwen4 to vision/results/summary.json
+
+# Hosted runs through OpenRouter (key in OPENROUTER_API_KEY or ~/.config/openrouter/key), one provider, no fallback
+MODEL=qwen/qwen3.8-flash PROVIDER=Alibaba NAME=qwen38-flash-next-alibaba EXTRA=--drop-min-p ./run_openrouter.sh
+MODEL=qwen/qwen4-35b-a3b PROVIDER=Featherless QUANT=bf16 NAME=qwen4-35b-a3b-bf16 EFFORT=high ./run_openrouter.sh
+MODEL=qwen/qwen4-max PROVIDER=Alibaba NAME=qwen4-max EXTRA=--drop-min-p EFFORT=high ./run_openrouter.sh
+python grade.py summary_q4_api.json      # -> results/summary_q4_api.json
+python judge_writing.py build --mode tuned --dir judge/fn_api_tuned --models qwen38-flash-next qwen38-flash-next-alibaba
+python judge_writing.py build --mode tuned --dir judge/q4_api_tuned \
+  --models qwen38-flash-next qwen4-35b-a3b qwen4-35b-a3b-bf16 qwen4-max        # same for --mode nothink
+python grade_knowledge.py build --mode plain --dir judge/knowledge_fn_api_plain --models qwen38-flash-next qwen38-flash-next-alibaba
+python grade_knowledge.py build --mode plain --dir judge/knowledge_q4_api_plain \
+  --models qwen4-35b-a3b qwen4-35b-a3b-bf16 qwen4-max                           # same for --mode tuned
+#   judges as above, then tally each folder
 ```
 
 Run one model at a time: two of them together do not fit in 128 GB. The runs are resumable, so items that already have

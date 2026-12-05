@@ -1,0 +1,68 @@
+{
+ "_mode": "nothink",
+ "_section": "writing",
+ "open_he-0": {
+  "A": "qwen38-flash-next",
+  "B": "qwen38-flash-next-alibaba"
+ },
+ "open_he-10": {
+  "A": "qwen38-flash-next",
+  "B": "qwen38-flash-next-alibaba"
+ },
+ "open_he-7": {
+  "A": "qwen38-flash-next",
+  "B": "qwen38-flash-next-alibaba"
+ },
+ "open_he-1": {
+  "A": "qwen38-flash-next-alibaba",
+  "B": "qwen38-flash-next"
+ },
+ "open_he-11": {
+  "A": "qwen38-flash-next",
+  "B": "qwen38-flash-next-alibaba"
+ },
+ "open_he-2": {
+  "A": "qwen38-flash-next-alibaba",
+  "B": "qwen38-flash-next"
+ },
+ "open_he-5": {
+  "A": "qwen38-flash-next-alibaba",
+  "B": "qwen38-flash-next"
+ },
+ "open_he-4": {
+  "A": "qwen38-flash-next-alibaba",
+  "B": "qwen38-flash-next"
+ },
+ "open_he-6": {
+  "A": "qwen38-flash-next",
+  "B": "qwen38-flash-next-alibaba"
+ },
+ "open_he-9": {
+  "A": "qwen38-flash-next-alibaba",
+  "B": "qwen38-flash-next"
+ },
+ "open_he-8": {
+  "A": "qwen38-flash-next-alibaba",
+  "B": "qwen38-flash-next"
+ },
+ "open_he-3": {
+  "A": "qwen38-flash-next",
+  "B": "qwen38-flash-next-alibaba"
+ },
+ "write-translate_he_en": {
+  "A": "qwen38-flash-next",
+  "B": "qwen38-flash-next-alibaba"
+ },
+ "write-summary": {
+  "A": "qwen38-flash-next",
+  "B": "qwen38-flash-next-alibaba"
+ },
+ "write-register": {
+  "A": "qwen38-flash-next-alibaba",
+  "B": "qwen38-flash-next"
+ },
+ "write-niqqud": {
+  "A": "qwen38-flash-next-alibaba",
+  "B": "qwen38-flash-next"
+ }
+}

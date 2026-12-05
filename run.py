@@ -17,6 +17,8 @@ Backends:
   mlx     local MLX model through mlx_lm's BatchGenerator (groups of --batch prompts, no slot refill:
           refilling slots crashes Metal with Qwen3.8's linear attention on mlx_lm 0.32.2)
   server  OpenAI-compatible /v1/chat/completions (llama.cpp llama-server), --parallel requests at once
+  openrouter  hosted model on OpenRouter, pinned to --provider and --quant (key: OPENROUTER_API_KEY or
+          ~/.config/openrouter/key); thinking is switched with OpenRouter's "reasoning" field (added 2026-12-05)
 Usage:
   python run.py --backend mlx --model ../../models/mlx/Qwen3.8-27B-8bit --name qwen38-27b --items items/reasoning.jsonl --mode think
   python run.py --backend server --host http://127.0.0.1:8197 --name qwen38-flash-next --items items/reasoning.jsonl --mode think
@@ -88,6 +90,67 @@ def run_server(a, m, jobs):
         return it, {"answer": ans, "thinking": th, "gen_tokens": r["usage"]["completion_tokens"],
                     "seconds": round(time.time() - t0, 1), "decode_tok_s": round(tm.get("predicted_per_second", 0), 1),
                     "truncated": ch.get("finish_reason") == "length"}
+
+    with ThreadPoolExecutor(a.parallel) as ex:
+        yield from ex.map(one, jobs)
+
+
+def openrouter_key():
+    import os
+    key = os.environ.get("OPENROUTER_API_KEY", "").strip()
+    p = Path.home() / ".config" / "openrouter" / "key"
+    if not key and p.exists():
+        key = p.read_text().strip()
+    if not key:
+        raise SystemExit("No OpenRouter key: set OPENROUTER_API_KEY or put it in ~/.config/openrouter/key")
+    return key
+
+
+def run_openrouter(a, m, jobs):
+    """Hosted model through OpenRouter, pinned to one provider and one precision (no fallback to other providers),
+    with require_parameters so a provider that would drop a sampling setting (e.g. min_p) refuses instead."""
+    import requests
+
+    headers = {"Authorization": f"Bearer {openrouter_key()}", "X-Title": "hebrew-eval"}
+    think = m["kwargs"].get("enable_thinking", False)
+    if m["min_p"] and a.drop_min_p:
+        print(f"WARNING: min_p {m['min_p']} dropped: provider {a.provider} does not accept it", flush=True)
+    samp = {"top_k": m["top_k"]} if m["top_k"] else {}  # 0 = off: leave it out
+    if m["min_p"] and not a.drop_min_p:
+        samp["min_p"] = m["min_p"]
+    body0 = {"model": a.model, "max_tokens": a.max_tokens, "temperature": m["temp"], "top_p": m["top_p"],
+             **samp, "presence_penalty": m["presence"], "seed": 0,
+             "reasoning": {"effort": m["kwargs"]["reasoning_effort"]} if think else {"enabled": False},
+             "provider": {"order": [a.provider], "allow_fallbacks": False, "require_parameters": True,
+                          **({"quantizations": [a.quant]} if a.quant else {})}}
+
+    def one(it):
+        t0 = time.time()
+        for attempt in range(8):
+            try:
+                resp = requests.post("https://openrouter.ai/api/v1/chat/completions", headers=headers, timeout=3600,
+                                     json={**body0, "messages": messages(it, m)})
+                r = resp.json()
+            except (requests.RequestException, ValueError) as e:
+                r = {"error": {"code": 0, "message": str(e)}}
+                resp = None
+            err = r.get("error") or (None if r.get("choices") else {"code": 0, "message": "no choices"})
+            if not err:
+                break
+            code = err.get("code") or (resp.status_code if resp is not None else 0)
+            if code not in (0, 408, 429, 500, 502, 503, 504) or attempt == 7:
+                raise RuntimeError(f"{it['id']}: {err}")
+            time.sleep(min(120, 5 * 2 ** attempt))
+        ch = r["choices"][0]
+        msg = ch["message"]
+        th, ans = (msg.get("reasoning") or "").strip(), (msg.get("content") or "").strip()
+        if not th and "<think>" in ans:
+            th, ans, _ = split_think(ans)
+        el = time.time() - t0
+        toks = r["usage"]["completion_tokens"]
+        return it, {"answer": ans, "thinking": th, "gen_tokens": toks, "seconds": round(el, 1),
+                    "decode_tok_s": round(toks / max(el, 1e-9), 1), "truncated": ch.get("finish_reason") == "length",
+                    "provider": r.get("provider", ""), "served_model": r.get("model", "")}
 
     with ThreadPoolExecutor(a.parallel) as ex:
         yield from ex.map(one, jobs)
@@ -173,8 +236,12 @@ def run_mlx_seq(a, m, jobs, model, tok, sampler, procs):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--backend", choices=["mlx", "server"], required=True)
-    ap.add_argument("--model", default="")
+    ap.add_argument("--backend", choices=["mlx", "server", "openrouter"], required=True)
+    ap.add_argument("--model", default="", help="mlx: model folder; openrouter: model id, e.g. qwen/qwen3.8-flash")
+    ap.add_argument("--provider", default="Featherless", help="openrouter: the one provider to use (no fallback)")
+    ap.add_argument("--quant", default="", help="openrouter: required precision, e.g. fp8 or bf16")
+    ap.add_argument("--drop-min-p", action="store_true",
+                    help="openrouter: leave min_p out, for a provider that does not accept it (tuned mode changes)")
     ap.add_argument("--name", required=True)
     ap.add_argument("--host", default="http://127.0.0.1:8197")
     ap.add_argument("--items", required=True)
@@ -196,6 +263,8 @@ def main():
     if a.sampling == "gemma" and a.mode != "tuned":
         m.update(GEMMA)
 
+    if a.backend == "openrouter":
+        openrouter_key()  # fail before creating an empty results file
     items = [json.loads(l) for l in open(a.items, encoding="utf-8")]
     section = items[0]["section"]
     out = Path(f"results/{a.name}__{section}__{a.mode}.jsonl")
@@ -205,7 +274,7 @@ def main():
     print(f"{out.name}: {len(jobs)} to run ({len(done)} done)", flush=True)
     t_start, n, toks = time.time(), 0, 0
     with open(out, "a", encoding="utf-8") as f:
-        for it, r in (run_mlx if a.backend == "mlx" else run_server)(a, m, jobs):
+        for it, r in {"mlx": run_mlx, "server": run_server, "openrouter": run_openrouter}[a.backend](a, m, jobs):
             f.write(json.dumps({"id": it["id"], "section": section, "part": it["part"], "kind": it["kind"],
                                 "model": a.name, "mode": a.mode, "question": it["question"], "gold": it["gold"], **r},
                                ensure_ascii=False) + "\n")

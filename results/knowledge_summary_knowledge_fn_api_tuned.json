@@ -1,0 +1,52 @@
+{
+ "mode": "tuned",
+ "judges": [
+  "scores_judge1.json",
+  "scores_judge2.json"
+ ],
+ "n_items": 89,
+ "models": {
+  "qwen38-flash-next": {
+   "score": 81.0,
+   "pct": 91.0,
+   "by_part": {
+    "finance": "9/12",
+    "hebrew_lit": "9/12",
+    "il_geo": "10/10",
+    "il_history": "20/20",
+    "judaism": "8/8",
+    "language": "9/11",
+    "premise": "5/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "72/81",
+   "foreign_letters": {},
+   "median_words": 7
+  },
+  "qwen38-flash-next-alibaba": {
+   "score": 78.5,
+   "pct": 88.2,
+   "by_part": {
+    "finance": "9/12",
+    "hebrew_lit": "8/12",
+    "il_geo": "10/10",
+    "il_history": "20/20",
+    "judaism": "8/8",
+    "language": "8.5/11",
+    "premise": "4/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "70/81",
+   "foreign_letters": {},
+   "median_words": 7
+  }
+ },
+ "pairs": {
+  "qwen38-flash-next vs qwen38-flash-next-alibaba": {
+   "wins": 3,
+   "losses": 0,
+   "sign_p": 0.25
+  }
+ },
+ "judge_agreement": "178/178"
+}

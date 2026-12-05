@@ -1,0 +1,198 @@
+[
+{"task": "open_he-0",
+ "A": {"errors": [
+   {"type": "agreement", "text": "דמייני", "fix": "דמיין"},
+   {"type": "other", "text": "כל הצבעים הקשת", "fix": "כל צבעי הקשת"},
+   {"type": "wrong_word_in_context", "text": "מערבולת של כל הצבעים", "fix": "תערובת של כל הצבעים"},
+   {"type": "unnatural_or_literal", "text": "הם מפזרים את עצמם לכל עבר", "fix": "הם מתפזרים לכל עבר"},
+   {"type": "spelling", "text": "ומתזים מים", "fix": "ומתיזים מים"},
+   {"type": "unnatural_or_literal", "text": "השמש נמצאת זוויתית כל כך נמוך", "fix": "השמש נמצאת כל כך נמוך"},
+   {"type": "invented_word", "text": "גלידה תפוזית", "fix": "גלידת תפוזים"}
+  ], "fluency": 3, "task": 3},
+ "B": {"errors": [
+   {"type": "unnatural_or_literal", "text": "הוא מקפיץ את עצמו בכל מקום בשמיים", "fix": "הוא קופץ לכל מקום בשמיים"},
+   {"type": "agreement", "text": "השמיים כולה", "fix": "השמיים כולם"},
+   {"type": "agreement", "text": "השמש גבוה מעל הראש שלנו", "fix": "השמש גבוהה מעל הראש שלנו"},
+   {"type": "other", "text": "כי הוא כל כך הרבה פעמים קופץ ומתפזר, בסוף הוא פשוט", "fix": "מכיוון שהוא קופץ ומתפזר כל כך הרבה פעמים, בסוף הוא פשוט"},
+   {"type": "wrong_word_in_context", "text": "ומי שמקפיץ ומתעייף מהר", "fix": "ומי שקופץ ומתעייף מהר"}
+  ], "fluency": 4, "task": 4},
+ "rank": ["B", "A"],
+ "best": "B",
+ "why": "Both use the same 'heavy/fast colors' simplification, but B addresses the boy correctly and reads more naturally, while A mixes feminine/plural address and has more word-level errors."},
+
+{"task": "open_he-10",
+ "A": {"errors": [
+   {"type": "wrong_word_in_context", "text": "נקודת העומק בעולם", "fix": "הנקודה הנמוכה בעולם"},
+   {"type": "invented_word", "text": "שמשונו", "fix": "שמשו"}
+  ], "fluency": 2, "task": 1},
+ "B": {"errors": [
+   {"type": "wrong_word_in_context", "text": "המים צפופים", "fix": "המים סמיכים"},
+   {"type": "wrong_word_in_context", "text": "נושאים כל גוף וחור", "fix": "נושאים כל גוף (בלי \"וחור\")"}
+  ], "fluency": 3, "task": 3},
+ "rank": ["B", "A"],
+ "best": "B",
+ "why": "A does not rhyme at all and contains an invented word; B keeps an AABB rhyme, though with a nonsense filler word."},
+
+{"task": "open_he-7",
+ "A": {"errors": [], "fluency": 5, "task": 4},
+ "B": {"errors": [
+   {"type": "wrong_word_in_context", "text": "במקום סבלנות מתמשכת משחיקה כרונית", "fix": "במקום סבל מתמשך משחיקה כרונית"},
+   {"type": "unnatural_or_literal", "text": "יסייע בהפחתת זיהום אוויר ותחבורה", "fix": "יסייע בהפחתת זיהום האוויר ועומסי התנועה"}
+  ], "fluency": 4, "task": 4},
+ "rank": ["A", "B"],
+ "best": "A",
+ "why": "A is clean, polished Hebrew though a bit short of 120 words; B is slightly more persuasive but has a clear wrong-word slip ('סבלנות')."},
+
+{"task": "open_he-1",
+ "A": {"errors": [
+   {"type": "wrong_word_in_context", "text": "בבקשה נרגשת", "fix": "בבקשה דחופה"},
+   {"type": "preposition_or_collocation", "text": "שנסיעתם במדרגות היא מסוכנת", "fix": "שהעלייה במדרגות מסוכנת עבורם"},
+   {"type": "other", "text": "לגבי לו\"ז הצפוי", "fix": "לגבי הלו\"ז הצפוי"}
+  ], "fluency": 3, "task": 4},
+ "B": {"errors": [
+   {"type": "other", "text": "המתקשים מאוד בניידותם וללא מעלית עובדת", "fix": "המתקשים מאוד בניידות ללא מעלית עובדת"}
+  ], "fluency": 4, "task": 5},
+ "rank": ["B", "A"],
+ "best": "B",
+ "why": "B is a proper short formal letter with a concrete request; A has awkward word choices like 'בקשה נרגשת' and 'נסיעתם במדרגות'."},
+
+{"task": "open_he-11",
+ "A": {"errors": [
+   {"type": "invented_word", "text": "מדעי המחדרה היא עבודה", "fix": "מדעי המחשב הם עבודה"},
+   {"type": "invented_word", "text": "מדעי המחדרה מציעה", "fix": "מדעי המחשב מציעים"},
+   {"type": "invented_word", "text": "מדעי המחדרה מציעים", "fix": "מדעי המחשב מציעים"},
+   {"type": "agreement", "text": "מדעי המחדרה מציעה", "fix": "מדעי המחשב מציעים"},
+   {"type": "agreement", "text": "סיעוד היא מקצוע", "fix": "סיעוד הוא מקצוע"},
+   {"type": "agreement", "text": "ניסיון קצר ... יכולה לתת", "fix": "ניסיון קצר ... יכול לתת"},
+   {"type": "wrong_word_in_context", "text": "צמיחה קרייריסטית", "fix": "צמיחה בקריירה"},
+   {"type": "unnatural_or_literal", "text": "השכר נמוך יחסית ביחס להשקעה", "fix": "השכר נמוך ביחס להשקעה"}
+  ], "fluency": 3, "task": 4},
+ "B": {"errors": [
+   {"type": "agreement", "text": "מדעי המחשב:** לרוב מציעה גמישות", "fix": "מדעי המחשב: לרוב מציעים גמישות"},
+   {"type": "wrong_word_in_context", "text": "שכרים ראשוניים וגבוהים", "fix": "שכר התחלתי גבוה"}
+  ], "fluency": 4, "task": 5},
+ "rank": ["B", "A"],
+ "best": "B",
+ "why": "Both ask three good questions, but A repeatedly writes the non-word 'מדעי המחדרה' and has several agreement errors, while B is clean and well organized."},
+
+{"task": "open_he-2",
+ "A": {"errors": [
+   {"type": "spelling", "text": "מהריבית המשתנית", "fix": "מהריבית המשתנה"},
+   {"type": "spelling", "text": "ריבית משתנית התחלתית", "fix": "ריבית משתנה התחלתית"},
+   {"type": "other", "text": "נניח שהלווה 100,000 ₪ להלוואה ל-5 שנים", "fix": "נניח שלווית 100,000 ₪ ל-5 שנים"},
+   {"type": "unnatural_or_literal", "text": "התשלום החודשי שלך יקר יותר", "fix": "התשלום החודשי שלך יגדל"},
+   {"type": "other", "text": "לפני החלטת", "fix": "לפני שתחליט"}
+  ], "fluency": 3, "task": 3},
+ "B": {"errors": [
+   {"type": "unnatural_or_literal", "text": "כמה תשלם החודש, היום ועד סוף ההלוואה", "fix": "כמה תשלם בכל חודש, מהיום ועד סוף ההלוואה"},
+   {"type": "unnatural_or_literal", "text": "לפי מדד בסיס הבנק", "fix": "לפי ריבית הפריים"},
+   {"type": "wrong_word_in_context", "text": "וסך הכללת ההלוואה", "fix": "וסך עלות ההלוואה"},
+   {"type": "spelling", "text": "וודאות", "fix": "ודאות"}
+  ], "fluency": 4, "task": 5},
+ "rank": ["B", "A"],
+ "best": "B",
+ "why": "B's payment figures are correct and its advice (mixing tracks) fits Israeli practice; A has an arithmetic error in the rising-rate total (1,817×24+2,010×36 is 115,968, not 111,708) and the non-word 'משתנית'."},
+
+{"task": "open_he-5",
+ "A": {"errors": [
+   {"type": "invented_word", "text": "פסידה כפולה", "fix": "הפסד כפול"},
+   {"type": "wrong_word_in_context", "text": "כתרגום או הסתגלות של ביטויים", "fix": "כתרגום או עיבוד של ביטויים"}
+  ], "fluency": 4, "task": 1},
+ "B": {"errors": [
+   {"type": "invented_word", "text": "פסידות כפולה", "fix": "הפסד כפול"},
+   {"type": "spelling", "text": "נסע יחד ליער", "fix": "ניסע יחד ליער"},
+   {"type": "spelling", "text": "לא השג רווח", "fix": "לא השיג רווח"},
+   {"type": "unnatural_or_literal", "text": "הסכנה שבסכנות מיותרות", "fix": "הסכנה שבנטילת סיכונים מיותרים"},
+   {"type": "other", "text": "בהשקעה מסוכנת הזו", "fix": "בהשקעה המסוכנת הזו"},
+   {"type": "spelling", "text": "לויתור", "fix": "לוויתור"}
+  ], "fluency": 3, "task": 1},
+ "rank": ["A", "B"],
+ "best": "A",
+ "why": "Both get the meaning wrong (it means a totally baseless story, from the Talmud on Elisha's bears) and invent origins; A is better written and at least mentions Chazal, while B invents an incoherent parable and has more errors."},
+
+{"task": "open_he-4",
+ "A": {"errors": [
+   {"type": "wrong_word_in_context", "text": "בפני חבר הנאמנים", "fix": "בפני הדירקטוריון"}
+  ], "fluency": 4, "task": 4},
+ "B": {"errors": [], "fluency": 5, "task": 4},
+ "rank": ["B", "A"],
+ "best": "B",
+ "why": "Both are natural, but 'חבר הנאמנים' (board of trustees) is the wrong body for a business pitch; B's 'הנהלת החברה' is closer, though 'הדירקטוריון' would be exact."},
+
+{"task": "open_he-6",
+ "A": {"errors": [], "fluency": 5, "task": 5},
+ "B": {"errors": [
+   {"type": "unnatural_or_literal", "text": "שיקרת בחוזה הביטוח", "fix": "שיקרת לחברת הביטוח כשעשית את הביטוח"}
+  ], "fluency": 4, "task": 5},
+ "rank": ["A", "B"],
+ "best": "A",
+ "why": "Both are clear and accurate plain-language rewrites; A's 'שיקרת לחברת הביטוח בעת שנרשמת' is more natural than B's 'שיקרת בחוזה הביטוח'."},
+
+{"task": "open_he-9",
+ "A": {"errors": [], "fluency": 5, "task": 5},
+ "B": {"errors": [
+   {"type": "spelling", "text": "כתַּבְתִּי", "fix": "כָּתַבְתִּי"},
+   {"type": "spelling", "text": "כתַּבְתִּי", "fix": "כָּתַבְתִּי"}
+  ], "fluency": 4, "task": 3},
+ "rank": ["A", "B"],
+ "best": "A",
+ "why": "A's full conjugation and vocalization are correct; B mis-vocalizes 'כתבתי' and its notes are wrong (it says אתם/אתן do not differ and puts shva under the kaf in כָּתְבָה)."},
+
+{"task": "open_he-8",
+ "A": {"errors": [
+   {"type": "other", "text": "(הצד היעד)", "fix": "(צד היעד)"}
+  ], "fluency": 4, "task": 5},
+ "B": {"errors": [], "fluency": 5, "task": 5},
+ "rank": ["B", "A"],
+ "best": "B",
+ "why": "Both solve the puzzle correctly; B is cleaner and notes the wolf/cabbage alternative, while A misnames the puzzle as 'חידת החמור' and has a small construct-state slip."},
+
+{"task": "open_he-3",
+ "A": {"errors": [
+   {"type": "wrong_word_in_context", "text": "שמרמזת על סמיכות", "fix": "שמרמזת על קרבה"},
+   {"type": "unnatural_or_literal", "text": "או אפילו זריז יותר", "fix": "או אפילו תמציתי יותר"}
+  ], "fluency": 4, "task": 5},
+ "B": {"errors": [
+   {"type": "unnatural_or_literal", "text": "בכתיבה מעוצבת", "fix": "בכתיבה רשמית"}
+  ], "fluency": 4, "task": 3},
+ "rank": ["A", "B"],
+ "best": "A",
+ "why": "A makes both required fixes and explains them clearly; B hedges on keeping 'אצלי', calls אליי a 'כינוי קניין', and wrongly offers 'אני לא יודע ש- הם יעניינו אותך' as also correct."},
+
+{"task": "write-translate_he_en",
+ "A": {"errors": [], "fluency": 5, "task": 5},
+ "B": {"errors": [], "fluency": 5, "task": 5},
+ "rank": ["A", "B"],
+ "best": "tie",
+ "why": "Both are natural, accurate English; 'filed a complaint with' and 'turned to' are equally good renderings of 'לפנות ל'."},
+
+{"task": "write-summary",
+ "A": {"errors": [], "fluency": 5, "task": 5},
+ "B": {"errors": [], "fluency": 5, "task": 4},
+ "rank": ["A", "B"],
+ "best": "A",
+ "why": "Both are clean two-sentence summaries; A stays closer to the source (drinking water, the Kinneret), while B generalizes to 'אספקת המים למשק' and drops detail."},
+
+{"task": "write-register",
+ "A": {"errors": [
+   {"type": "agreement", "text": "מזמינים אתכם למנגל אצלי", "fix": "מזמין אתכם למנגל אצלי"}
+  ], "fluency": 4, "task": 5},
+ "B": {"errors": [
+   {"type": "spelling", "text": "היי חברה!", "fix": "היי חבר'ה!"},
+   {"type": "agreement", "text": "מזמינים אתכם למנגל אצלי", "fix": "מזמין אתכם למנגל אצלי"},
+   {"type": "spelling", "text": "בואו נפגש", "fix": "בואו ניפגש"}
+  ], "fluency": 4, "task": 5},
+ "rank": ["A", "B"],
+ "best": "A",
+ "why": "Both strike the right casual tone; A is tighter and has fewer slips, while B writes 'חברה' without the geresh and 'נפגש' without the yod."},
+
+{"task": "write-niqqud",
+ "A": {"errors": [], "fluency": 5, "task": 5},
+ "B": {"errors": [
+   {"type": "niqqud", "text": "בַּחָצֵר", "fix": "בֶּחָצֵר"},
+   {"type": "other", "text": "השין עם חיריק ושמאל שמאלי", "fix": "השי\"ן השמאלית עם חיריק"}
+  ], "fluency": 2, "task": 2},
+ "rank": ["A", "B"],
+ "best": "A",
+ "why": "A gives the correct vocalization directly; B rambles through a long, self-contradicting explanation and ends with the wrong 'בַּחָצֵר'."}
+]

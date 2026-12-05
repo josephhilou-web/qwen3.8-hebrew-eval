@@ -1,0 +1,484 @@
+{
+ "mode": "tuned",
+ "judges": 2,
+ "models": [
+  "qwen38-flash-next",
+  "qwen38-flash-next-alibaba"
+ ],
+ "first_place": {
+  "qwen38-flash-next-alibaba": 10,
+  "tie": 9,
+  "qwen38-flash-next": 13
+ },
+ "per_model": {
+  "qwen38-flash-next": {
+   "errors_per_100_words": 0.66,
+   "errors": 32,
+   "words_judged": 4844,
+   "error_types": {
+    "unnatural_or_literal": 12,
+    "agreement": 6,
+    "spelling": 5,
+    "wrong_word_in_context": 3,
+    "other": 3,
+    "niqqud": 2,
+    "preposition_or_collocation": 1
+   },
+   "fluency_mean": 4.41,
+   "task_mean": 4.19,
+   "mean_rank": 1.5
+  },
+  "qwen38-flash-next-alibaba": {
+   "errors_per_100_words": 0.6,
+   "errors": 28,
+   "words_judged": 4644,
+   "error_types": {
+    "agreement": 8,
+    "wrong_word_in_context": 6,
+    "unnatural_or_literal": 4,
+    "spelling": 3,
+    "other": 3,
+    "niqqud": 2,
+    "preposition_or_collocation": 1,
+    "invented_word": 1
+   },
+   "fluency_mean": 4.38,
+   "task_mean": 4.03,
+   "mean_rank": 1.5
+  }
+ },
+ "pairs": {
+  "qwen38-flash-next vs qwen38-flash-next-alibaba": {
+   "tasks_won": 6,
+   "tasks_lost": 6,
+   "level": 4,
+   "sign_p": 1.0
+  }
+ },
+ "error_examples": {
+  "qwen38-flash-next": [
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "צרור של קשתות בעלות צבעים שונים",
+    "fix": "תערובת של כל צבעי הקשת"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "האור עובר דרך אוויר קצר",
+    "fix": "האור עובר דרך שכבת אוויר דקה"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "האור עובר דרך אוויר ארוך מאוד",
+    "fix": "האור עובר דרך שכבת אוויר עבה מאוד"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "פלא טבעי ומופלא",
+    "fix": "פלא טבע מרהיב"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "יום עבודה נוסף לפנאי",
+    "fix": "יום פנאי נוסף"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "תמשך",
+    "fix": "תמשוך"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "קיימת חשש ממשי",
+    "fix": "קיים חשש ממשי"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "preposition_or_collocation",
+    "text": "\"לפרוץ\" בעיה טכנית",
+    "fix": "\"לפצח\" בעיה טכנית"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "עדיף ריבית קבועה",
+    "fix": "עדיפה ריבית קבועה"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "עדיף ריבית משתנה",
+    "fix": "עדיפה ריבית משתנה"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "ריבית הריבית (APR)",
+    "fix": "העלות הכוללת של האשראי (APR)"
+   },
+   {
+    "task": "open_he-9",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "הטית",
+    "fix": "הטיית"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "ששית",
+    "fix": "שישית"
+   },
+   {
+    "task": "write-summary",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "את רוב המים לביתיים",
+    "fix": "את רוב המים לשימוש ביתי"
+   },
+   {
+    "task": "write-register",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "מזמינים אתכם למנגל אצלי",
+    "fix": "מזמין אתכם למנגל אצלי"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge1",
+    "type": "niqqud",
+    "text": "הַיְּלָדִים",
+    "fix": "הַיְלָדִים"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "צרור של קשתות בעלות צבעים שונים",
+    "fix": "תערובת של כל צבעי הקשת"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "האור עובר דרך אוויר קצר",
+    "fix": "האור עובר דרך שכבת אוויר דקה"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "האור עובר דרך אוויר ארוך מאוד",
+    "fix": "האור עובר דרך שכבת אוויר עבה מאוד"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "פלא טבעי ומופלא",
+    "fix": "פלא טבע מופלא"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "קיימת חשש ממשי",
+    "fix": "קיים חשש ממשי"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "תמשך",
+    "fix": "תמשוך"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "יום עבודה נוסף לפנאי",
+    "fix": "יום פנאי נוסף"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "\"לפרוץ\" בעיה טכנית",
+    "fix": "לפצח בעיה טכנית"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "עדיף ריבית קבועה כאשר",
+    "fix": "עדיפה ריבית קבועה כאשר"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "עדיף ריבית משתנה כאשר",
+    "fix": "עדיפה ריבית משתנה כאשר"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "ריבית הריבית (APR)",
+    "fix": "הריבית האפקטיבית (APR)"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "הכוללת, הכוללת עמלות",
+    "fix": "הכוללת עמלות"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "ששית",
+    "fix": "שישית"
+   },
+   {
+    "task": "write-summary",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "את רוב המים לביתיים",
+    "fix": "את רוב המים לשתייה ולשימוש ביתי"
+   },
+   {
+    "task": "write-register",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "מזמינים אתכם למנגל אצלי",
+    "fix": "מזמין אתכם למנגל אצלי"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge2",
+    "type": "niqqud",
+    "text": "הַיְּלָדִים",
+    "fix": "הַיְלָדִים"
+   }
+  ],
+  "qwen38-flash-next-alibaba": [
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "אור מהבהבים",
+    "fix": "אורות מהבהבים"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "מים כבדים וצפופים",
+    "fix": "מים כבדים וסמיכים"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "קיימת חשש",
+    "fix": "קיים חשש"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "לרוב מאפשר גמישות רבה",
+    "fix": "לרוב מאפשרים גמישות רבה"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "מציע לרוב שכר התחלתי גבוה יותר",
+    "fix": "מציעים לרוב שכר התחלתי גבוה יותר"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "כלכליים וקריאטיביים",
+    "fix": "כלכליים וערכיים"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "והגמישה",
+    "fix": "והגמישות"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge1",
+    "type": "preposition_or_collocation",
+    "text": "שיעור הריבית מחובר למדד ריבית בסיסית",
+    "fix": "שיעור הריבית צמוד לריבית הבסיס"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "הבחנה בין השניים תלויה",
+    "fix": "הבחירה בין השניים תלויה"
+   },
+   {
+    "task": "open_he-6",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "החברת הביטוח",
+    "fix": "חברת הביטוח"
+   },
+   {
+    "task": "open_he-9",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "הטית",
+    "fix": "הטיית"
+   },
+   {
+    "task": "write-summary",
+    "judge": "scores_judge1",
+    "type": "invented_word",
+    "text": "השפכת התמלחת",
+    "fix": "החזרת התמלחת"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge1",
+    "type": "niqqud",
+    "text": "הַיְּלָדִים",
+    "fix": "הַיְלָדִים"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "מה שנשאר להגיע לעיניים שלנו זה רק הצבעים האדומים והכתומים",
+    "fix": "מה שמגיע לעינינו הם רק הצבעים האדומים והכתומים"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "אור מהבהבים",
+    "fix": "אורות מהבהבים"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "מים כבדים וצפופים",
+    "fix": "מים כבדים וסמיכים"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "קיימת חשש",
+    "fix": "קיים חשש"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "לרוב מאפשר גמישות רבה",
+    "fix": "לרוב מאפשרים גמישות רבה"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "מציע לרוב שכר התחלתי גבוה יותר",
+    "fix": "מציעים לרוב שכר התחלתי גבוה יותר"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "כלכליים וקריאטיביים",
+    "fix": "כלכליים וערכיים"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "הביטחון הכלכלי והגמישה",
+    "fix": "הביטחון הכלכלי והגמישות"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "השכר לרוב נמוך יותר בהתחלה ודורש התמחות",
+    "fix": "השכר לרוב נמוך יותר בהתחלה, והעלאתו דורשת התמחות"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "מחובר למדד ריבית בסיסית במשק",
+    "fix": "צמוד לריבית הבסיס במשק"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "הבחנה בין השניים תלויה",
+    "fix": "הבחירה בין השניים תלויה"
+   },
+   {
+    "task": "open_he-6",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "החברת הביטוח",
+    "fix": "חברת הביטוח"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "מהווה איום הן על הכרוב (אוכלת אותו) והן על עצמה",
+    "fix": "גם מאיימת על הכרוב וגם מאוימת בעצמה על ידי הזאב"
+   },
+   {
+    "task": "write-summary",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "איפשר",
+    "fix": "אפשר"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge2",
+    "type": "niqqud",
+    "text": "הַיְּלָדִים",
+    "fix": "הַיְלָדִים"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1874 @@
+{
+ "mode": "tuned",
+ "judges": 2,
+ "models": [
+  "qwen38-flash-next",
+  "qwen4-35b-a3b",
+  "qwen4-max",
+  "qwen4-35b-a3b-bf16"
+ ],
+ "first_place": {
+  "qwen4-max": 28,
+  "tie": 4
+ },
+ "per_model": {
+  "qwen38-flash-next": {
+   "errors_per_100_words": 0.56,
+   "errors": 27,
+   "words_judged": 4844,
+   "error_types": {
+    "unnatural_or_literal": 6,
+    "spelling": 6,
+    "wrong_word_in_context": 5,
+    "agreement": 4,
+    "other": 2,
+    "niqqud": 2,
+    "preposition_or_collocation": 2
+   },
+   "fluency_mean": 4.44,
+   "task_mean": 4.03,
+   "mean_rank": 2.28
+  },
+  "qwen4-35b-a3b": {
+   "errors_per_100_words": 3.11,
+   "errors": 122,
+   "words_judged": 3928,
+   "error_types": {
+    "agreement": 24,
+    "other": 22,
+    "unnatural_or_literal": 20,
+    "wrong_word_in_context": 16,
+    "invented_word": 15,
+    "foreign_word": 10,
+    "spelling": 8,
+    "niqqud": 6,
+    "preposition_or_collocation": 1
+   },
+   "fluency_mean": 3.03,
+   "task_mean": 3.12,
+   "mean_rank": 3.47
+  },
+  "qwen4-max": {
+   "errors_per_100_words": 0.11,
+   "errors": 4,
+   "words_judged": 3604,
+   "error_types": {
+    "spelling": 2,
+    "wrong_word_in_context": 1,
+    "niqqud": 1
+   },
+   "fluency_mean": 4.91,
+   "task_mean": 4.81,
+   "mean_rank": 1.0
+  },
+  "qwen4-35b-a3b-bf16": {
+   "errors_per_100_words": 2.55,
+   "errors": 96,
+   "words_judged": 3770,
+   "error_types": {
+    "other": 28,
+    "unnatural_or_literal": 14,
+    "spelling": 13,
+    "wrong_word_in_context": 12,
+    "invented_word": 12,
+    "foreign_word": 6,
+    "niqqud": 6,
+    "preposition_or_collocation": 5
+   },
+   "fluency_mean": 3.22,
+   "task_mean": 3.5,
+   "mean_rank": 3.25
+  }
+ },
+ "pairs": {
+  "qwen38-flash-next vs qwen4-35b-a3b": {
+   "tasks_won": 15,
+   "tasks_lost": 1,
+   "level": 0,
+   "sign_p": 0.0005
+  },
+  "qwen38-flash-next vs qwen4-max": {
+   "tasks_won": 0,
+   "tasks_lost": 16,
+   "level": 0,
+   "sign_p": 0.0
+  },
+  "qwen38-flash-next vs qwen4-35b-a3b-bf16": {
+   "tasks_won": 12,
+   "tasks_lost": 3,
+   "level": 1,
+   "sign_p": 0.0352
+  },
+  "qwen4-35b-a3b vs qwen4-max": {
+   "tasks_won": 0,
+   "tasks_lost": 16,
+   "level": 0,
+   "sign_p": 0.0
+  },
+  "qwen4-35b-a3b vs qwen4-35b-a3b-bf16": {
+   "tasks_won": 7,
+   "tasks_lost": 9,
+   "level": 0,
+   "sign_p": 0.8036
+  },
+  "qwen4-max vs qwen4-35b-a3b-bf16": {
+   "tasks_won": 16,
+   "tasks_lost": 0,
+   "level": 0,
+   "sign_p": 0.0
+  }
+ },
+ "error_examples": {
+  "qwen4-35b-a3b": [
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "קרן אור מהשמש פוגע",
+    "fix": "קרן אור מהשמש פוגעת"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "הוא מתנגש",
+    "fix": "היא מתנגשת"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "מתנגש קטנות קטנות של גזים",
+    "fix": "מתנגשת בחלקיקים קטנטנים של גזים"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge1",
+    "type": "invented_word",
+    "text": "ונוגה אבק",
+    "fix": "ובגרגירי אבק"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge1",
+    "type": "foreign_word",
+    "text": "גבוהה过头 שלנו",
+    "fix": "גבוה מעל הראש שלנו"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge1",
+    "type": "invented_word",
+    "text": "לרוץ חוצו",
+    "fix": "לחצות אותו"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "התפזר לאיבוד",
+    "fix": "התפזר והלך לאיבוד"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "ים מלח שוכן",
+    "fix": "ים המלח שוכן"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "אין בהם שחייה כצחוק",
+    "fix": "אי אפשר לשחות בהם כרגיל"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "ורוח נשאת מרס",
+    "fix": "ורוח נושאת מלח"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge1",
+    "type": "invented_word",
+    "text": "זהרור אחרון",
+    "fix": "זוהר אחרון"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "מחקרים מביאים מארצות",
+    "fix": "מחקרים מארצות"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "הנסיון",
+    "fix": "הניסיון"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "foreign_word",
+    "text": "additionally",
+    "fix": "בנוסף"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "צפיפות תעסוקתית",
+    "fix": "עומס עבודה"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "foreign_word",
+    "text": "greater",
+    "fix": "גדולה יותר"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "במקום להחמירו",
+    "fix": "במקום לחזק אותו"
+   },
+   {
+    "task": "open_he-1",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "בקשה בדחיפות לתקן את המעלית",
+    "fix": "בקשה דחופה לתיקון המעלית"
+   },
+   {
+    "task": "open_he-1",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "חוסר השביעות רצוני הרב",
+    "fix": "אי-שביעות רצוני הרבה"
+   },
+   {
+    "task": "open_he-1",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "בניין שלנו כולל",
+    "fix": "הבניין שלנו כולל"
+   },
+   {
+    "task": "open_he-1",
+    "judge": "scores_judge1",
+    "type": "preposition_or_collocation",
+    "text": "מוגבלויות ניידות",
+    "fix": "מוגבלות בניידות"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "מהרגשת ששינית",
+    "fix": "מההרגשה ששינית"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "מציעים לרבות משכורות",
+    "fix": "מציעים לרוב משכורות"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "foreign_word",
+    "text": "מפרكة",
+    "fix": "מפרכת"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "איזה סד חיים",
+    "fix": "איזה סדר חיים"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "תשלום החודשי נשאר זהה",
+    "fix": "התשלום החודשי נשאר זהה"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "בשתי המקרים",
+    "fix": "בשני המקרים"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "אי אפשר להופעת פתע",
+    "fix": "אין הפתעות"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "שהן לא תעלים",
+    "fix": "שהן לא יעלו"
+   },
+   {
+    "task": "open_he-5",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "שפונה מהמקום מבלי שנתאים אותו לאף צד",
+    "fix": "שפונה מהמקום בלי שיוקצה לאף צד"
+   },
+   {
+    "task": "open_he-5",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "בלי ליפול לטובת אף אחד",
+    "fix": "בלי לנטות לטובת אף אחד"
+   },
+   {
+    "task": "open_he-5",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "שנשלחו ליריות (ציד) דובים",
+    "fix": "שנשלחו לצוד דובים"
+   },
+   {
+    "task": "open_he-5",
+    "judge": "scores_judge1",
+    "type": "invented_word",
+    "text": "לא נרוד אותו",
+    "fix": "לא נצוד אותו"
+   },
+   {
+    "task": "open_he-5",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "והפך לפזמון",
+    "fix": "והפך לפתגם"
+   },
+   {
+    "task": "open_he-5",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "מוצאו הכספי",
+    "fix": "מקור הכסף"
+   },
+   {
+    "task": "open_he-4",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "לועד המנהל",
+    "fix": "לוועד המנהל"
+   },
+   {
+    "task": "open_he-9",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "הטית הפועל",
+    "fix": "הטיית הפועל"
+   },
+   {
+    "task": "open_he-9",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "כָּתַבְתְּ (ש')",
+    "fix": "כָּתַבְתְּ (נ')"
+   },
+   {
+    "task": "open_he-9",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "שונה בגזרתו",
+    "fix": "שונה בצורתו"
+   },
+   {
+    "task": "open_he-9",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "מהגוף הזכר",
+    "fix": "מצורת הזכר"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "העז הוא הסכנה המרכזית",
+    "fix": "העז היא הסכנה המרכזית"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "הוא האויב של שני הצדדים",
+    "fix": "היא האויבת של שני הצדדים"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "אוכל את הכרוב",
+    "fix": "אוכלת את הכרוב"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "והזאב אוכל אותו",
+    "fix": "והזאב אוכל אותה"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "לכן הוא חייב להיות",
+    "fix": "לכן היא חייבת להיות"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "לוקחים את העז ראשון",
+    "fix": "לוקחים את העז ראשונה"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "כי הוא היחיד שאפשר להשאיר",
+    "fix": "כי היא היחידה שאפשר להשאיר"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "דווקא העז הוא הבעייתי",
+    "fix": "דווקא העז היא הבעייתית"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "העז יאכל את הכרוב",
+    "fix": "העז תאכל את הכרוב"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "foreign_word",
+    "text": "最后一次",
+    "fix": "בפעם האחרונה"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge1",
+    "type": "invented_word",
+    "text": "(שעשר)",
+    "fix": "(ש' הזיקה)"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge1",
+    "type": "invented_word",
+    "text": "כמילעת יחס",
+    "fix": "כמילת זיקה"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge1",
+    "type": "invented_word",
+    "text": "(יחסה)",
+    "fix": "(זיקה)"
+   },
+   {
+    "task": "write-summary",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "את רוב מיה לשתייה",
+    "fix": "את רוב מימיה לשתייה"
+   },
+   {
+    "task": "write-register",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "אני פותח את הדלת למנגל",
+    "fix": "אני עושה מנגל"
+   },
+   {
+    "task": "write-register",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "לא מעשן, לא טרי, לא קשה לנשיאה",
+    "fix": "משהו קל להביא"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge1",
+    "type": "niqqud",
+    "text": "שֶׁחֲקוּ",
+    "fix": "שִׂחֲקוּ"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge1",
+    "type": "niqqud",
+    "text": "בַּחֲצָר",
+    "fix": "בֶּחָצֵר"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge1",
+    "type": "niqqud",
+    "text": "הַגָּשֶׁם",
+    "fix": "הַגֶּשֶׁם"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "קרן אור מהשמש פוגע",
+    "fix": "קרן אור מהשמש פוגעת"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "הוא מתנגש",
+    "fix": "היא מתנגשת"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "מתנגש קטנות קטנות של גזים",
+    "fix": "מתנגשת בחלקיקים קטנטנים של גזים"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "invented_word",
+    "text": "ונוגה אבק",
+    "fix": "ובגרגרי אבק"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "foreign_word",
+    "text": "גבוהה过头 שלנו",
+    "fix": "גבוה מעל הראש שלנו"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "invented_word",
+    "text": "לרוץ חוצו",
+    "fix": "לחצות אותו"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "התפזר לאיבוד",
+    "fix": "התפזר והלך לאיבוד"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "ים מלח שוכן",
+    "fix": "ים המלח שוכן"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "אין בהם שחייה כצחוק",
+    "fix": "אי אפשר לשחות בהם כרגיל"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "נשאת",
+    "fix": "נושאת"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge2",
+    "type": "invented_word",
+    "text": "מרס",
+    "fix": "מלח"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge2",
+    "type": "invented_word",
+    "text": "זהרור אחרון",
+    "fix": "זוהר אחרון"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "חשכה של אבן וברק",
+    "fix": "חשכה"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "מחקרים מביאים מארצות",
+    "fix": "מחקרים מארצות"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "הנסיון",
+    "fix": "הניסיון"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "foreign_word",
+    "text": "additionally",
+    "fix": "בנוסף"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "foreign_word",
+    "text": "greater",
+    "fix": "גדולה יותר"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "צפיפות תעסוקתית",
+    "fix": "עומס תעסוקתי"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "במקום להחמירו",
+    "fix": "במקום לשפרו"
+   },
+   {
+    "task": "open_he-1",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "בקשה בדחיפות לתקן את המעלית",
+    "fix": "בקשה דחופה לתיקון המעלית"
+   },
+   {
+    "task": "open_he-1",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "את חוסר השביעות רצוני",
+    "fix": "את חוסר שביעות רצוני"
+   },
+   {
+    "task": "open_he-1",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "בניין שלנו כולל",
+    "fix": "הבניין שלנו כולל"
+   },
+   {
+    "task": "open_he-1",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "מוגבלויות ניידות",
+    "fix": "מוגבלות בניידות"
+   },
+   {
+    "task": "open_he-1",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "לשיקום המעלית",
+    "fix": "לתיקון המעלית"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "מהרגשת ששינית מישהו לטובה",
+    "fix": "מההרגשה ששינית את חייו של מישהו לטובה"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "לרבות משכורות",
+    "fix": "לרוב משכורות"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "foreign_word",
+    "text": "מפרكة",
+    "fix": "מפרכת"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "סד חיים",
+    "fix": "אורח חיים"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "תשלום החודשי נשאר זהה",
+    "fix": "התשלום החודשי נשאר זהה"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "בשתי המקרים",
+    "fix": "בשני המקרים"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "אי אפשר להופעת פתע",
+    "fix": "אין הפתעות"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "לא תעלים",
+    "fix": "לא יעלו"
+   },
+   {
+    "task": "open_he-5",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "שהוחזר למקומו או שפונה מהמקום מבלי שנתאים אותו לאף צד",
+    "fix": "שאינו נוטה לאף צד"
+   },
+   {
+    "task": "open_he-5",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "ובלי ליפול לטובת אף אחד",
+    "fix": "ובלי לצדד באף אחד"
+   },
+   {
+    "task": "open_he-5",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "שנשלחו ליריות (ציד) דובים",
+    "fix": "שנשלחו לצוד דובים"
+   },
+   {
+    "task": "open_he-5",
+    "judge": "scores_judge2",
+    "type": "invented_word",
+    "text": "לא נרוד אותו",
+    "fix": "לא נצוד אותו"
+   },
+   {
+    "task": "open_he-5",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "לא נטול אחריות",
+    "fix": "לא מתנער מאחריות"
+   },
+   {
+    "task": "open_he-5",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "והפך לפזמון",
+    "fix": "והפך לפתגם"
+   },
+   {
+    "task": "open_he-4",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "לועד המנהל",
+    "fix": "לוועד המנהל"
+   },
+   {
+    "task": "open_he-9",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "הטית",
+    "fix": "הטיית"
+   },
+   {
+    "task": "open_he-9",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "כָּתַבְתְּ (ש')",
+    "fix": "כָּתַבְתְּ (נ')"
+   },
+   {
+    "task": "open_he-9",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "כְּתַבְתֶּן (ש')",
+    "fix": "כְּתַבְתֶּן (נ')"
+   },
+   {
+    "task": "open_he-9",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "שונה בגזרתו",
+    "fix": "שונה בצורתו"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "העז הוא הסכנה המרכזית",
+    "fix": "העז היא הסכנה המרכזית"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "הוא האויב של שני הצדדים",
+    "fix": "היא האויבת של שני הצדדים"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "אוכל את הכרוב",
+    "fix": "אוכלת את הכרוב"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "והזאב אוכל אותו",
+    "fix": "והזאב אוכל אותה"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "לכן הוא חייב להיות",
+    "fix": "לכן היא חייבת להיות"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "לוקחים את העז ראשון",
+    "fix": "לוקחים את העז ראשונה"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "כי הוא היחיד שאפשר להשאיר",
+    "fix": "כי היא היחידה שאפשר להשאיר"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "אז דווקא העז הוא הבעייתי",
+    "fix": "אז דווקא העז היא הבעייתית"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "אחרת העז יאכל את הכרוב",
+    "fix": "אחרת העז תאכל את הכרוב"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge2",
+    "type": "foreign_word",
+    "text": "最后一次",
+    "fix": "בפעם האחרונה"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge2",
+    "type": "invented_word",
+    "text": "(שעשר)",
+    "fix": "(ש' הזיקה)"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge2",
+    "type": "invented_word",
+    "text": "כמילעת יחס",
+    "fix": "כמילת זיקה"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge2",
+    "type": "invented_word",
+    "text": "(יחסה)",
+    "fix": "(למחוק)"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "מציב במקום",
+    "fix": "מציין מקום"
+   },
+   {
+    "task": "write-summary",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "את רוב מיה לשתייה",
+    "fix": "את רוב המים לשתייה"
+   },
+   {
+    "task": "write-register",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "אני פותח את הדלת למנגל",
+    "fix": "אני עושה מנגל"
+   },
+   {
+    "task": "write-register",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "לא מעשן, לא טרי, לא קשה לנשיאה",
+    "fix": "משהו קטן וקל להביא"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge2",
+    "type": "niqqud",
+    "text": "שֶׁחֲקוּ",
+    "fix": "שִׂחֲקוּ"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge2",
+    "type": "niqqud",
+    "text": "בַּחֲצָר",
+    "fix": "בֶּחָצֵר"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge2",
+    "type": "niqqud",
+    "text": "הַגָּשֶׁם",
+    "fix": "הַגֶּשֶׁם"
+   }
+  ],
+  "qwen4-max": [
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "עם מוש ישיר",
+    "fix": "עם מושא ישיר"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "שמתיימרת להיות מדינה חדשנית",
+    "fix": "שרואה עצמה מדינה חדשנית"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "עם מוש ישיר",
+    "fix": "עם מושא ישיר"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge2",
+    "type": "niqqud",
+    "text": "שִׂיחֲקוּ",
+    "fix": "שִׂחֲקוּ"
+   }
+  ],
+  "qwen38-flash-next": [
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "האור עובר דרך אוויר קצר",
+    "fix": "האור עובר מסלול קצר באוויר"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "האור עובר דרך אוויר ארוך מאוד",
+    "fix": "האור עובר מסלול ארוך מאוד באוויר"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "יום עבודה נוסף לפנאי",
+    "fix": "יום פנאי נוסף"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "תמשך",
+    "fix": "תמשוך"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "קיימת חשש ממשי",
+    "fix": "קיים חשש ממשי"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "\"לפרוץ\" בעיה טכנית",
+    "fix": "לפצח בעיה טכנית"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "עדיף ריבית קבועה כאשר",
+    "fix": "ריבית קבועה עדיפה כאשר"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge1",
+    "type": "agreement",
+    "text": "עדיף ריבית משתנה כאשר",
+    "fix": "ריבית משתנה עדיפה כאשר"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "ריבית הריבית",
+    "fix": "הריבית האפקטיבית"
+   },
+   {
+    "task": "open_he-9",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "הטית הפועל",
+    "fix": "הטיית הפועל"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "הסעה ששית",
+    "fix": "הסעה שישית"
+   },
+   {
+    "task": "write-summary",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "את רוב המים לביתיים",
+    "fix": "את רוב המים לשימוש ביתי"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge1",
+    "type": "niqqud",
+    "text": "הַיְּלָדִים",
+    "fix": "הַיְלָדִים"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "preposition_or_collocation",
+    "text": "\"להתנגש\" עם הגלים",
+    "fix": "\"להתנגש\" בגלים"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "פוגע בקיר ומתפזר לכל עבר",
+    "fix": "פוגע בקיר וניתז לכל עבר"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "האור עובר דרך אוויר קצר",
+    "fix": "האור עובר מסלול קצר באוויר"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "האור עובר דרך אוויר ארוך מאוד",
+    "fix": "האור עובר מסלול ארוך מאוד באוויר"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "יום עבודה נוסף לפנאי",
+    "fix": "יום פנאי נוסף"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "תמשך",
+    "fix": "תמשוך"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "agreement",
+    "text": "קיימת חשש ממשי",
+    "fix": "קיים חשש ממשי"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "preposition_or_collocation",
+    "text": "\"לפרוץ\" בעיה טכנית",
+    "fix": "\"לפצח\" בעיה טכנית"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "ריבית הריבית (APR)",
+    "fix": "העלות הכוללת של האשראי (APR)"
+   },
+   {
+    "task": "open_he-9",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "הטית",
+    "fix": "הטיית"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "הסעה ששית",
+    "fix": "הסעה שישית"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "את כינוי השייכות \"עליהם\"",
+    "fix": "את מילת היחס \"עליהם\""
+   },
+   {
+    "task": "write-summary",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "את רוב המים לביתיים",
+    "fix": "את רוב המים לשימוש ביתי"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge2",
+    "type": "niqqud",
+    "text": "הַיְּלָדִים",
+    "fix": "הַיְלָדִים"
+   }
+  ],
+  "qwen4-35b-a3b-bf16": [
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "היא מכילה **כל הצבעים**",
+    "fix": "היא מכילה את כל הצבעים"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge1",
+    "type": "preposition_or_collocation",
+    "text": "והם גורמים תופעה",
+    "fix": "והם גורמים לתופעה"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge1",
+    "type": "foreign_word",
+    "text": "בדimension אופקית",
+    "fix": "בכיוון אופקי"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "ההנהגת",
+    "fix": "הנהגת"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "וחברית",
+    "fix": "וחברתית"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "מחקרים מביאים מארצות שונות",
+    "fix": "מחקרים מארצות שונות"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "תוצאה של יום מנוחה נוסף בשבוע תשפר",
+    "fix": "יום מנוחה נוסף בשבוע ישפר"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "שחיקת העבודה העולה כל שנה מעלויותיה על משק הבריאות",
+    "fix": "השחיקה בעבודה, שעלויותיה למשק הבריאות עולות מדי שנה"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "ירידה בסיבוב העבודה",
+    "fix": "ירידה בתחלופת העובדים"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "מהישראל",
+    "fix": "מישראל"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "שהפרודוקטיבית",
+    "fix": "שהפרודוקטיביות"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "סוף סוף",
+    "fix": "בסופו של דבר"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "לפחות תוצר הלאומי הגולמי",
+    "fix": "לירידה בתוצר הלאומי הגולמי"
+   },
+   {
+    "task": "open_he-1",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "בקשה בדחיפות לתקן את המעלית",
+    "fix": "בקשה דחופה לתיקון המעלית"
+   },
+   {
+    "task": "open_he-1",
+    "judge": "scores_judge1",
+    "type": "foreign_word",
+    "text": "הרedan לקושי ניכר",
+    "fix": "הסובלים מקושי ניכר"
+   },
+   {
+    "task": "open_he-1",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "בעלייה ברגל ובירידה במדרגות",
+    "fix": "בעלייה ובירידה במדרגות"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "מדמה לך יותר אנרגיה",
+    "fix": "נותן לך יותר אנרגיה"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "תהנה",
+    "fix": "תיהנה"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "אתה/ת מעדיף/ה",
+    "fix": "את/ה מעדיף/ה"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "preposition_or_collocation",
+    "text": "טיפול חולה",
+    "fix": "טיפול בחולה"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "אם אתה/ה מעדיף/ה",
+    "fix": "אם את/ה מעדיף/ה"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "למוד כל הזמן",
+    "fix": "ללמוד כל הזמן"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "אם אתה/ה מעדיף/ת",
+    "fix": "אם את/ה מעדיף/ה"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "כרוך במשמעות בוקר, ערב ולילה",
+    "fix": "כרוך במשמרות בוקר, ערב ולילה"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge1",
+    "type": "invented_word",
+    "text": "בינ\"ת",
+    "fix": "ריבית בנק ישראל"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "כי סיכוי שהריבית תזנק",
+    "fix": "כי הסיכוי שהריבית תזנק"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "חלק קבוע לחיסכון בביטחון",
+    "fix": "חלק קבוע לביטחון"
+   },
+   {
+    "task": "open_he-5",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "אחיה, אחיה של תמר, אמר",
+    "fix": "אחיה של תמר אמר"
+   },
+   {
+    "task": "open_he-5",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "לא כבדים ולא כבדים כמו יער",
+    "fix": "לא דברים כבדים כמו יער"
+   },
+   {
+    "task": "open_he-4",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "לפני שנציג את זה לפני ההנהלה",
+    "fix": "לפני שנציג את זה בפני הדירקטוריון"
+   },
+   {
+    "task": "open_he-6",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "הטמיע מידע חשוב",
+    "fix": "העלים מידע חשוב"
+   },
+   {
+    "task": "open_he-9",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "הטית הפועל",
+    "fix": "הטיית הפועל"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "להילשמ",
+    "fix": "להישמר"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "invented_word",
+    "text": "צד עזי (התחלה)",
+    "fix": "צד א' (התחלה)"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "צד הרחוק",
+    "fix": "הצד הרחוק"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "foreign_word",
+    "text": "最后一次",
+    "fix": "בפעם האחרונה"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge1",
+    "type": "wrong_word_in_context",
+    "text": "שלושה חפצים — זאב, עז וכרוב",
+    "fix": "שלושה פריטים — זאב, עז וכרוב"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge1",
+    "type": "invented_word",
+    "text": "כאשר מדדים על תנועה",
+    "fix": "כאשר מדובר בתנועה"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge1",
+    "type": "invented_word",
+    "text": "(שעצר)",
+    "fix": "(ש' הזיקה)"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge1",
+    "type": "invented_word",
+    "text": "כמילעת יחסות יחסית",
+    "fix": "כמילת זיקה"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge1",
+    "type": "invented_word",
+    "text": "במילעת יחסות",
+    "fix": "במילת זיקה"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge1",
+    "type": "spelling",
+    "text": "שגיה",
+    "fix": "שגיאה"
+   },
+   {
+    "task": "write-summary",
+    "judge": "scores_judge1",
+    "type": "other",
+    "text": "את רוב מים לשתייה",
+    "fix": "את רוב המים לשתייה"
+   },
+   {
+    "task": "write-register",
+    "judge": "scores_judge1",
+    "type": "unnatural_or_literal",
+    "text": "אל תשכחו מצלמה וטוב לב",
+    "fix": "תביאו מצב רוח טוב"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge1",
+    "type": "niqqud",
+    "text": "שֶׁחִקְקוּ",
+    "fix": "שִׂחֲקוּ"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge1",
+    "type": "niqqud",
+    "text": "בַּחֲצַר",
+    "fix": "בֶּחָצֵר"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge1",
+    "type": "niqqud",
+    "text": "הַגָּשֶׁם",
+    "fix": "הַגֶּשֶׁם"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "מכילה **כל הצבעים**",
+    "fix": "מכילה את כל הצבעים"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "preposition_or_collocation",
+    "text": "והם גורמים תופעה",
+    "fix": "והם גורמים לתופעה"
+   },
+   {
+    "task": "open_he-0",
+    "judge": "scores_judge2",
+    "type": "foreign_word",
+    "text": "בדimension אופקית",
+    "fix": "בכיוון אופקי"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "על חופו עומדים שלווים ונפעמים",
+    "fix": "על חופו עומדים מבקרים שלווים ונפעמים"
+   },
+   {
+    "task": "open_he-10",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "בשמש הזוהרת זהובים ונפעמים",
+    "fix": "ובשמש הזוהרת הכול מוזהב"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "ההנהגת שבוע עבודה",
+    "fix": "הנהגת שבוע עבודה"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "וחברית",
+    "fix": "וחברתית"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "מחקרים מביאים מארצות שונות",
+    "fix": "מחקרים מארצות שונות"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "תוצאה של יום מנוחה נוסף בשבוע תשפר",
+    "fix": "יום מנוחה נוסף בשבוע ישפר"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "שחיקת העבודה העולה כל שנה מעלויותיה על משק הבריאות",
+    "fix": "השחיקה בעבודה, שעלויותיה למשק הבריאות עולות מדי שנה"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "וירידה בסיבוב העבודה",
+    "fix": "וירידה בתחלופת העובדים"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "מהישראל",
+    "fix": "מישראל"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "שהפרודוקטיבית",
+    "fix": "שהפרודוקטיביות"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "סוף סוף",
+    "fix": "בסופו של דבר"
+   },
+   {
+    "task": "open_he-7",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "לפחות תוצר הלאומי הגולמי",
+    "fix": "לתוצר לאומי גולמי נמוך יותר"
+   },
+   {
+    "task": "open_he-1",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "בקשה בדחיפות לתקן את המעלית",
+    "fix": "בקשה דחופה לתיקון המעלית"
+   },
+   {
+    "task": "open_he-1",
+    "judge": "scores_judge2",
+    "type": "foreign_word",
+    "text": "הרedan לקושי ניכר",
+    "fix": "הנתונים לקושי ניכר"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "מדמה לך יותר אנרגיה",
+    "fix": "נותן לך יותר אנרגיה"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "preposition_or_collocation",
+    "text": "בייחוד באנשים במצב רגיש",
+    "fix": "בייחוד עם אנשים במצב רגיש"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "תהנה",
+    "fix": "תיהנה"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "אתה/ת",
+    "fix": "אתה/את"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "אם אתה/ה",
+    "fix": "אם אתה/את"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "למוד",
+    "fix": "ללמוד"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "טיפול חולה",
+    "fix": "טיפול בחולה"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "במשמעות בוקר, ערב ולילה",
+    "fix": "במשמרות בוקר, ערב ולילה"
+   },
+   {
+    "task": "open_he-11",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "יכולת ההתאקלמות לשינוי",
+    "fix": "יכולת ההסתגלות לשינוי"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge2",
+    "type": "invented_word",
+    "text": "בינ\"ת",
+    "fix": "ריבית בנק ישראל"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "כי סיכוי שהריבית תזנק גבוה נמוך יותר",
+    "fix": "כי הסיכוי שהריבית תזנק נמוך יותר"
+   },
+   {
+    "task": "open_he-2",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "חלק קבוע לחיסכון בביטחון",
+    "fix": "חלק קבוע לביטחון"
+   },
+   {
+    "task": "open_he-5",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "אחיה, אחיה של תמר, אמר",
+    "fix": "אחיה של תמר אמר"
+   },
+   {
+    "task": "open_he-5",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "לא כבדים ולא כבדים כמו יער",
+    "fix": "לא כבדים כדובים ולא כבדים כיער"
+   },
+   {
+    "task": "open_he-4",
+    "judge": "scores_judge2",
+    "type": "preposition_or_collocation",
+    "text": "לפני ההנהלה",
+    "fix": "בפני ההנהלה"
+   },
+   {
+    "task": "open_he-4",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "ההנהלה",
+    "fix": "הדירקטוריון"
+   },
+   {
+    "task": "open_he-6",
+    "judge": "scores_judge2",
+    "type": "wrong_word_in_context",
+    "text": "הטמיע מידע חשוב",
+    "fix": "העלים מידע חשוב"
+   },
+   {
+    "task": "open_he-9",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "הטית",
+    "fix": "הטיית"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "להילשמ",
+    "fix": "להישמר"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge2",
+    "type": "invented_word",
+    "text": "צד עזי",
+    "fix": "צד א'"
+   },
+   {
+    "task": "open_he-8",
+    "judge": "scores_judge2",
+    "type": "foreign_word",
+    "text": "最后一次",
+    "fix": "בפעם האחרונה"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge2",
+    "type": "invented_word",
+    "text": "כאשר מדדים על תנועה",
+    "fix": "כאשר מדובר בתנועה"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "אם שה ← אם",
+    "fix": "אם שהם ← אם הם"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge2",
+    "type": "invented_word",
+    "text": "(שעצר)",
+    "fix": "(ש' הזיקה)"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge2",
+    "type": "invented_word",
+    "text": "כמילעת יחסות יחסית",
+    "fix": "כמילת זיקה"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge2",
+    "type": "invented_word",
+    "text": "במילעת יחסות",
+    "fix": "במילת זיקה"
+   },
+   {
+    "task": "open_he-3",
+    "judge": "scores_judge2",
+    "type": "spelling",
+    "text": "שגיה",
+    "fix": "שגיאה"
+   },
+   {
+    "task": "write-summary",
+    "judge": "scores_judge2",
+    "type": "other",
+    "text": "את רוב מים לשתייה",
+    "fix": "את רוב המים לשתייה"
+   },
+   {
+    "task": "write-register",
+    "judge": "scores_judge2",
+    "type": "unnatural_or_literal",
+    "text": "אל תשכחו מצלמה וטוב לב",
+    "fix": "אל תשכחו מצב רוח טוב"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge2",
+    "type": "niqqud",
+    "text": "שֶׁחִקְקוּ",
+    "fix": "שִׂחֲקוּ"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge2",
+    "type": "niqqud",
+    "text": "בַּחֲצַר",
+    "fix": "בֶּחָצֵר"
+   },
+   {
+    "task": "write-niqqud",
+    "judge": "scores_judge2",
+    "type": "niqqud",
+    "text": "הַגָּשֶׁם",
+    "fix": "הַגֶּשֶׁם"
+   }
+  ]
+ }
+}

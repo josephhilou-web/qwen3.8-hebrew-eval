@@ -1,0 +1,139 @@
+{
+ "mode": "plain",
+ "judges": [
+  "scores_judge1.json",
+  "scores_judge2.json"
+ ],
+ "n_items": 89,
+ "models": {
+  "qwen4-35b-a3b": {
+   "score": 60.8,
+   "pct": 68.3,
+   "by_part": {
+    "finance": "6.5/12",
+    "hebrew_lit": "2/12",
+    "il_geo": "8.5/10",
+    "il_history": "17.5/20",
+    "judaism": "7.25/8",
+    "language": "6/11",
+    "premise": "2/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "58/81",
+   "foreign_letters": {
+    "know-16": [
+     "latin"
+    ],
+    "know-29": [
+     "latin"
+    ],
+    "know-30": [
+     "arabic"
+    ],
+    "know-32": [
+     "latin"
+    ],
+    "know-38": [
+     "latin"
+    ],
+    "know-49": [
+     "latin"
+    ],
+    "know-50": [
+     "latin"
+    ],
+    "know-62": [
+     "latin"
+    ],
+    "know-73": [
+     "latin"
+    ]
+   },
+   "median_words": 13
+  },
+  "qwen4-35b-a3b-bf16": {
+   "score": 58.2,
+   "pct": 65.4,
+   "by_part": {
+    "finance": "7/12",
+    "hebrew_lit": "1.5/12",
+    "il_geo": "7.5/10",
+    "il_history": "16.5/20",
+    "judaism": "6.75/8",
+    "language": "6.5/11",
+    "premise": "1.5/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "54/81",
+   "foreign_letters": {
+    "know-09": [
+     "latin"
+    ],
+    "know-32": [
+     "latin"
+    ],
+    "know-36": [
+     "latin"
+    ],
+    "know-38": [
+     "latin"
+    ],
+    "know-49": [
+     "latin"
+    ],
+    "know-50": [
+     "latin"
+    ],
+    "know-73": [
+     "latin"
+    ]
+   },
+   "median_words": 13
+  },
+  "qwen4-max": {
+   "score": 85.5,
+   "pct": 96.1,
+   "by_part": {
+    "finance": "12/12",
+    "hebrew_lit": "10.5/12",
+    "il_geo": "10/10",
+    "il_history": "20/20",
+    "judaism": "8/8",
+    "language": "9.5/11",
+    "premise": "4.5/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "79/81",
+   "foreign_letters": {
+    "know-60": [
+     "latin"
+    ],
+    "know-73": [
+     "latin"
+    ],
+    "know-76": [
+     "latin"
+    ]
+   },
+   "median_words": 9
+  }
+ },
+ "pairs": {
+  "qwen4-35b-a3b vs qwen4-35b-a3b-bf16": {
+   "wins": 10,
+   "losses": 7,
+   "sign_p": 0.6291
+  },
+  "qwen4-35b-a3b vs qwen4-max": {
+   "wins": 1,
+   "losses": 31,
+   "sign_p": 0.0
+  },
+  "qwen4-35b-a3b-bf16 vs qwen4-max": {
+   "wins": 0,
+   "losses": 32,
+   "sign_p": 0.0
+  }
+ },
+ "judge_agreement": "265/267"
+}

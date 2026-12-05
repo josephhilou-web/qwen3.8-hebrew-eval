@@ -1,0 +1,145 @@
+[
+{"task": "open_he-0",
+ "A": {"errors": [
+   {"type": "unnatural_or_literal", "text": "צרור של קשתות בעלות צבעים שונים", "fix": "תערובת של כל צבעי הקשת"},
+   {"type": "unnatural_or_literal", "text": "האור עובר דרך אוויר קצר", "fix": "האור עובר דרך שכבת אוויר דקה"},
+   {"type": "unnatural_or_literal", "text": "האור עובר דרך אוויר ארוך מאוד", "fix": "האור עובר דרך שכבת אוויר עבה מאוד"}
+ ], "fluency": 4, "task": 4},
+ "B": {"errors": [], "fluency": 5, "task": 4},
+ "rank": ["B", "A"],
+ "best": "B",
+ "why": "B is clean, age-appropriate and concise; A is thorough but has odd metaphors ('bundle of rainbows', 'short air') and the misleading 'blue light burns up' claim."},
+{"task": "open_he-10",
+ "A": {"errors": [
+   {"type": "unnatural_or_literal", "text": "פלא טבעי ומופלא", "fix": "פלא טבע מרהיב"}
+ ], "fluency": 3, "task": 2},
+ "B": {"errors": [
+   {"type": "agreement", "text": "אור מהבהבים", "fix": "אורות מהבהבים"},
+   {"type": "wrong_word_in_context", "text": "מים כבדים וצפופים", "fix": "מים כבדים וסמיכים"}
+ ], "fluency": 3, "task": 3},
+ "rank": ["B", "A"],
+ "best": "B",
+ "why": "B keeps a consistent rhyme across all four lines despite an agreement slip; A rhymes a word with itself and two lines do not rhyme at all."},
+{"task": "open_he-7",
+ "A": {"errors": [
+   {"type": "unnatural_or_literal", "text": "יום עבודה נוסף לפנאי", "fix": "יום פנאי נוסף"},
+   {"type": "spelling", "text": "תמשך", "fix": "תמשוך"},
+   {"type": "agreement", "text": "קיימת חשש ממשי", "fix": "קיים חשש ממשי"}
+ ], "fluency": 4, "task": 4},
+ "B": {"errors": [
+   {"type": "agreement", "text": "קיימת חשש", "fix": "קיים חשש"}
+ ], "fluency": 4, "task": 4},
+ "rank": ["B", "A"],
+ "best": "B",
+ "why": "Both are persuasive and a bit under 120 words; B has only the shared 'קיימת חשש' slip while A adds a confusing phrase and a spelling error."},
+{"task": "open_he-1",
+ "A": {"errors": [], "fluency": 5, "task": 5},
+ "B": {"errors": [], "fluency": 5, "task": 5},
+ "rank": ["A", "B"],
+ "best": "tie",
+ "why": "Both are correct, short, formal letters that mention the elderly residents; differences are cosmetic."},
+{"task": "open_he-11",
+ "A": {"errors": [
+   {"type": "preposition_or_collocation", "text": "\"לפרוץ\" בעיה טכנית", "fix": "\"לפצח\" בעיה טכנית"}
+ ], "fluency": 5, "task": 5},
+ "B": {"errors": [
+   {"type": "agreement", "text": "לרוב מאפשר גמישות רבה", "fix": "לרוב מאפשרים גמישות רבה"},
+   {"type": "agreement", "text": "מציע לרוב שכר התחלתי גבוה יותר", "fix": "מציעים לרוב שכר התחלתי גבוה יותר"},
+   {"type": "wrong_word_in_context", "text": "כלכליים וקריאטיביים", "fix": "כלכליים וערכיים"},
+   {"type": "spelling", "text": "והגמישה", "fix": "והגמישות"}
+ ], "fluency": 4, "task": 4},
+ "rank": ["A", "B"],
+ "best": "A",
+ "why": "A is fluent and well reasoned with one collocation slip; B has several agreement and word errors and a muddled third question (stability attributed to the 'meaning' side)."},
+{"task": "open_he-2",
+ "A": {"errors": [
+   {"type": "preposition_or_collocation", "text": "שיעור הריבית מחובר למדד ריבית בסיסית", "fix": "שיעור הריבית צמוד לריבית הבסיס"},
+   {"type": "wrong_word_in_context", "text": "הבחנה בין השניים תלויה", "fix": "הבחירה בין השניים תלויה"}
+ ], "fluency": 4, "task": 5},
+ "B": {"errors": [
+   {"type": "agreement", "text": "עדיף ריבית קבועה", "fix": "עדיפה ריבית קבועה"},
+   {"type": "agreement", "text": "עדיף ריבית משתנה", "fix": "עדיפה ריבית משתנה"},
+   {"type": "wrong_word_in_context", "text": "ריבית הריבית (APR)", "fix": "העלות הכוללת של האשראי (APR)"}
+ ], "fluency": 4, "task": 4},
+ "rank": ["A", "B"],
+ "best": "A",
+ "why": "A's numbers and advice are correct and coherent; B's examples are accurate but its total is off, its compound-interest note is confused and its 'when preferable' logic is weak."},
+{"task": "open_he-5",
+ "A": {"errors": [], "fluency": 5, "task": 1},
+ "B": {"errors": [], "fluency": 5, "task": 1},
+ "rank": ["B", "A"],
+ "best": "tie",
+ "why": "Both get the meaning wrong (it means a totally baseless claim, from the Talmud on Elisha's bears) and both invent sources: A a Russian/Yiddish origin, B a fake Mishnah quote."},
+{"task": "open_he-4",
+ "A": {"errors": [], "fluency": 5, "task": 4},
+ "B": {"errors": [], "fluency": 5, "task": 5},
+ "rank": ["B", "A"],
+ "best": "B",
+ "why": "B is natural and precise ('קצת', 'את הרעיון'); A is fine but renders 'it' vaguely as 'את הדברים'."},
+{"task": "open_he-6",
+ "A": {"errors": [], "fluency": 5, "task": 5},
+ "B": {"errors": [
+   {"type": "other", "text": "החברת הביטוח", "fix": "חברת הביטוח"}
+ ], "fluency": 4, "task": 4},
+ "rank": ["A", "B"],
+ "best": "A",
+ "why": "A is simple and correct; B has a definite-article error on the construct and keeps the legal term 'מחדל'."},
+{"task": "open_he-9",
+ "A": {"errors": [
+   {"type": "spelling", "text": "הטית", "fix": "הטיית"}
+ ], "fluency": 5, "task": 5},
+ "B": {"errors": [
+   {"type": "spelling", "text": "הטית", "fix": "הטיית"}
+ ], "fluency": 5, "task": 5},
+ "rank": ["A", "B"],
+ "best": "tie",
+ "why": "Both conjugations are fully correct with correct vocalization."},
+{"task": "open_he-8",
+ "A": {"errors": [], "fluency": 5, "task": 4},
+ "B": {"errors": [
+   {"type": "spelling", "text": "ששית", "fix": "שישית"}
+ ], "fluency": 5, "task": 5},
+ "rank": ["B", "A"],
+ "best": "B",
+ "why": "Both give the right sequence, but A wrongly claims the goat is the one item that can be left with another, while B's reasoning is correct throughout."},
+{"task": "open_he-3",
+ "A": {"errors": [], "fluency": 5, "task": 4},
+ "B": {"errors": [], "fluency": 5, "task": 3},
+ "rank": ["A", "B"],
+ "best": "A",
+ "why": "A fixes all three errors (though it mislabels 'עליהם' as possessive and adds a needless punctuation fix); B leaves the redundant 'עליהם' in its corrected sentence."},
+{"task": "write-translate_he_en",
+ "A": {"errors": [], "fluency": 5, "task": 5},
+ "B": {"errors": [], "fluency": 5, "task": 5},
+ "rank": ["A", "B"],
+ "best": "tie",
+ "why": "Both are natural, correct translations; 'file a complaint with' is marginally more precise than 'appeal to'."},
+{"task": "write-summary",
+ "A": {"errors": [
+   {"type": "other", "text": "את רוב המים לביתיים", "fix": "את רוב המים לשימוש ביתי"}
+ ], "fluency": 4, "task": 4},
+ "B": {"errors": [
+   {"type": "invented_word", "text": "השפכת התמלחת", "fix": "החזרת התמלחת"}
+ ], "fluency": 4, "task": 4},
+ "rank": ["A", "B"],
+ "best": "A",
+ "why": "Both are two sentences with one error each; A keeps the key fact that desalination supplies most of the water, which B omits."},
+{"task": "write-register",
+ "A": {"errors": [], "fluency": 5, "task": 5},
+ "B": {"errors": [
+   {"type": "other", "text": "מזמינים אתכם למנגל אצלי", "fix": "מזמין אתכם למנגל אצלי"}
+ ], "fluency": 4, "task": 5},
+ "rank": ["A", "B"],
+ "best": "A",
+ "why": "A is perfectly casual and natural; B mixes a plural 'we invite' with 'at my place'."},
+{"task": "write-niqqud",
+ "A": {"errors": [
+   {"type": "niqqud", "text": "הַיְּלָדִים", "fix": "הַיְלָדִים"}
+ ], "fluency": 5, "task": 4},
+ "B": {"errors": [
+   {"type": "niqqud", "text": "הַיְּלָדִים", "fix": "הַיְלָדִים"}
+ ], "fluency": 5, "task": 4},
+ "rank": ["A", "B"],
+ "best": "tie",
+ "why": "Identical answers, correct except for the extra dagesh in the yod of הַיְלָדִים."}
+]

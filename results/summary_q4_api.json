@@ -1,0 +1,2706 @@
+{
+ "accuracy": {
+  "gemma4-26b-a4b|language|nothink": {
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 24,
+    "n": 28,
+    "pct": 85.7
+   },
+   "numerals": {
+    "correct": 3,
+    "n": 4,
+    "pct": 75.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 3,
+    "n": 4,
+    "pct": 75.0
+   },
+   "spelling": {
+    "correct": 0,
+    "n": 2,
+    "pct": 0.0
+   }
+  },
+  "qwen38-27b|language|nothink": {
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 25,
+    "n": 28,
+    "pct": 89.3
+   },
+   "numerals": {
+    "correct": 3,
+    "n": 4,
+    "pct": 75.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 1,
+    "n": 2,
+    "pct": 50.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 3,
+    "n": 4,
+    "pct": 75.0
+   },
+   "spelling": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   }
+  },
+  "qwen38-flash-next-alibaba|language|nothink": {
+   "numerals": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 27,
+    "n": 28,
+    "pct": 96.4
+   },
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "spelling": {
+    "correct": 1,
+    "n": 2,
+    "pct": 50.0
+   }
+  },
+  "qwen38-flash-next|language|nothink": {
+   "numerals": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 27,
+    "n": 28,
+    "pct": 96.4
+   },
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "spelling": {
+    "correct": 1,
+    "n": 2,
+    "pct": 50.0
+   }
+  },
+  "qwen4-35b-a3b-bf16|language|nothink": {
+   "numerals": {
+    "correct": 2,
+    "n": 4,
+    "pct": 50.0
+   },
+   "ALL": {
+    "correct": 23,
+    "n": 28,
+    "pct": 82.1
+   },
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 2,
+    "n": 4,
+    "pct": 50.0
+   },
+   "spelling": {
+    "correct": 1,
+    "n": 2,
+    "pct": 50.0
+   }
+  },
+  "qwen4-35b-a3b|language|nothink": {
+   "numerals": {
+    "correct": 2,
+    "n": 4,
+    "pct": 50.0
+   },
+   "ALL": {
+    "correct": 21,
+    "n": 28,
+    "pct": 75.0
+   },
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 1,
+    "n": 2,
+    "pct": 50.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 3,
+    "n": 4,
+    "pct": 75.0
+   },
+   "roots": {
+    "correct": 2,
+    "n": 3,
+    "pct": 66.7
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 2,
+    "n": 4,
+    "pct": 50.0
+   },
+   "spelling": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   }
+  },
+  "qwen4-max|language|nothink": {
+   "numerals": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 28,
+    "n": 28,
+    "pct": 100.0
+   },
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "spelling": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   }
+  },
+  "gemma4-26b-a4b|language|think": {
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 26,
+    "n": 28,
+    "pct": 92.9
+   },
+   "numerals": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 3,
+    "n": 4,
+    "pct": 75.0
+   },
+   "spelling": {
+    "correct": 1,
+    "n": 2,
+    "pct": 50.0
+   }
+  },
+  "qwen38-27b|language|think": {
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 27,
+    "n": 28,
+    "pct": 96.4
+   },
+   "numerals": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 1,
+    "n": 2,
+    "pct": 50.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "spelling": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   }
+  },
+  "qwen38-flash-next-alibaba|language|think": {
+   "numerals": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 27,
+    "n": 28,
+    "pct": 96.4
+   },
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "spelling": {
+    "correct": 1,
+    "n": 2,
+    "pct": 50.0
+   }
+  },
+  "qwen38-flash-next|language|think": {
+   "numerals": {
+    "correct": 3,
+    "n": 4,
+    "pct": 75.0
+   },
+   "ALL": {
+    "correct": 27,
+    "n": 28,
+    "pct": 96.4
+   },
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "spelling": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   }
+  },
+  "qwen4-35b-a3b-bf16|language|think": {
+   "numerals": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 25,
+    "n": 28,
+    "pct": 89.3
+   },
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 2,
+    "n": 3,
+    "pct": 66.7
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 3,
+    "n": 4,
+    "pct": 75.0
+   },
+   "spelling": {
+    "correct": 1,
+    "n": 2,
+    "pct": 50.0
+   }
+  },
+  "qwen4-35b-a3b|language|think": {
+   "numerals": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 27,
+    "n": 28,
+    "pct": 96.4
+   },
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 3,
+    "n": 4,
+    "pct": 75.0
+   },
+   "spelling": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   }
+  },
+  "qwen4-max|language|think": {
+   "numerals": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 28,
+    "n": 28,
+    "pct": 100.0
+   },
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "spelling": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   }
+  },
+  "gemma4-26b-a4b|language|tuned": {
+   "numerals": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 27,
+    "n": 28,
+    "pct": 96.4
+   },
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 3,
+    "n": 4,
+    "pct": 75.0
+   },
+   "spelling": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   }
+  },
+  "qwen38-27b|language|tuned": {
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 26,
+    "n": 28,
+    "pct": 92.9
+   },
+   "numerals": {
+    "correct": 3,
+    "n": 4,
+    "pct": 75.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 1,
+    "n": 2,
+    "pct": 50.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "spelling": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   }
+  },
+  "qwen38-flash-next-alibaba|language|tuned": {
+   "numerals": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 28,
+    "n": 28,
+    "pct": 100.0
+   },
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "spelling": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   }
+  },
+  "qwen38-flash-next|language|tuned": {
+   "numerals": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 28,
+    "n": 28,
+    "pct": 100.0
+   },
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "spelling": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   }
+  },
+  "qwen4-35b-a3b-bf16|language|tuned": {
+   "numerals": {
+    "correct": 2,
+    "n": 4,
+    "pct": 50.0
+   },
+   "ALL": {
+    "correct": 20,
+    "n": 28,
+    "pct": 71.4
+   },
+   "agreement": {
+    "correct": 3,
+    "n": 4,
+    "pct": 75.0
+   },
+   "construct_state": {
+    "correct": 1,
+    "n": 2,
+    "pct": 50.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 1,
+    "n": 2,
+    "pct": 50.0
+   },
+   "idioms": {
+    "correct": 2,
+    "n": 4,
+    "pct": 50.0
+   },
+   "spelling": {
+    "correct": 1,
+    "n": 2,
+    "pct": 50.0
+   }
+  },
+  "qwen4-35b-a3b|language|tuned": {
+   "numerals": {
+    "correct": 3,
+    "n": 4,
+    "pct": 75.0
+   },
+   "ALL": {
+    "correct": 23,
+    "n": 28,
+    "pct": 82.1
+   },
+   "agreement": {
+    "correct": 3,
+    "n": 4,
+    "pct": 75.0
+   },
+   "construct_state": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 2,
+    "n": 3,
+    "pct": 66.7
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 3,
+    "n": 4,
+    "pct": 75.0
+   },
+   "spelling": {
+    "correct": 1,
+    "n": 2,
+    "pct": 50.0
+   }
+  },
+  "qwen4-max|language|tuned": {
+   "numerals": {
+    "correct": 3,
+    "n": 4,
+    "pct": 75.0
+   },
+   "ALL": {
+    "correct": 27,
+    "n": 28,
+    "pct": 96.4
+   },
+   "agreement": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "construct_state": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "prepositions": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "verb_forms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "roots": {
+    "correct": 3,
+    "n": 3,
+    "pct": 100.0
+   },
+   "homographs": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   },
+   "idioms": {
+    "correct": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "spelling": {
+    "correct": 2,
+    "n": 2,
+    "pct": 100.0
+   }
+  },
+  "gemma4-26b-a4b|reasoning|think": {
+   "math_he": {
+    "correct": 12,
+    "n": 12,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 29,
+    "n": 36,
+    "pct": 80.6
+   },
+   "include_logic": {
+    "correct": 7,
+    "n": 12,
+    "pct": 58.3
+   },
+   "gmmlu_stem": {
+    "correct": 6,
+    "n": 6,
+    "pct": 100.0
+   },
+   "include_driving": {
+    "correct": 4,
+    "n": 6,
+    "pct": 66.7
+   }
+  },
+  "qwen38-27b|reasoning|think": {
+   "math_he": {
+    "correct": 12,
+    "n": 12,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 29,
+    "n": 36,
+    "pct": 80.6
+   },
+   "include_logic": {
+    "correct": 6,
+    "n": 12,
+    "pct": 50.0
+   },
+   "include_driving": {
+    "correct": 5,
+    "n": 6,
+    "pct": 83.3
+   },
+   "gmmlu_stem": {
+    "correct": 6,
+    "n": 6,
+    "pct": 100.0
+   }
+  },
+  "qwen38-flash-next-alibaba|reasoning|think": {
+   "math_he": {
+    "correct": 12,
+    "n": 12,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 28,
+    "n": 36,
+    "pct": 77.8
+   },
+   "include_logic": {
+    "correct": 6,
+    "n": 12,
+    "pct": 50.0
+   },
+   "gmmlu_stem": {
+    "correct": 6,
+    "n": 6,
+    "pct": 100.0
+   },
+   "include_driving": {
+    "correct": 4,
+    "n": 6,
+    "pct": 66.7
+   }
+  },
+  "qwen38-flash-next|reasoning|think": {
+   "math_he": {
+    "correct": 12,
+    "n": 12,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 28,
+    "n": 36,
+    "pct": 77.8
+   },
+   "include_logic": {
+    "correct": 5,
+    "n": 12,
+    "pct": 41.7
+   },
+   "gmmlu_stem": {
+    "correct": 6,
+    "n": 6,
+    "pct": 100.0
+   },
+   "include_driving": {
+    "correct": 5,
+    "n": 6,
+    "pct": 83.3
+   }
+  },
+  "qwen4-35b-a3b-bf16|reasoning|think": {
+   "math_he": {
+    "correct": 12,
+    "n": 12,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 30,
+    "n": 36,
+    "pct": 83.3
+   },
+   "include_logic": {
+    "correct": 7,
+    "n": 12,
+    "pct": 58.3
+   },
+   "gmmlu_stem": {
+    "correct": 6,
+    "n": 6,
+    "pct": 100.0
+   },
+   "include_driving": {
+    "correct": 5,
+    "n": 6,
+    "pct": 83.3
+   }
+  },
+  "qwen4-35b-a3b|reasoning|think": {
+   "math_he": {
+    "correct": 12,
+    "n": 12,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 29,
+    "n": 36,
+    "pct": 80.6
+   },
+   "include_logic": {
+    "correct": 6,
+    "n": 12,
+    "pct": 50.0
+   },
+   "gmmlu_stem": {
+    "correct": 6,
+    "n": 6,
+    "pct": 100.0
+   },
+   "include_driving": {
+    "correct": 5,
+    "n": 6,
+    "pct": 83.3
+   }
+  },
+  "qwen4-max|reasoning|think": {
+   "math_he": {
+    "correct": 12,
+    "n": 12,
+    "pct": 100.0
+   },
+   "ALL": {
+    "correct": 30,
+    "n": 36,
+    "pct": 83.3
+   },
+   "include_logic": {
+    "correct": 7,
+    "n": 12,
+    "pct": 58.3
+   },
+   "gmmlu_stem": {
+    "correct": 6,
+    "n": 6,
+    "pct": 100.0
+   },
+   "include_driving": {
+    "correct": 5,
+    "n": 6,
+    "pct": 83.3
+   }
+  }
+ },
+ "paired": {
+  "language|nothink|qwen38-27b|qwen38-flash-next": {
+   "a": "qwen38-27b",
+   "b": "qwen38-flash-next",
+   "n": 28,
+   "only_a": 1,
+   "only_b": 3,
+   "both": 24,
+   "neither": 0,
+   "sign_p": 0.625
+  },
+  "language|nothink|qwen38-27b|gemma4-26b-a4b": {
+   "a": "qwen38-27b",
+   "b": "gemma4-26b-a4b",
+   "n": 28,
+   "only_a": 4,
+   "only_b": 3,
+   "both": 21,
+   "neither": 0,
+   "sign_p": 1.0
+  },
+  "language|nothink|qwen38-27b|qwen4-35b-a3b": {
+   "a": "qwen38-27b",
+   "b": "qwen4-35b-a3b",
+   "n": 28,
+   "only_a": 6,
+   "only_b": 2,
+   "both": 19,
+   "neither": 1,
+   "sign_p": 0.289
+  },
+  "language|nothink|qwen38-flash-next|gemma4-26b-a4b": {
+   "a": "qwen38-flash-next",
+   "b": "gemma4-26b-a4b",
+   "n": 28,
+   "only_a": 3,
+   "only_b": 0,
+   "both": 24,
+   "neither": 1,
+   "sign_p": 0.25
+  },
+  "language|nothink|qwen38-flash-next|qwen4-35b-a3b": {
+   "a": "qwen38-flash-next",
+   "b": "qwen4-35b-a3b",
+   "n": 28,
+   "only_a": 7,
+   "only_b": 1,
+   "both": 20,
+   "neither": 0,
+   "sign_p": 0.07
+  },
+  "language|nothink|gemma4-26b-a4b|qwen4-35b-a3b": {
+   "a": "gemma4-26b-a4b",
+   "b": "qwen4-35b-a3b",
+   "n": 28,
+   "only_a": 6,
+   "only_b": 3,
+   "both": 18,
+   "neither": 1,
+   "sign_p": 0.508
+  },
+  "language|think|qwen38-27b|qwen38-flash-next": {
+   "a": "qwen38-27b",
+   "b": "qwen38-flash-next",
+   "n": 28,
+   "only_a": 1,
+   "only_b": 1,
+   "both": 26,
+   "neither": 0,
+   "sign_p": 1.0
+  },
+  "language|think|qwen38-27b|gemma4-26b-a4b": {
+   "a": "qwen38-27b",
+   "b": "gemma4-26b-a4b",
+   "n": 28,
+   "only_a": 2,
+   "only_b": 1,
+   "both": 25,
+   "neither": 0,
+   "sign_p": 1.0
+  },
+  "language|think|qwen38-27b|qwen4-35b-a3b": {
+   "a": "qwen38-27b",
+   "b": "qwen4-35b-a3b",
+   "n": 28,
+   "only_a": 1,
+   "only_b": 1,
+   "both": 26,
+   "neither": 0,
+   "sign_p": 1.0
+  },
+  "language|think|qwen38-flash-next|gemma4-26b-a4b": {
+   "a": "qwen38-flash-next",
+   "b": "gemma4-26b-a4b",
+   "n": 28,
+   "only_a": 2,
+   "only_b": 1,
+   "both": 25,
+   "neither": 0,
+   "sign_p": 1.0
+  },
+  "language|think|qwen38-flash-next|qwen4-35b-a3b": {
+   "a": "qwen38-flash-next",
+   "b": "qwen4-35b-a3b",
+   "n": 28,
+   "only_a": 1,
+   "only_b": 1,
+   "both": 26,
+   "neither": 0,
+   "sign_p": 1.0
+  },
+  "language|think|gemma4-26b-a4b|qwen4-35b-a3b": {
+   "a": "gemma4-26b-a4b",
+   "b": "qwen4-35b-a3b",
+   "n": 28,
+   "only_a": 1,
+   "only_b": 2,
+   "both": 25,
+   "neither": 0,
+   "sign_p": 1.0
+  },
+  "language|tuned|qwen38-27b|qwen38-flash-next": {
+   "a": "qwen38-27b",
+   "b": "qwen38-flash-next",
+   "n": 28,
+   "only_a": 0,
+   "only_b": 2,
+   "both": 26,
+   "neither": 0,
+   "sign_p": 0.5
+  },
+  "language|tuned|qwen38-27b|gemma4-26b-a4b": {
+   "a": "qwen38-27b",
+   "b": "gemma4-26b-a4b",
+   "n": 28,
+   "only_a": 1,
+   "only_b": 2,
+   "both": 25,
+   "neither": 0,
+   "sign_p": 1.0
+  },
+  "language|tuned|qwen38-27b|qwen4-35b-a3b": {
+   "a": "qwen38-27b",
+   "b": "qwen4-35b-a3b",
+   "n": 28,
+   "only_a": 5,
+   "only_b": 2,
+   "both": 21,
+   "neither": 0,
+   "sign_p": 0.453
+  },
+  "language|tuned|qwen38-flash-next|gemma4-26b-a4b": {
+   "a": "qwen38-flash-next",
+   "b": "gemma4-26b-a4b",
+   "n": 28,
+   "only_a": 1,
+   "only_b": 0,
+   "both": 27,
+   "neither": 0,
+   "sign_p": 1.0
+  },
+  "language|tuned|qwen38-flash-next|qwen4-35b-a3b": {
+   "a": "qwen38-flash-next",
+   "b": "qwen4-35b-a3b",
+   "n": 28,
+   "only_a": 5,
+   "only_b": 0,
+   "both": 23,
+   "neither": 0,
+   "sign_p": 0.062
+  },
+  "language|tuned|gemma4-26b-a4b|qwen4-35b-a3b": {
+   "a": "gemma4-26b-a4b",
+   "b": "qwen4-35b-a3b",
+   "n": 28,
+   "only_a": 5,
+   "only_b": 1,
+   "both": 22,
+   "neither": 0,
+   "sign_p": 0.219
+  },
+  "reasoning|think|qwen38-27b|qwen38-flash-next": {
+   "a": "qwen38-27b",
+   "b": "qwen38-flash-next",
+   "n": 36,
+   "only_a": 1,
+   "only_b": 0,
+   "both": 28,
+   "neither": 7,
+   "sign_p": 1.0
+  },
+  "reasoning|think|qwen38-27b|gemma4-26b-a4b": {
+   "a": "qwen38-27b",
+   "b": "gemma4-26b-a4b",
+   "n": 36,
+   "only_a": 1,
+   "only_b": 1,
+   "both": 28,
+   "neither": 6,
+   "sign_p": 1.0
+  },
+  "reasoning|think|qwen38-27b|qwen4-35b-a3b": {
+   "a": "qwen38-27b",
+   "b": "qwen4-35b-a3b",
+   "n": 36,
+   "only_a": 0,
+   "only_b": 0,
+   "both": 29,
+   "neither": 7,
+   "sign_p": 1.0
+  },
+  "reasoning|think|qwen38-flash-next|gemma4-26b-a4b": {
+   "a": "qwen38-flash-next",
+   "b": "gemma4-26b-a4b",
+   "n": 36,
+   "only_a": 1,
+   "only_b": 2,
+   "both": 27,
+   "neither": 6,
+   "sign_p": 1.0
+  },
+  "reasoning|think|qwen38-flash-next|qwen4-35b-a3b": {
+   "a": "qwen38-flash-next",
+   "b": "qwen4-35b-a3b",
+   "n": 36,
+   "only_a": 0,
+   "only_b": 1,
+   "both": 28,
+   "neither": 7,
+   "sign_p": 1.0
+  },
+  "reasoning|think|gemma4-26b-a4b|qwen4-35b-a3b": {
+   "a": "gemma4-26b-a4b",
+   "b": "qwen4-35b-a3b",
+   "n": 36,
+   "only_a": 1,
+   "only_b": 1,
+   "both": 28,
+   "neither": 6,
+   "sign_p": 1.0
+  }
+ },
+ "thinking": {
+  "qwen38-27b|knowledge|plain": {
+   "n": 89,
+   "median_tokens": 21,
+   "p90_tokens": 41,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 4.1,
+   "decode_tok_s": 5.3
+  },
+  "qwen38-flash-next-alibaba|knowledge|plain": {
+   "n": 89,
+   "median_tokens": 20,
+   "p90_tokens": 31,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 1.4,
+   "decode_tok_s": 15.7
+  },
+  "qwen38-flash-next|knowledge|plain": {
+   "n": 89,
+   "median_tokens": 22,
+   "p90_tokens": 34,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 4.1,
+   "decode_tok_s": 7.2
+  },
+  "qwen4-35b-a3b-bf16|knowledge|plain": {
+   "n": 89,
+   "median_tokens": 42,
+   "p90_tokens": 74,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 4.0,
+   "decode_tok_s": 14.9
+  },
+  "qwen4-35b-a3b|knowledge|plain": {
+   "n": 89,
+   "median_tokens": 40,
+   "p90_tokens": 78,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 4.8,
+   "decode_tok_s": 19.0
+  },
+  "qwen4-max|knowledge|plain": {
+   "n": 89,
+   "median_tokens": 27,
+   "p90_tokens": 54,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 18.8,
+   "decode_tok_s": 12.6
+  },
+  "qwen38-27b|knowledge|tuned": {
+   "n": 89,
+   "median_tokens": 21,
+   "p90_tokens": 34,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 6.0,
+   "decode_tok_s": 3.5
+  },
+  "qwen38-flash-next-alibaba|knowledge|tuned": {
+   "n": 89,
+   "median_tokens": 21,
+   "p90_tokens": 33,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 1.4,
+   "decode_tok_s": 16.5
+  },
+  "qwen38-flash-next|knowledge|tuned": {
+   "n": 89,
+   "median_tokens": 22,
+   "p90_tokens": 40,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 3.8,
+   "decode_tok_s": 7.8
+  },
+  "qwen4-35b-a3b-bf16|knowledge|tuned": {
+   "n": 89,
+   "median_tokens": 38,
+   "p90_tokens": 69,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 2.5,
+   "decode_tok_s": 15.3
+  },
+  "qwen4-35b-a3b|knowledge|tuned": {
+   "n": 89,
+   "median_tokens": 38,
+   "p90_tokens": 65,
+   "truncated": 1,
+   "empty_answer": 0,
+   "mean_seconds": 3.8,
+   "decode_tok_s": 13.9
+  },
+  "qwen4-max|knowledge|tuned": {
+   "n": 89,
+   "median_tokens": 25,
+   "p90_tokens": 47,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 22.2,
+   "decode_tok_s": 10.6
+  },
+  "gemma4-26b-a4b|language|nothink": {
+   "n": 28,
+   "median_tokens": 122.5,
+   "p90_tokens": 291,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 4.4,
+   "decode_tok_s": 30.0
+  },
+  "qwen38-27b|language|nothink": {
+   "n": 28,
+   "median_tokens": 165.5,
+   "p90_tokens": 797,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 45.3,
+   "decode_tok_s": 6.2
+  },
+  "qwen38-flash-next-alibaba|language|nothink": {
+   "n": 28,
+   "median_tokens": 303.5,
+   "p90_tokens": 544,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 5.0,
+   "decode_tok_s": 67.8
+  },
+  "qwen38-flash-next|language|nothink": {
+   "n": 28,
+   "median_tokens": 299.5,
+   "p90_tokens": 383,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 26.4,
+   "decode_tok_s": 10.8
+  },
+  "qwen4-35b-a3b-bf16|language|nothink": {
+   "n": 28,
+   "median_tokens": 167.5,
+   "p90_tokens": 288,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 3.9,
+   "decode_tok_s": 45.0
+  },
+  "qwen4-35b-a3b|language|nothink": {
+   "n": 28,
+   "median_tokens": 189.0,
+   "p90_tokens": 284,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 12.7,
+   "decode_tok_s": 17.6
+  },
+  "qwen4-max|language|nothink": {
+   "n": 28,
+   "median_tokens": 129.0,
+   "p90_tokens": 195,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 35.3,
+   "decode_tok_s": 3.1
+  },
+  "gemma4-26b-a4b|language|think": {
+   "n": 28,
+   "median_tokens": 766.0,
+   "p90_tokens": 2056,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 53.3,
+   "decode_tok_s": 24.6,
+   "thinking_script": {
+    "hebrew": 0.243,
+    "latin": 0.757,
+    "cjk": 0.0
+   },
+   "thinking_mostly_hebrew": 0,
+   "thinking_n": 28
+  },
+  "qwen38-27b|language|think": {
+   "n": 28,
+   "median_tokens": 404.0,
+   "p90_tokens": 943,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 80.9,
+   "decode_tok_s": 6.6,
+   "thinking_script": {
+    "hebrew": 0.162,
+    "latin": 0.838,
+    "cjk": 0.0
+   },
+   "thinking_mostly_hebrew": 0,
+   "thinking_n": 28
+  },
+  "qwen38-flash-next-alibaba|language|think": {
+   "n": 28,
+   "median_tokens": 334.0,
+   "p90_tokens": 1214,
+   "truncated": 1,
+   "empty_answer": 1,
+   "mean_seconds": 15.7,
+   "decode_tok_s": 71.9,
+   "thinking_script": {
+    "hebrew": 0.38,
+    "latin": 0.62,
+    "cjk": 0.0
+   },
+   "thinking_mostly_hebrew": 6,
+   "thinking_n": 28
+  },
+  "qwen38-flash-next|language|think": {
+   "n": 28,
+   "median_tokens": 434.5,
+   "p90_tokens": 871,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 45.4,
+   "decode_tok_s": 11.6,
+   "thinking_script": {
+    "hebrew": 0.147,
+    "latin": 0.853,
+    "cjk": 0.0
+   },
+   "thinking_mostly_hebrew": 0,
+   "thinking_n": 28
+  },
+  "qwen4-35b-a3b-bf16|language|think": {
+   "n": 28,
+   "median_tokens": 377.5,
+   "p90_tokens": 772,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 6.6,
+   "decode_tok_s": 72.0,
+   "thinking_script": {
+    "hebrew": 0.242,
+    "latin": 0.758,
+    "cjk": 0.0
+   },
+   "thinking_mostly_hebrew": 0,
+   "thinking_n": 28
+  },
+  "qwen4-35b-a3b|language|think": {
+   "n": 28,
+   "median_tokens": 374.0,
+   "p90_tokens": 856,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 30.4,
+   "decode_tok_s": 21.0,
+   "thinking_script": {
+    "hebrew": 0.243,
+    "latin": 0.757,
+    "cjk": 0.0
+   },
+   "thinking_mostly_hebrew": 0,
+   "thinking_n": 28
+  },
+  "qwen4-max|language|think": {
+   "n": 28,
+   "median_tokens": 236.0,
+   "p90_tokens": 370,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 9.2,
+   "decode_tok_s": 51.0,
+   "thinking_script": {
+    "hebrew": 0.31,
+    "latin": 0.69,
+    "cjk": 0.0
+   },
+   "thinking_mostly_hebrew": 1,
+   "thinking_n": 28
+  },
+  "gemma4-26b-a4b|language|tuned": {
+   "n": 28,
+   "median_tokens": 112.0,
+   "p90_tokens": 169,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 2.8,
+   "decode_tok_s": 43.8
+  },
+  "qwen38-27b|language|tuned": {
+   "n": 28,
+   "median_tokens": 140.0,
+   "p90_tokens": 328,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 25.9,
+   "decode_tok_s": 6.1
+  },
+  "qwen38-flash-next-alibaba|language|tuned": {
+   "n": 28,
+   "median_tokens": 220.0,
+   "p90_tokens": 440,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 3.9,
+   "decode_tok_s": 63.0
+  },
+  "qwen38-flash-next|language|tuned": {
+   "n": 28,
+   "median_tokens": 194.5,
+   "p90_tokens": 364,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 17.6,
+   "decode_tok_s": 13.6
+  },
+  "qwen4-35b-a3b-bf16|language|tuned": {
+   "n": 28,
+   "median_tokens": 150.0,
+   "p90_tokens": 263,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 2.9,
+   "decode_tok_s": 55.0
+  },
+  "qwen4-35b-a3b|language|tuned": {
+   "n": 28,
+   "median_tokens": 139.0,
+   "p90_tokens": 268,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 10.9,
+   "decode_tok_s": 19.6
+  },
+  "qwen4-max|language|tuned": {
+   "n": 28,
+   "median_tokens": 99.5,
+   "p90_tokens": 150,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 8.8,
+   "decode_tok_s": 26.6
+  },
+  "gemma4-26b-a4b|reasoning|think": {
+   "n": 36,
+   "median_tokens": 1717.5,
+   "p90_tokens": 4806,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 661.4,
+   "decode_tok_s": 42.5,
+   "thinking_script": {
+    "hebrew": 0.176,
+    "latin": 0.824,
+    "cjk": 0.0
+   },
+   "thinking_mostly_hebrew": 0,
+   "thinking_n": 36
+  },
+  "qwen38-27b|reasoning|think": {
+   "n": 36,
+   "median_tokens": 711.0,
+   "p90_tokens": 2109,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 183.4,
+   "decode_tok_s": 5.5,
+   "thinking_script": {
+    "hebrew": 0.046,
+    "latin": 0.954,
+    "cjk": 0.0
+   },
+   "thinking_mostly_hebrew": 0,
+   "thinking_n": 36
+  },
+  "qwen38-flash-next-alibaba|reasoning|think": {
+   "n": 36,
+   "median_tokens": 691.5,
+   "p90_tokens": 4274,
+   "truncated": 1,
+   "empty_answer": 1,
+   "mean_seconds": 24.3,
+   "decode_tok_s": 79.0,
+   "thinking_script": {
+    "hebrew": 0.257,
+    "latin": 0.743,
+    "cjk": 0.0
+   },
+   "thinking_mostly_hebrew": 5,
+   "thinking_n": 36
+  },
+  "qwen38-flash-next|reasoning|think": {
+   "n": 36,
+   "median_tokens": 729.0,
+   "p90_tokens": 1712,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 103.3,
+   "decode_tok_s": 11.5,
+   "thinking_script": {
+    "hebrew": 0.044,
+    "latin": 0.956,
+    "cjk": 0.0
+   },
+   "thinking_mostly_hebrew": 0,
+   "thinking_n": 36
+  },
+  "qwen4-35b-a3b-bf16|reasoning|think": {
+   "n": 36,
+   "median_tokens": 556.5,
+   "p90_tokens": 3459,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 11.4,
+   "decode_tok_s": 96.2,
+   "thinking_script": {
+    "hebrew": 0.064,
+    "latin": 0.936,
+    "cjk": 0.0
+   },
+   "thinking_mostly_hebrew": 0,
+   "thinking_n": 36
+  },
+  "qwen4-35b-a3b|reasoning|think": {
+   "n": 36,
+   "median_tokens": 576.5,
+   "p90_tokens": 1586,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 49.0,
+   "decode_tok_s": 20.6,
+   "thinking_script": {
+    "hebrew": 0.077,
+    "latin": 0.923,
+    "cjk": 0.0
+   },
+   "thinking_mostly_hebrew": 0,
+   "thinking_n": 36
+  },
+  "qwen4-max|reasoning|think": {
+   "n": 36,
+   "median_tokens": 442.5,
+   "p90_tokens": 695,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 21.8,
+   "decode_tok_s": 61.8,
+   "thinking_script": {
+    "hebrew": 0.09,
+    "latin": 0.91,
+    "cjk": 0.0
+   },
+   "thinking_mostly_hebrew": 2,
+   "thinking_n": 36
+  },
+  "gemma4-26b-a4b|writing|nothink": {
+   "n": 16,
+   "median_tokens": 410.0,
+   "p90_tokens": 890,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 15.5,
+   "decode_tok_s": 29.2
+  },
+  "qwen38-27b|writing|nothink": {
+   "n": 16,
+   "median_tokens": 469.5,
+   "p90_tokens": 1132,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 74.9,
+   "decode_tok_s": 6.5
+  },
+  "qwen38-flash-next-alibaba|writing|nothink": {
+   "n": 16,
+   "median_tokens": 217.0,
+   "p90_tokens": 905,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 5.7,
+   "decode_tok_s": 56.0
+  },
+  "qwen38-flash-next|writing|nothink": {
+   "n": 16,
+   "median_tokens": 391.5,
+   "p90_tokens": 1362,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 48.8,
+   "decode_tok_s": 11.0
+  },
+  "qwen4-35b-a3b-bf16|writing|nothink": {
+   "n": 16,
+   "median_tokens": 252.5,
+   "p90_tokens": 630,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 6.0,
+   "decode_tok_s": 44.6
+  },
+  "qwen4-35b-a3b|writing|nothink": {
+   "n": 16,
+   "median_tokens": 296.0,
+   "p90_tokens": 664,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 20.0,
+   "decode_tok_s": 19.4
+  },
+  "qwen4-max|writing|nothink": {
+   "n": 16,
+   "median_tokens": 258.0,
+   "p90_tokens": 564,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 23.5,
+   "decode_tok_s": 17.6
+  },
+  "gemma4-26b-a4b|writing|tuned": {
+   "n": 16,
+   "median_tokens": 362.0,
+   "p90_tokens": 575,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 7.7,
+   "decode_tok_s": 47.0
+  },
+  "qwen38-27b|writing|tuned": {
+   "n": 16,
+   "median_tokens": 144.0,
+   "p90_tokens": 1018,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 56.5,
+   "decode_tok_s": 5.1
+  },
+  "qwen38-flash-next-alibaba|writing|tuned": {
+   "n": 16,
+   "median_tokens": 214.0,
+   "p90_tokens": 931,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 5.3,
+   "decode_tok_s": 62.5
+  },
+  "qwen38-flash-next|writing|tuned": {
+   "n": 16,
+   "median_tokens": 210.0,
+   "p90_tokens": 1010,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 32.8,
+   "decode_tok_s": 14.2
+  },
+  "qwen4-35b-a3b-bf16|writing|tuned": {
+   "n": 16,
+   "median_tokens": 302.0,
+   "p90_tokens": 711,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 5.4,
+   "decode_tok_s": 44.3
+  },
+  "qwen4-35b-a3b|writing|tuned": {
+   "n": 16,
+   "median_tokens": 324.5,
+   "p90_tokens": 657,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 19.9,
+   "decode_tok_s": 20.9
+  },
+  "qwen4-max|writing|tuned": {
+   "n": 16,
+   "median_tokens": 222.5,
+   "p90_tokens": 673,
+   "truncated": 0,
+   "empty_answer": 0,
+   "mean_seconds": 28.7,
+   "decode_tok_s": 15.9
+  }
+ },
+ "purity": {
+  "qwen38-27b|knowledge|plain": {
+   "n": 89,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "know-60: CPI"
+   ]
+  },
+  "qwen38-flash-next-alibaba|knowledge|plain": {
+   "n": 89,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": []
+  },
+  "qwen38-flash-next|knowledge|plain": {
+   "n": 89,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": []
+  },
+  "qwen4-35b-a3b-bf16|knowledge|plain": {
+   "n": 89,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "know-36: mapu",
+    "know-38: Isaac Bashevis Singer",
+    "know-49: Jerusalem",
+    "know-50: Olas Hasho",
+    "know-73: Ferrum"
+   ]
+  },
+  "qwen4-35b-a3b|knowledge|plain": {
+   "n": 89,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [
+    "know-30"
+   ],
+   "latin_words": [
+    "know-16: gegen",
+    "know-29: surface",
+    "know-38: Dog Man",
+    "know-49: Jerusalem",
+    "know-50: kibbutz",
+    "know-62: coset",
+    "know-73: Iron"
+   ]
+  },
+  "qwen4-max|knowledge|plain": {
+   "n": 89,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "know-60: CPI",
+    "know-73: Iron",
+    "know-76: Jupiter"
+   ]
+  },
+  "qwen38-27b|knowledge|tuned": {
+   "n": 89,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "know-87: walk tightrope play both sides"
+   ]
+  },
+  "qwen38-flash-next-alibaba|knowledge|tuned": {
+   "n": 89,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": []
+  },
+  "qwen38-flash-next|knowledge|tuned": {
+   "n": 89,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": []
+  },
+  "qwen4-35b-a3b-bf16|knowledge|tuned": {
+   "n": 89,
+   "cjk": [],
+   "cyrillic": [
+    "know-39"
+   ],
+   "arabic": [
+    "know-35"
+   ],
+   "latin_words": [
+    "know-50: unconscious",
+    "know-51: traditionally",
+    "know-73: Ferrum",
+    "know-88: never"
+   ]
+  },
+  "qwen4-35b-a3b|knowledge|tuned": {
+   "n": 89,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [
+    "know-16"
+   ],
+   "latin_words": [
+    "know-12: TWA",
+    "know-36: bratzove bratzove bratzove bratzove bratzove",
+    "know-49: Jerusalem",
+    "know-86: alongside"
+   ]
+  },
+  "qwen4-max|knowledge|tuned": {
+   "n": 89,
+   "cjk": [],
+   "cyrillic": [
+    "know-72"
+   ],
+   "arabic": [],
+   "latin_words": []
+  },
+  "gemma4-26b-a4b|language|nothink": {
+   "n": 28,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "lang-06: leftarrow",
+    "lang-26: Plan Programmatic Content related Plan"
+   ]
+  },
+  "qwen38-27b|language|nothink": {
+   "n": 28,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [
+    "lang-03"
+   ],
+   "latin_words": [
+    "lang-14: Shivi Shivi"
+   ]
+  },
+  "qwen38-flash-next-alibaba|language|nothink": {
+   "n": 28,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "lang-15: Passive Voice",
+    "lang-26: software plan program plan program"
+   ]
+  },
+  "qwen38-flash-next|language|nothink": {
+   "n": 28,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "lang-20: Barber"
+   ]
+  },
+  "qwen4-35b-a3b-bf16|language|nothink": {
+   "n": 28,
+   "cjk": [
+    "lang-01",
+    "lang-17"
+   ],
+   "cyrillic": [],
+   "arabic": [
+    "lang-04",
+    "lang-11"
+   ],
+   "latin_words": [
+    "lang-04: fem",
+    "lang-12: tsere",
+    "lang-16: Under",
+    "lang-17: taf",
+    "lang-20: Barber"
+   ]
+  },
+  "qwen4-35b-a3b|language|nothink": {
+   "n": 28,
+   "cjk": [
+    "lang-14"
+   ],
+   "cyrillic": [
+    "lang-19"
+   ],
+   "arabic": [
+    "lang-02",
+    "lang-14",
+    "lang-15"
+   ],
+   "latin_words": [
+    "lang-02: context",
+    "lang-04: elic",
+    "lang-08: school house",
+    "lang-15: Dafkel",
+    "lang-16: passive",
+    "lang-20: barber cut hair barber",
+    "lang-22: full chair syndrome"
+   ]
+  },
+  "qwen4-max|language|nothink": {
+   "n": 28,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "lang-20: barber"
+   ]
+  },
+  "gemma4-26b-a4b|language|think": {
+   "n": 28,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "lang-20: Barber",
+    "lang-26: Tokh nit program Takh nit"
+   ]
+  },
+  "qwen38-27b|language|think": {
+   "n": 28,
+   "cjk": [
+    "lang-11"
+   ],
+   "cyrillic": [],
+   "arabic": [
+    "lang-02",
+    "lang-19",
+    "lang-12"
+   ],
+   "latin_words": [
+    "lang-15: past person singular pattern",
+    "lang-20: barber"
+   ]
+  },
+  "qwen38-flash-next-alibaba|language|think": {
+   "n": 28,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": []
+  },
+  "qwen38-flash-next|language|think": {
+   "n": 28,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": []
+  },
+  "qwen4-35b-a3b-bf16|language|think": {
+   "n": 28,
+   "cjk": [
+    "lang-00",
+    "lang-09",
+    "lang-10"
+   ],
+   "cyrillic": [],
+   "arabic": [
+    "lang-12",
+    "lang-21",
+    "lang-24"
+   ],
+   "latin_words": [
+    "lang-00: morphology",
+    "lang-04: but",
+    "lang-13: thirdperson",
+    "lang-25: act walking out breaking off"
+   ]
+  },
+  "qwen4-35b-a3b|language|think": {
+   "n": 28,
+   "cjk": [
+    "lang-24"
+   ],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "lang-07: plural",
+    "lang-10: activa",
+    "lang-15: consonant",
+    "lang-21: nor",
+    "lang-23: something",
+    "lang-24: muito"
+   ]
+  },
+  "qwen4-max|language|think": {
+   "n": 28,
+   "cjk": [],
+   "cyrillic": [
+    "lang-24"
+   ],
+   "arabic": [],
+   "latin_words": [
+    "lang-01: here",
+    "lang-04: neither nor",
+    "lang-10: use with",
+    "lang-22: fall between cracks"
+   ]
+  },
+  "gemma4-26b-a4b|language|tuned": {
+   "n": 28,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "lang-19: aktif",
+    "lang-20: Border Counter Accountant Book Barber"
+   ]
+  },
+  "qwen38-27b|language|tuned": {
+   "n": 28,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "lang-08: alef alef"
+   ]
+  },
+  "qwen38-flash-next-alibaba|language|tuned": {
+   "n": 28,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "lang-26: Program Plan Plan Program Program"
+   ]
+  },
+  "qwen38-flash-next|language|tuned": {
+   "n": 28,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "lang-20: Barber Hairdresser"
+   ]
+  },
+  "qwen4-35b-a3b-bf16|language|tuned": {
+   "n": 28,
+   "cjk": [
+    "lang-26"
+   ],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": []
+  },
+  "qwen4-35b-a3b|language|tuned": {
+   "n": 28,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "lang-09: semitic",
+    "lang-16: dac"
+   ]
+  },
+  "qwen4-max|language|tuned": {
+   "n": 28,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": []
+  },
+  "gemma4-26b-a4b|reasoning|think": {
+   "n": 36,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": []
+  },
+  "qwen38-27b|reasoning|think": {
+   "n": 36,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": []
+  },
+  "qwen38-flash-next-alibaba|reasoning|think": {
+   "n": 36,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": []
+  },
+  "qwen38-flash-next|reasoning|think": {
+   "n": 36,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": []
+  },
+  "qwen4-35b-a3b-bf16|reasoning|think": {
+   "n": 36,
+   "cjk": [
+    "math_he-27",
+    "include_logic-42",
+    "include_logic-24",
+    "gmmlu_stem-high_school_physics-92"
+   ],
+   "cyrillic": [
+    "include_logic-9"
+   ],
+   "arabic": [
+    "include_logic-27",
+    "gmmlu_stem-elementary_mathematics-195"
+   ],
+   "latin_words": []
+  },
+  "qwen4-35b-a3b|reasoning|think": {
+   "n": 36,
+   "cjk": [
+    "include_logic-31"
+   ],
+   "cyrillic": [],
+   "arabic": [
+    "math_he-20"
+   ],
+   "latin_words": []
+  },
+  "qwen4-max|reasoning|think": {
+   "n": 36,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": []
+  },
+  "gemma4-26b-a4b|writing|nothink": {
+   "n": 15,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "open_he-4: Iron out details Pitch Board",
+    "open_he-5: perros gatos",
+    "open_he-7: rested advancing",
+    "open_he-2: Fixed Interest Rate Variable Floating",
+    "open_he-3: leftarrow leftarrow",
+    "open_he-8: leftarrow leftarrow leftarrow leftarrow leftarrow"
+   ]
+  },
+  "qwen38-27b|writing|nothink": {
+   "n": 15,
+   "cjk": [
+    "open_he-11"
+   ],
+   "cyrillic": [],
+   "arabic": [
+    "open_he-2",
+    "open_he-8"
+   ],
+   "latin_words": [
+    "open_he-11: burnout Python JavaScript",
+    "open_he-2: Mix"
+   ]
+  },
+  "qwen38-flash-next-alibaba|writing|nothink": {
+   "n": 15,
+   "cjk": [],
+   "cyrillic": [
+    "open_he-5"
+   ],
+   "arabic": [],
+   "latin_words": [
+    "open_he-2: Fixed Rate Variable Floating Rate",
+    "open_he-5: Weder noch Wald",
+    "open_he-3: whether"
+   ]
+  },
+  "qwen38-flash-next|writing|nothink": {
+   "n": 15,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "open_he-2: Fixed Rate Variable Floating Rate"
+   ]
+  },
+  "qwen4-35b-a3b-bf16|writing|nothink": {
+   "n": 15,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "open_he-7: without",
+    "open_he-11: deadlines",
+    "open_he-5: from"
+   ]
+  },
+  "qwen4-35b-a3b|writing|nothink": {
+   "n": 15,
+   "cjk": [
+    "open_he-11"
+   ],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "open_he-7: additionally",
+    "open_he-11: aber",
+    "open_he-8: wait"
+   ]
+  },
+  "qwen4-max|writing|nothink": {
+   "n": 15,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "open_he-0: everywhere",
+    "open_he-7: OECD",
+    "open_he-3: whether"
+   ]
+  },
+  "gemma4-26b-a4b|writing|tuned": {
+   "n": 15,
+   "cjk": [],
+   "cyrillic": [
+    "open_he-5"
+   ],
+   "arabic": [],
+   "latin_words": [
+    "open_he-5: Nito medvedya lesa",
+    "open_he-4: Pushed back Iron out details",
+    "open_he-8: leftarrow rightarrow leftarrow rightarrow leftarrow",
+    "open_he-3: leftarrow leftarrow leftarrow"
+   ]
+  },
+  "qwen38-27b|writing|tuned": {
+   "n": 15,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": []
+  },
+  "qwen38-flash-next-alibaba|writing|tuned": {
+   "n": 15,
+   "cjk": [],
+   "cyrillic": [
+    "open_he-5"
+   ],
+   "arabic": [],
+   "latin_words": [
+    "open_he-2: Fixed Rate Variable Rate",
+    "open_he-5: gain pain Break even"
+   ]
+  },
+  "qwen38-flash-next|writing|tuned": {
+   "n": 15,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": [
+    "open_he-2: Fixed Rate Variable Floating Rate"
+   ]
+  },
+  "qwen4-35b-a3b-bf16|writing|tuned": {
+   "n": 15,
+   "cjk": [
+    "open_he-8"
+   ],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": []
+  },
+  "qwen4-35b-a3b|writing|tuned": {
+   "n": 15,
+   "cjk": [
+    "open_he-0",
+    "open_he-8"
+   ],
+   "cyrillic": [],
+   "arabic": [
+    "open_he-11"
+   ],
+   "latin_words": [
+    "open_he-7: additionally greater"
+   ]
+  },
+  "qwen4-max|writing|tuned": {
+   "n": 15,
+   "cjk": [],
+   "cyrillic": [],
+   "arabic": [],
+   "latin_words": []
+  }
+ }
+}

@@ -108,7 +108,8 @@ def tally(a):
     if len(judges) >= 2:  # judge agreement on the verdict
         same = sum(1 for v in per.values() if len(v) >= 2 and len(set(v)) == 1)
         summ["judge_agreement"] = f"{same}/{sum(1 for v in per.values() if len(v) >= 2)}"
-    out = Path(f"results/knowledge_summary_{mode}.json")
+    # the original rounds (judge/knowledge_<mode>) keep their file names; any other round is named after its folder
+    out = Path(f"results/knowledge_summary_{mode if J.name == f'knowledge_{mode}' else J.name}.json")
     out.write_text(json.dumps(summ, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps(summ, ensure_ascii=False, indent=1))
 

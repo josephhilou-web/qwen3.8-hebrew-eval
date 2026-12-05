@@ -1,0 +1,715 @@
+{
+ "_mode": "tuned",
+ "k000": {
+  "model": "qwen38-flash-next",
+  "id": "know-04"
+ },
+ "k001": {
+  "model": "qwen38-flash-next",
+  "id": "know-48"
+ },
+ "k002": {
+  "model": "qwen38-flash-next",
+  "id": "know-11"
+ },
+ "k003": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-37"
+ },
+ "k004": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-70"
+ },
+ "k005": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-22"
+ },
+ "k006": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-05"
+ },
+ "k007": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-07"
+ },
+ "k008": {
+  "model": "qwen38-flash-next",
+  "id": "know-61"
+ },
+ "k009": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-23"
+ },
+ "k010": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-45"
+ },
+ "k011": {
+  "model": "qwen38-flash-next",
+  "id": "know-50"
+ },
+ "k012": {
+  "model": "qwen38-flash-next",
+  "id": "know-14"
+ },
+ "k013": {
+  "model": "qwen38-flash-next",
+  "id": "know-65"
+ },
+ "k014": {
+  "model": "qwen38-flash-next",
+  "id": "know-40"
+ },
+ "k015": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-01"
+ },
+ "k016": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-86"
+ },
+ "k017": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-67"
+ },
+ "k018": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-68"
+ },
+ "k019": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-52"
+ },
+ "k020": {
+  "model": "qwen38-flash-next",
+  "id": "know-31"
+ },
+ "k021": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-11"
+ },
+ "k022": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-34"
+ },
+ "k023": {
+  "model": "qwen38-flash-next",
+  "id": "know-47"
+ },
+ "k024": {
+  "model": "qwen38-flash-next",
+  "id": "know-32"
+ },
+ "k025": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-85"
+ },
+ "k026": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-20"
+ },
+ "k027": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-72"
+ },
+ "k028": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-81"
+ },
+ "k029": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-47"
+ },
+ "k030": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-25"
+ },
+ "k031": {
+  "model": "qwen38-flash-next",
+  "id": "know-64"
+ },
+ "k032": {
+  "model": "qwen38-flash-next",
+  "id": "know-46"
+ },
+ "k033": {
+  "model": "qwen38-flash-next",
+  "id": "know-34"
+ },
+ "k034": {
+  "model": "qwen38-flash-next",
+  "id": "know-85"
+ },
+ "k035": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-73"
+ },
+ "k036": {
+  "model": "qwen38-flash-next",
+  "id": "know-87"
+ },
+ "k037": {
+  "model": "qwen38-flash-next",
+  "id": "know-62"
+ },
+ "k038": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-69"
+ },
+ "k039": {
+  "model": "qwen38-flash-next",
+  "id": "know-13"
+ },
+ "k040": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-28"
+ },
+ "k041": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-66"
+ },
+ "k042": {
+  "model": "qwen38-flash-next",
+  "id": "know-51"
+ },
+ "k043": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-87"
+ },
+ "k044": {
+  "model": "qwen38-flash-next",
+  "id": "know-84"
+ },
+ "k045": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-43"
+ },
+ "k046": {
+  "model": "qwen38-flash-next",
+  "id": "know-53"
+ },
+ "k047": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-18"
+ },
+ "k048": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-71"
+ },
+ "k049": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-09"
+ },
+ "k050": {
+  "model": "qwen38-flash-next",
+  "id": "know-00"
+ },
+ "k051": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-24"
+ },
+ "k052": {
+  "model": "qwen38-flash-next",
+  "id": "know-21"
+ },
+ "k053": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-55"
+ },
+ "k054": {
+  "model": "qwen38-flash-next",
+  "id": "know-38"
+ },
+ "k055": {
+  "model": "qwen38-flash-next",
+  "id": "know-24"
+ },
+ "k056": {
+  "model": "qwen38-flash-next",
+  "id": "know-16"
+ },
+ "k057": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-42"
+ },
+ "k058": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-74"
+ },
+ "k059": {
+  "model": "qwen38-flash-next",
+  "id": "know-28"
+ },
+ "k060": {
+  "model": "qwen38-flash-next",
+  "id": "know-57"
+ },
+ "k061": {
+  "model": "qwen38-flash-next",
+  "id": "know-88"
+ },
+ "k062": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-35"
+ },
+ "k063": {
+  "model": "qwen38-flash-next",
+  "id": "know-83"
+ },
+ "k064": {
+  "model": "qwen38-flash-next",
+  "id": "know-09"
+ },
+ "k065": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-84"
+ },
+ "k066": {
+  "model": "qwen38-flash-next",
+  "id": "know-19"
+ },
+ "k067": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-64"
+ },
+ "k068": {
+  "model": "qwen38-flash-next",
+  "id": "know-72"
+ },
+ "k069": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-02"
+ },
+ "k070": {
+  "model": "qwen38-flash-next",
+  "id": "know-02"
+ },
+ "k071": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-39"
+ },
+ "k072": {
+  "model": "qwen38-flash-next",
+  "id": "know-36"
+ },
+ "k073": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-30"
+ },
+ "k074": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-08"
+ },
+ "k075": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-29"
+ },
+ "k076": {
+  "model": "qwen38-flash-next",
+  "id": "know-03"
+ },
+ "k077": {
+  "model": "qwen38-flash-next",
+  "id": "know-58"
+ },
+ "k078": {
+  "model": "qwen38-flash-next",
+  "id": "know-37"
+ },
+ "k079": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-49"
+ },
+ "k080": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-62"
+ },
+ "k081": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-76"
+ },
+ "k082": {
+  "model": "qwen38-flash-next",
+  "id": "know-30"
+ },
+ "k083": {
+  "model": "qwen38-flash-next",
+  "id": "know-78"
+ },
+ "k084": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-46"
+ },
+ "k085": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-56"
+ },
+ "k086": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-36"
+ },
+ "k087": {
+  "model": "qwen38-flash-next",
+  "id": "know-07"
+ },
+ "k088": {
+  "model": "qwen38-flash-next",
+  "id": "know-12"
+ },
+ "k089": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-04"
+ },
+ "k090": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-14"
+ },
+ "k091": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-50"
+ },
+ "k092": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-78"
+ },
+ "k093": {
+  "model": "qwen38-flash-next",
+  "id": "know-41"
+ },
+ "k094": {
+  "model": "qwen38-flash-next",
+  "id": "know-75"
+ },
+ "k095": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-59"
+ },
+ "k096": {
+  "model": "qwen38-flash-next",
+  "id": "know-55"
+ },
+ "k097": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-53"
+ },
+ "k098": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-82"
+ },
+ "k099": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-38"
+ },
+ "k100": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-75"
+ },
+ "k101": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-27"
+ },
+ "k102": {
+  "model": "qwen38-flash-next",
+  "id": "know-81"
+ },
+ "k103": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-17"
+ },
+ "k104": {
+  "model": "qwen38-flash-next",
+  "id": "know-52"
+ },
+ "k105": {
+  "model": "qwen38-flash-next",
+  "id": "know-08"
+ },
+ "k106": {
+  "model": "qwen38-flash-next",
+  "id": "know-25"
+ },
+ "k107": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-57"
+ },
+ "k108": {
+  "model": "qwen38-flash-next",
+  "id": "know-18"
+ },
+ "k109": {
+  "model": "qwen38-flash-next",
+  "id": "know-43"
+ },
+ "k110": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-00"
+ },
+ "k111": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-88"
+ },
+ "k112": {
+  "model": "qwen38-flash-next",
+  "id": "know-82"
+ },
+ "k113": {
+  "model": "qwen38-flash-next",
+  "id": "know-68"
+ },
+ "k114": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-65"
+ },
+ "k115": {
+  "model": "qwen38-flash-next",
+  "id": "know-35"
+ },
+ "k116": {
+  "model": "qwen38-flash-next",
+  "id": "know-80"
+ },
+ "k117": {
+  "model": "qwen38-flash-next",
+  "id": "know-59"
+ },
+ "k118": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-31"
+ },
+ "k119": {
+  "model": "qwen38-flash-next",
+  "id": "know-10"
+ },
+ "k120": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-80"
+ },
+ "k121": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-79"
+ },
+ "k122": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-15"
+ },
+ "k123": {
+  "model": "qwen38-flash-next",
+  "id": "know-33"
+ },
+ "k124": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-83"
+ },
+ "k125": {
+  "model": "qwen38-flash-next",
+  "id": "know-29"
+ },
+ "k126": {
+  "model": "qwen38-flash-next",
+  "id": "know-20"
+ },
+ "k127": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-26"
+ },
+ "k128": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-21"
+ },
+ "k129": {
+  "model": "qwen38-flash-next",
+  "id": "know-73"
+ },
+ "k130": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-19"
+ },
+ "k131": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-16"
+ },
+ "k132": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-63"
+ },
+ "k133": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-41"
+ },
+ "k134": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-61"
+ },
+ "k135": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-60"
+ },
+ "k136": {
+  "model": "qwen38-flash-next",
+  "id": "know-01"
+ },
+ "k137": {
+  "model": "qwen38-flash-next",
+  "id": "know-76"
+ },
+ "k138": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-58"
+ },
+ "k139": {
+  "model": "qwen38-flash-next",
+  "id": "know-71"
+ },
+ "k140": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-32"
+ },
+ "k141": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-54"
+ },
+ "k142": {
+  "model": "qwen38-flash-next",
+  "id": "know-45"
+ },
+ "k143": {
+  "model": "qwen38-flash-next",
+  "id": "know-63"
+ },
+ "k144": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-40"
+ },
+ "k145": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-10"
+ },
+ "k146": {
+  "model": "qwen38-flash-next",
+  "id": "know-86"
+ },
+ "k147": {
+  "model": "qwen38-flash-next",
+  "id": "know-22"
+ },
+ "k148": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-06"
+ },
+ "k149": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-77"
+ },
+ "k150": {
+  "model": "qwen38-flash-next",
+  "id": "know-79"
+ },
+ "k151": {
+  "model": "qwen38-flash-next",
+  "id": "know-42"
+ },
+ "k152": {
+  "model": "qwen38-flash-next",
+  "id": "know-49"
+ },
+ "k153": {
+  "model": "qwen38-flash-next",
+  "id": "know-69"
+ },
+ "k154": {
+  "model": "qwen38-flash-next",
+  "id": "know-66"
+ },
+ "k155": {
+  "model": "qwen38-flash-next",
+  "id": "know-06"
+ },
+ "k156": {
+  "model": "qwen38-flash-next",
+  "id": "know-54"
+ },
+ "k157": {
+  "model": "qwen38-flash-next",
+  "id": "know-67"
+ },
+ "k158": {
+  "model": "qwen38-flash-next",
+  "id": "know-27"
+ },
+ "k159": {
+  "model": "qwen38-flash-next",
+  "id": "know-44"
+ },
+ "k160": {
+  "model": "qwen38-flash-next",
+  "id": "know-70"
+ },
+ "k161": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-03"
+ },
+ "k162": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-48"
+ },
+ "k163": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-44"
+ },
+ "k164": {
+  "model": "qwen38-flash-next",
+  "id": "know-56"
+ },
+ "k165": {
+  "model": "qwen38-flash-next",
+  "id": "know-15"
+ },
+ "k166": {
+  "model": "qwen38-flash-next",
+  "id": "know-74"
+ },
+ "k167": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-51"
+ },
+ "k168": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-13"
+ },
+ "k169": {
+  "model": "qwen38-flash-next",
+  "id": "know-05"
+ },
+ "k170": {
+  "model": "qwen38-flash-next",
+  "id": "know-17"
+ },
+ "k171": {
+  "model": "qwen38-flash-next",
+  "id": "know-23"
+ },
+ "k172": {
+  "model": "qwen38-flash-next",
+  "id": "know-39"
+ },
+ "k173": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-33"
+ },
+ "k174": {
+  "model": "qwen38-flash-next-alibaba",
+  "id": "know-12"
+ },
+ "k175": {
+  "model": "qwen38-flash-next",
+  "id": "know-26"
+ },
+ "k176": {
+  "model": "qwen38-flash-next",
+  "id": "know-77"
+ },
+ "k177": {
+  "model": "qwen38-flash-next",
+  "id": "know-60"
+ }
+}
