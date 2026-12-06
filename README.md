@@ -1,6 +1,6 @@
 # How good are open models at Hebrew? Qwen3.8 (dense and MoE) vs Gemma 4, and now Qwen4
 
-A hands-on test of Hebrew in four open models, run locally on one Mac:
+A hands-on test of Hebrew in five open models, run locally on one Mac:
 
 | Model | Type | Parameters |
 |---|---|---|
@@ -8,6 +8,7 @@ A hands-on test of Hebrew in four open models, run locally on one Mac:
 | **Qwen3.8-Flash-Next** | MoE preview | 125B, 6B active per token, plus a 51B n-gram embedding table |
 | **Gemma-4-26B-A4B** | MoE | 26B, about 4B active per token |
 | **Qwen4-35B-A3B** (added 4 Dec 2026) | MoE | 35B, about 3.8B active per token, plus a 20B n-gram embedding table |
+| **Inkling-2-Mini** (added 6 Dec 2026) | looped MoE | 26B; 12 of its 24 layers run three times, so about 5.4B active per token |
 
 The test covers seven things:
 
@@ -17,10 +18,15 @@ The test covers seven things:
 - how each model *thinks*: in which language, and for how long;
 - reading Hebrew documents from images: invoices, forms, letters, tables, scans;
 - how much a Hebrew system prompt and a lower temperature help;
-- Hebrew general knowledge: 89 short questions (added with Qwen4, Qwen models only).
+- Hebrew general knowledge: 89 short questions (added with Qwen4; Qwen models and Inkling only).
 
 ## TL;DR
 
+- **New, 6 December 2026: [Inkling-2-Mini](#update-6-december-2026-inkling-2-mini-local-and-hosted) is weak at
+  writing Hebrew, and it is not the local runtime.** It writes the same on a Mac through Ollama as on a hosted
+  server: 1.6–2.0 errors per 100 words with tuned settings, against 0.60 for Qwen3.8-Flash-Next in the same round.
+  It is strong on grammar questions and reasoning. It scored 76–80% on Hebrew knowledge, and the hosted version
+  scored about 4 points higher than the local one.
 - **New, 5 December 2026: [quantization is not what holds these models back](#update-5-december-2026-hosted-models-and-quantization).**
   Flash-Next on Alibaba's own servers scores the same as our 4-bit build. Qwen4-35B-A3B at full precision (BF16) is
   as weak in Hebrew as at 8-bit. Alibaba's closed Qwen4-Max, tested as a reference, is the best Hebrew writer so far
@@ -60,6 +66,86 @@ The test covers seven things:
 - **None of them knows the idiom "לא דובים ולא יער".** In a multiple-choice question they all pick the right meaning.
   In free writing they all explain it wrongly and invent a source for it: a Hasidic tale, a Spanish saying, a
   Russian proverb, a Mishnah quote.
+
+## Update, 6 December 2026: Inkling-2-Mini, local and hosted
+
+[Inkling-2-Mini](https://thinkingmachines.ai/model-card/inkling-2-mini/) is an open model from Thinking Machines,
+released on 20 November 2026 under Apache-2.0.
+
+- It is a 26B MoE with 24 layers. The middle 12 layers run three times for every token, so it computes like a model
+  with about 5.4B active parameters.
+- It was trained in NVFP4, and it ships in that precision.
+
+It ran the whole test twice with the same weights:
+
+- **Locally**, on the Mac, through Ollama 0.40.21 (MLX runner).
+- **Hosted**, on DeepInfra in FP4, through OpenRouter.
+
+Writing and knowledge were judged in new blind rounds, two judges each. Flash-Next was judged in the same writing
+rounds as a reference.
+
+**Short answer: Inkling-2-Mini is weak at writing Hebrew, and running it locally is not the reason.**
+
+- Its writing is the same locally and hosted, and far behind Flash-Next.
+- It is strong on grammar questions and on reasoning.
+- The hosted version knows a little more: about 4 points on the knowledge questions.
+
+| | Inkling, local (Ollama) | Inkling, hosted (DeepInfra) | Flash-Next, local 4-bit |
+|---|---|---|---|
+| Writing, errors per 100 words, tuned settings | 2.04 | 1.64 | **0.60** |
+| Writing, errors per 100 words, default settings | 4.53 | 5.11 | **1.06** |
+| Fluency, 1–5 (tuned / default) | 3.81 / 3.38 | 3.88 / 3.09 | **4.44 / 4.16** |
+| Writing, tasks Flash-Next won against it (tuned / default) | 13 of 16 / 13 of 16 | 9 of 16 / 11 of 16 | — |
+| Knowledge, greedy, no system prompt | 75.8% | 79.8% | 91%\* |
+| Knowledge, tuned settings | 75.6% | 79.8% | 91%\* |
+| Hebrew literature, of 12 (no system prompt) | 3 | 4 | 9\* |
+| Grammar, 28 questions: thinking "off" / tuned / thinking on | **28** / 26 / 26 | 26 / 26 / **27** | 27 / **28** / **27** |
+| Reasoning, 36 items, thinking on | 28 | **29** | 28 |
+
+\* Flash-Next's knowledge scores come from the 4 December round.
+
+**How it was run.**
+
+- **Thinking can't be switched off.** The model card says so. The modes that run other models with thinking off
+  ran Inkling at its lowest reasoning effort, "minimal", which still used about 100–500 thinking tokens. Thinking
+  mode used its default effort, "high".
+  - Ollama and the hosted chat template take the same effort names. OpenRouter's `reasoning: {enabled: false}` was
+    not used: it makes DeepInfra skip the thinking entirely, so the two sides would not have matched.
+  - Because it still thinks a little, its grammar scores with thinking "off" are not directly comparable with the
+    other models'.
+- **Sampling.** With thinking on and with default settings, it used its own default, temperature 1.0 with nothing
+  else. The tuned and plain modes were the same as for every other model.
+- **Token limits.** The thinking counts against the limit, so the limits of the thinking-off modes were raised to
+  2,000 / 4,000 / 6,000 tokens. Even so, 2 answers ran out locally and 5 hosted, mostly because the model was
+  stuck in a thinking loop.
+
+**What the results show.**
+
+- **Local vs hosted, writing: a draw.** The local version won 8 tasks and lost 7 with tuned settings, and won 8 and
+  lost 6 with default settings.
+- **Local vs hosted, knowledge: the hosted version is a little better.** It won 5 questions and lost 1 without a
+  prompt (p = 0.22), and won 6 and lost none with tuned settings (p = 0.03).
+  - Even with greedy decoding, only 46 of the 89 answers came out identical, so the two runtimes compute slightly
+    differently.
+  - Thinking Machines say that support for looped models in local runtimes is new.
+- **Its answers are short.** Across the 16 writing tasks it wrote 2,100–2,300 words, against 4,800 for Flash-Next.
+- **Typical writing errors from the hosted run:** "תוכנית пилотית", "بقية המשפט", "האוויר מלא בجزي־קטן", "למשוך
+  talentים" and "ויגיעים אליך". The local run's errors are of the same kinds.
+- **Typical knowledge errors:**
+  - It credits "ירושלים של זהב" to Natan Alterman.
+  - It names Ramat Gan or Rosh HaAyin as the city that grew out of Ahuzat Bayit.
+  - With the Hebrew system prompt, 7 answers per run say "I am not sure", even on easy questions.
+- **Cost and speed.** The hosted run cost about $0.11. Writing a task took 41–62 seconds locally, with 4 requests
+  at a time, and about 10 seconds hosted.
+
+Files:
+
+- [`run_inkling.sh`](run_inkling.sh) runs the whole test, with `BACKEND=ollama` or `BACKEND=openrouter`.
+- `run.py --backend ollama --sampling inkling --nothink-effort minimal` makes the individual runs.
+- `results/inkling-2-mini__*` and `results/inkling-2-mini-deepinfra__*` hold the answers.
+- The judge folders are `judge/ink_*` and `judge/knowledge_ink_*`.
+- The summaries are `results/writing_summary_ink_*.json`, `results/knowledge_summary_knowledge_ink_*.json` and
+  `results/summary_inkling.json`.
 
 ## Update, 5 December 2026: hosted models and quantization
 
@@ -673,6 +759,15 @@ python grade_knowledge.py build --mode plain --dir judge/knowledge_fn_api_plain 
 python grade_knowledge.py build --mode plain --dir judge/knowledge_q4_api_plain \
   --models qwen4-35b-a3b qwen4-35b-a3b-bf16 qwen4-max                           # same for --mode tuned
 #   judges as above, then tally each folder
+
+# Inkling-2-Mini, locally through Ollama (0.40.21 or newer) and hosted on OpenRouter (DeepInfra, FP4)
+BACKEND=ollama ./run_inkling.sh          # OLLAMA_URL and MODEL can be overridden
+BACKEND=openrouter ./run_inkling.sh
+python grade.py summary_inkling.json     # -> results/summary_inkling.json
+python judge_writing.py build --mode tuned --dir judge/ink_tuned \
+  --models qwen38-flash-next inkling-2-mini inkling-2-mini-deepinfra           # same for --mode nothink
+python grade_knowledge.py build --mode plain --dir judge/knowledge_ink_plain \
+  --models inkling-2-mini inkling-2-mini-deepinfra                             # same for --mode tuned
 ```
 
 Run one model at a time: two of them together do not fit in 128 GB. The runs are resumable, so items that already have

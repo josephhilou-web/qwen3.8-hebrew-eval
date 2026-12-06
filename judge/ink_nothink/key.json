@@ -1,0 +1,84 @@
+{
+ "_mode": "nothink",
+ "_section": "writing",
+ "open_he-0": {
+  "A": "inkling-2-mini-deepinfra",
+  "B": "qwen38-flash-next",
+  "C": "inkling-2-mini"
+ },
+ "open_he-10": {
+  "A": "inkling-2-mini",
+  "B": "qwen38-flash-next",
+  "C": "inkling-2-mini-deepinfra"
+ },
+ "open_he-7": {
+  "A": "qwen38-flash-next",
+  "B": "inkling-2-mini",
+  "C": "inkling-2-mini-deepinfra"
+ },
+ "open_he-1": {
+  "A": "qwen38-flash-next",
+  "B": "inkling-2-mini-deepinfra",
+  "C": "inkling-2-mini"
+ },
+ "open_he-11": {
+  "A": "inkling-2-mini",
+  "B": "qwen38-flash-next",
+  "C": "inkling-2-mini-deepinfra"
+ },
+ "open_he-2": {
+  "A": "inkling-2-mini-deepinfra",
+  "B": "inkling-2-mini",
+  "C": "qwen38-flash-next"
+ },
+ "open_he-5": {
+  "A": "inkling-2-mini",
+  "B": "inkling-2-mini-deepinfra",
+  "C": "qwen38-flash-next"
+ },
+ "open_he-4": {
+  "A": "inkling-2-mini",
+  "B": "inkling-2-mini-deepinfra",
+  "C": "qwen38-flash-next"
+ },
+ "open_he-6": {
+  "A": "qwen38-flash-next",
+  "B": "inkling-2-mini",
+  "C": "inkling-2-mini-deepinfra"
+ },
+ "open_he-9": {
+  "A": "qwen38-flash-next",
+  "B": "inkling-2-mini-deepinfra",
+  "C": "inkling-2-mini"
+ },
+ "open_he-8": {
+  "A": "inkling-2-mini",
+  "B": "inkling-2-mini-deepinfra",
+  "C": "qwen38-flash-next"
+ },
+ "open_he-3": {
+  "A": "qwen38-flash-next",
+  "B": "inkling-2-mini",
+  "C": "inkling-2-mini-deepinfra"
+ },
+ "write-translate_he_en": {
+  "A": "inkling-2-mini-deepinfra",
+  "B": "qwen38-flash-next",
+  "C": "inkling-2-mini"
+ },
+ "write-summary": {
+  "A": "inkling-2-mini",
+  "B": "qwen38-flash-next",
+  "C": "inkling-2-mini-deepinfra"
+ },
+ "write-register": {
+  "A": "qwen38-flash-next",
+  "B": "inkling-2-mini-deepinfra",
+  "C": "inkling-2-mini"
+ },
+ "write-niqqud": {
+  "A": "inkling-2-mini-deepinfra",
+  "B": "inkling-2-mini",
+  "C": "qwen38-flash-next"
+ }
+}

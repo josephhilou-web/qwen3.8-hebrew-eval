@@ -1,0 +1,52 @@
+{
+ "mode": "plain",
+ "judges": [
+  "scores_judge1.json",
+  "scores_judge2.json"
+ ],
+ "n_items": 89,
+ "models": {
+  "inkling-2-mini": {
+   "score": 67.5,
+   "pct": 75.8,
+   "by_part": {
+    "finance": "7/12",
+    "hebrew_lit": "3/12",
+    "il_geo": "9/10",
+    "il_history": "17.5/20",
+    "judaism": "8/8",
+    "language": "9/11",
+    "premise": "3/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "62/81",
+   "foreign_letters": {},
+   "median_words": 7
+  },
+  "inkling-2-mini-deepinfra": {
+   "score": 71.0,
+   "pct": 79.8,
+   "by_part": {
+    "finance": "9/12",
+    "hebrew_lit": "4/12",
+    "il_geo": "9/10",
+    "il_history": "19/20",
+    "judaism": "8/8",
+    "language": "9/11",
+    "premise": "2/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "66/81",
+   "foreign_letters": {},
+   "median_words": 7
+  }
+ },
+ "pairs": {
+  "inkling-2-mini vs inkling-2-mini-deepinfra": {
+   "wins": 1,
+   "losses": 5,
+   "sign_p": 0.2188
+  }
+ },
+ "judge_agreement": "178/178"
+}

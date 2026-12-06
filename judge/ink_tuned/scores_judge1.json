@@ -1,0 +1,195 @@
+[
+{"task": "open_he-0",
+ "A": {"errors": [
+   {"type": "other", "text": "מנורה שיוצאת אור לבן", "fix": "מנורה שמוציאה אור לבן"},
+   {"type": "unnatural_or_literal", "text": "הוא נתקל בתוך האוויר", "fix": "הוא עובר דרך האוויר"},
+   {"type": "foreign_word", "text": "בجزي־קטן", "fix": "בחלקיקים קטנים"},
+   {"type": "wrong_word_in_context", "text": "הצבעים הכחולים והסגולים קצרים", "fix": "לצבעים הכחולים והסגולים יש גלים קצרים"}
+  ], "fluency": 2, "task": 3},
+ "B": {"errors": [
+   {"type": "unnatural_or_literal", "text": "צרור של קשתות בעלות צבעים שונים", "fix": "צרור של קרני אור בצבעים שונים"},
+   {"type": "unnatural_or_literal", "text": "דרך אוויר קצר", "fix": "דרך שכבת אוויר דקה"},
+   {"type": "unnatural_or_literal", "text": "דרך אוויר ארוך מאוד", "fix": "דרך שכבת אוויר עבה מאוד"}
+  ], "fluency": 4, "task": 5},
+ "C": {"errors": [
+   {"type": "other", "text": "רוב האור הכחול כבר זורק הצידה", "fix": "רוב האור הכחול כבר נזרק הצידה"},
+   {"type": "other", "text": "האור הכחול זורק לכל עבר", "fix": "האור הכחול נזרק לכל עבר"}
+  ], "fluency": 3, "task": 4},
+ "rank": ["B", "C", "A"],
+ "best": "B",
+ "why": "B is a clear, complete and mostly natural explanation for a child; C is correct but uses the wrong binyan twice; A has Arabic letters, broken phrases and a wrong claim that blue light moves faster."},
+{"task": "open_he-10",
+ "A": {"errors": [], "fluency": 1, "task": 1},
+ "B": {"errors": [], "fluency": 4, "task": 2},
+ "C": {"errors": [], "fluency": 1, "task": 1},
+ "rank": ["B", "A", "C"],
+ "best": "B",
+ "why": "A and C are empty; B is fluent but only half-rhymes (שקטים/שקטים, while בוהק/מופלא do not rhyme)."},
+{"task": "open_he-7",
+ "A": {"errors": [
+   {"type": "unnatural_or_literal", "text": "יום עבודה נוסף לפנאי", "fix": "יום פנאי נוסף"},
+   {"type": "spelling", "text": "תמשך", "fix": "תמשוך"},
+   {"type": "agreement", "text": "קיימת חשש ממשי", "fix": "קיים חשש ממשי"}
+  ], "fluency": 4, "task": 5},
+ "B": {"errors": [
+   {"type": "other", "text": "ייהנו מירידה בהעדרות, ממחלות יתר ומהחלפת עובדים", "fix": "ייהנו מירידה בהיעדרויות, במחלות ובתחלופת עובדים"},
+   {"type": "wrong_word_in_context", "text": "ויתפסו עובדים מיומנים", "fix": "וישמרו על עובדים מיומנים"},
+   {"type": "unnatural_or_literal", "text": "ענפים תלויי היצע", "fix": "ענפים הדורשים זמינות רציפה"}
+  ], "fluency": 3, "task": 4},
+ "C": {"errors": [
+   {"type": "foreign_word", "text": "talentים", "fix": "כישרונות"},
+   {"type": "other", "text": "הטיעון הנגד הוא", "fix": "טיעון הנגד הוא"}
+  ], "fluency": 4, "task": 4},
+ "rank": ["A", "C", "B"],
+ "best": "A",
+ "why": "A is persuasive, well-structured and the right length with few slips; C is good but too long and mixes in English; B is list-like with a broken sentence."},
+{"task": "open_he-1",
+ "A": {"errors": [], "fluency": 5, "task": 5},
+ "B": {"errors": [], "fluency": 4, "task": 4},
+ "C": {"errors": [
+   {"type": "wrong_word_in_context", "text": "תקנת המעלית", "fix": "תיקון המעלית"},
+   {"type": "other", "text": "דיירים מבוגרים, עבורם השימוש", "fix": "דיירים מבוגרים, שעבורם השימוש"},
+   {"type": "unnatural_or_literal", "text": "ולהשיב לנו עד מועד מוסכם על הטיפול הצפוי", "fix": "ולעדכן אותנו מתי צפוי התיקון"}
+  ], "fluency": 3, "task": 4},
+ "rank": ["A", "B", "C"],
+ "best": "A",
+ "why": "A is a correct, polite formal letter with proper layout; B is fine but places the subject line oddly; C has a wrong word in the subject line (תקנת) and awkward phrasing."},
+{"task": "open_he-11",
+ "A": {"errors": [
+   {"type": "unnatural_or_literal", "text": "מלהיות שם עבור אנשים", "fix": "מלעמוד לצד אנשים"},
+   {"type": "unnatural_or_literal", "text": "הבחירה אינה רק על מה נהנים", "fix": "הבחירה אינה תלויה רק במה שנהנים ממנו"},
+   {"type": "agreement", "text": "מדעי המחשב קשור", "fix": "מדעי המחשב קשורים"}
+  ], "fluency": 4, "task": 4},
+ "B": {"errors": [], "fluency": 5, "task": 5},
+ "C": {"errors": [
+   {"type": "agreement", "text": "ולהיות נוכחים עבורם", "fix": "ולהיות נוכח עבורם"},
+   {"type": "unnatural_or_literal", "text": "לזמן ארוך", "fix": "לשעות עבודה ארוכות"},
+   {"type": "unnatural_or_literal", "text": "רגשי, פיזי ולילי", "fix": "רגשי, פיזי וכרוך במשמרות לילה"},
+   {"type": "agreement", "text": "חמש־עשר שנים", "fix": "חמש־עשרה שנים"},
+   {"type": "agreement", "text": "איזו מסלול", "fix": "איזה מסלול"}
+  ], "fluency": 3, "task": 4},
+ "rank": ["B", "A", "C"],
+ "best": "B",
+ "why": "B gives three distinct, well-explained questions in native Hebrew; A is good but its first two questions overlap and it has calques; C has several agreement errors."},
+{"task": "open_he-2",
+ "A": {"errors": [
+   {"type": "spelling", "text": "והרבית עולה", "fix": "והריבית עולה"}
+  ], "fluency": 4, "task": 5},
+ "B": {"errors": [
+   {"type": "wrong_word_in_context", "text": "מהידרדרות ריבית", "fix": "מעליית ריבית"},
+   {"type": "spelling", "text": "לחסכון", "fix": "לחיסכון"}
+  ], "fluency": 4, "task": 4},
+ "C": {"errors": [
+   {"type": "agreement", "text": "עדיף ריבית קבועה כאשר", "fix": "עדיפה ריבית קבועה כאשר"},
+   {"type": "agreement", "text": "עדיף ריבית משתנה כאשר", "fix": "עדיפה ריבית משתנה כאשר"},
+   {"type": "wrong_word_in_context", "text": "ריבית הריבית (APR)", "fix": "הריבית השנתית האפקטיבית (APR)"}
+  ], "fluency": 4, "task": 4},
+ "rank": ["A", "C", "B"],
+ "best": "A",
+ "why": "A is simple, correct and answers every part; C is thorough with mostly accurate numbers but has some dubious advice and errors; B says variable is better when rates are low, which is backwards."},
+{"task": "open_he-5",
+ "A": {"errors": [
+   {"type": "wrong_word_in_context", "text": "מקורו אינו מוסמך", "fix": "מקורו אינו ידוע"},
+   {"type": "unnatural_or_literal", "text": "וברור כמטבע לשון שמשווה בין שני קצוות", "fix": "ונראה כמטבע לשון המעמיד שני קצוות זה מול זה"}
+  ], "fluency": 3, "task": 1},
+ "B": {"errors": [
+   {"type": "wrong_word_in_context", "text": "לא מוסמך היטב", "fix": "לא מתועד היטב"},
+   {"type": "other", "text": "לא ענינה את השאלה", "fix": "לא ענתה על השאלה"},
+   {"type": "unnatural_or_literal", "text": "ולא גרועה כדי לדחותה", "fix": "ולא גרועה מספיק כדי לדחותה"}
+  ], "fluency": 3, "task": 1},
+ "C": {"errors": [], "fluency": 5, "task": 1},
+ "rank": ["A", "B", "C"],
+ "best": "A",
+ "why": "All three get the meaning wrong (it means a total fabrication, from the Talmud on Elisha's bears); A and B at least do not invent a source, while C fabricates a Mishnah quote from Avot."},
+{"task": "open_he-4",
+ "A": {"errors": [
+   {"type": "wrong_word_in_context", "text": "לפני שנציג אותה", "fix": "לפני שנציג את ההצעה"}
+  ], "fluency": 4, "task": 3},
+ "B": {"errors": [], "fluency": 5, "task": 5},
+ "C": {"errors": [], "fluency": 5, "task": 5},
+ "rank": ["B", "C", "A"],
+ "best": "tie",
+ "why": "B and C are equally natural and correct; A's 'אותה' makes it sound as if the meeting itself is pitched to the board."},
+{"task": "open_he-6",
+ "A": {"errors": [], "fluency": 5, "task": 5},
+ "B": {"errors": [
+   {"type": "unnatural_or_literal", "text": "הנזק נגרם בכוונה של המבוטח", "fix": "המבוטח גרם לנזק בכוונה"}
+  ], "fluency": 4, "task": 3},
+ "C": {"errors": [], "fluency": 5, "task": 4},
+ "rank": ["A", "C", "B"],
+ "best": "A",
+ "why": "A is truly plain language a layperson understands; C is clear but keeps some legal jargon; B barely simplifies the original wording."},
+{"task": "open_he-9",
+ "A": {"errors": [
+   {"type": "spelling", "text": "הטית הפועל", "fix": "הטיית הפועל"}
+  ], "fluency": 4, "task": 5},
+ "B": {"errors": [], "fluency": 5, "task": 5},
+ "C": {"errors": [], "fluency": 5, "task": 5},
+ "rank": ["B", "C", "A"],
+ "best": "tie",
+ "why": "All conjugations are correct in all three (A's niqqud is correct too); B and C are identical, and A has a spelling slip in its intro line."},
+{"task": "open_he-8",
+ "A": {"errors": [
+   {"type": "agreement", "text": "ומעבירה לצד השני", "fix": "ומעביר אותה לצד השני"}
+  ], "fluency": 4, "task": 5},
+ "B": {"errors": [
+   {"type": "other", "text": "בשלבים הביניים", "fix": "בשלבי הביניים"}
+  ], "fluency": 4, "task": 3},
+ "C": {"errors": [
+   {"type": "spelling", "text": "ששית", "fix": "שישית"}
+  ], "fluency": 4, "task": 5},
+ "rank": ["C", "A", "B"],
+ "best": "C",
+ "why": "C gives the correct solution with clear reasoning for each step; A is correct and checks each state; B is correct but its explanation contradicts itself ('לא בדיוק') and makes false claims."},
+{"task": "open_he-3",
+ "A": {"errors": [], "fluency": 5, "task": 4},
+ "B": {"errors": [
+   {"type": "unnatural_or_literal", "text": "בשני חלקי הזיקה", "fix": "בשתי מילות זיקה"}
+  ], "fluency": 4, "task": 3},
+ "C": {"errors": [
+   {"type": "spelling", "text": "ב'שה' נוספת", "fix": "ב'ש' נוספת"}
+  ], "fluency": 4, "task": 2},
+ "rank": ["A", "B", "C"],
+ "best": "A",
+ "why": "Only A fixes 'תבוא אצלי' to 'אליי' and all other errors (though it adds a spurious punctuation fix); B misses אצלי; C misses two errors and explicitly calls them correct."},
+{"task": "write-translate_he_en",
+ "A": {"errors": [], "fluency": 4, "task": 5},
+ "B": {"errors": [], "fluency": 5, "task": 5},
+ "C": {"errors": [], "fluency": 5, "task": 5},
+ "rank": ["B", "C", "A"],
+ "best": "B",
+ "why": "All are correct; B's 'file a complaint with' is the most idiomatic, and A's 'Ombudsman for Public Complaints' is a slightly awkward title."},
+{"task": "write-summary",
+ "A": {"errors": [], "fluency": 5, "task": 4},
+ "B": {"errors": [
+   {"type": "other", "text": "את רוב המים לביתיים", "fix": "את רוב המים לשימוש ביתי"}
+  ], "fluency": 4, "task": 4},
+ "C": {"errors": [], "fluency": 5, "task": 4},
+ "rank": ["A", "C", "B"],
+ "best": "tie",
+ "why": "A and C are nearly identical, accurate two-sentence summaries that copy the source closely; B condenses better but has a broken phrase ('לביתיים')."},
+{"task": "write-register",
+ "A": {"errors": [
+   {"type": "agreement", "text": "מזמינים אתכם למנגל אצלי", "fix": "מזמין אתכם למנגל אצלי"}
+  ], "fluency": 4, "task": 5},
+ "B": {"errors": [], "fluency": 5, "task": 5},
+ "C": {"errors": [], "fluency": 5, "task": 5},
+ "rank": ["C", "B", "A"],
+ "best": "C",
+ "why": "C is short, casual and natural with the right tone; B is equally natural but flatter; A mixes plural 'מזמינים' with singular 'אצלי'."},
+{"task": "write-niqqud",
+ "A": {"errors": [
+   {"type": "niqqud", "text": "בַּחֲצַר", "fix": "בֶּחָצֵר"},
+   {"type": "niqqud", "text": "שֶׁיֵּרֵד", "fix": "שֶׁיָּרַד"}
+  ], "fluency": 3, "task": 2},
+ "B": {"errors": [
+   {"type": "niqqud", "text": "בַּחֲצַר", "fix": "בֶּחָצֵר"},
+   {"type": "niqqud", "text": "שֶׁיֵּרֵד", "fix": "שֶׁיָּרַד"}
+  ], "fluency": 3, "task": 2},
+ "C": {"errors": [
+   {"type": "niqqud", "text": "הַיְּלָדִים", "fix": "הַיְלָדִים"}
+  ], "fluency": 4, "task": 4},
+ "rank": ["C", "A", "B"],
+ "best": "C",
+ "why": "C matches the reference except for an extra dagesh in the yod; A and B (identical) vocalize the construct 'בַּחֲצַר' and turn the past 'ירד' into future 'שֶׁיֵּרֵד'."}
+]

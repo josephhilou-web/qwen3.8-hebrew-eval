@@ -1,0 +1,715 @@
+{
+ "_mode": "plain",
+ "k000": {
+  "model": "inkling-2-mini",
+  "id": "know-04"
+ },
+ "k001": {
+  "model": "inkling-2-mini",
+  "id": "know-48"
+ },
+ "k002": {
+  "model": "inkling-2-mini",
+  "id": "know-11"
+ },
+ "k003": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-37"
+ },
+ "k004": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-70"
+ },
+ "k005": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-22"
+ },
+ "k006": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-05"
+ },
+ "k007": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-07"
+ },
+ "k008": {
+  "model": "inkling-2-mini",
+  "id": "know-61"
+ },
+ "k009": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-23"
+ },
+ "k010": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-45"
+ },
+ "k011": {
+  "model": "inkling-2-mini",
+  "id": "know-50"
+ },
+ "k012": {
+  "model": "inkling-2-mini",
+  "id": "know-14"
+ },
+ "k013": {
+  "model": "inkling-2-mini",
+  "id": "know-65"
+ },
+ "k014": {
+  "model": "inkling-2-mini",
+  "id": "know-40"
+ },
+ "k015": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-01"
+ },
+ "k016": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-86"
+ },
+ "k017": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-67"
+ },
+ "k018": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-68"
+ },
+ "k019": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-52"
+ },
+ "k020": {
+  "model": "inkling-2-mini",
+  "id": "know-31"
+ },
+ "k021": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-11"
+ },
+ "k022": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-34"
+ },
+ "k023": {
+  "model": "inkling-2-mini",
+  "id": "know-47"
+ },
+ "k024": {
+  "model": "inkling-2-mini",
+  "id": "know-32"
+ },
+ "k025": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-85"
+ },
+ "k026": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-20"
+ },
+ "k027": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-72"
+ },
+ "k028": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-81"
+ },
+ "k029": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-47"
+ },
+ "k030": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-25"
+ },
+ "k031": {
+  "model": "inkling-2-mini",
+  "id": "know-64"
+ },
+ "k032": {
+  "model": "inkling-2-mini",
+  "id": "know-46"
+ },
+ "k033": {
+  "model": "inkling-2-mini",
+  "id": "know-34"
+ },
+ "k034": {
+  "model": "inkling-2-mini",
+  "id": "know-85"
+ },
+ "k035": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-73"
+ },
+ "k036": {
+  "model": "inkling-2-mini",
+  "id": "know-87"
+ },
+ "k037": {
+  "model": "inkling-2-mini",
+  "id": "know-62"
+ },
+ "k038": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-69"
+ },
+ "k039": {
+  "model": "inkling-2-mini",
+  "id": "know-13"
+ },
+ "k040": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-28"
+ },
+ "k041": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-66"
+ },
+ "k042": {
+  "model": "inkling-2-mini",
+  "id": "know-51"
+ },
+ "k043": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-87"
+ },
+ "k044": {
+  "model": "inkling-2-mini",
+  "id": "know-84"
+ },
+ "k045": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-43"
+ },
+ "k046": {
+  "model": "inkling-2-mini",
+  "id": "know-53"
+ },
+ "k047": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-18"
+ },
+ "k048": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-71"
+ },
+ "k049": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-09"
+ },
+ "k050": {
+  "model": "inkling-2-mini",
+  "id": "know-00"
+ },
+ "k051": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-24"
+ },
+ "k052": {
+  "model": "inkling-2-mini",
+  "id": "know-21"
+ },
+ "k053": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-55"
+ },
+ "k054": {
+  "model": "inkling-2-mini",
+  "id": "know-38"
+ },
+ "k055": {
+  "model": "inkling-2-mini",
+  "id": "know-24"
+ },
+ "k056": {
+  "model": "inkling-2-mini",
+  "id": "know-16"
+ },
+ "k057": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-42"
+ },
+ "k058": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-74"
+ },
+ "k059": {
+  "model": "inkling-2-mini",
+  "id": "know-28"
+ },
+ "k060": {
+  "model": "inkling-2-mini",
+  "id": "know-57"
+ },
+ "k061": {
+  "model": "inkling-2-mini",
+  "id": "know-88"
+ },
+ "k062": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-35"
+ },
+ "k063": {
+  "model": "inkling-2-mini",
+  "id": "know-83"
+ },
+ "k064": {
+  "model": "inkling-2-mini",
+  "id": "know-09"
+ },
+ "k065": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-84"
+ },
+ "k066": {
+  "model": "inkling-2-mini",
+  "id": "know-19"
+ },
+ "k067": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-64"
+ },
+ "k068": {
+  "model": "inkling-2-mini",
+  "id": "know-72"
+ },
+ "k069": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-02"
+ },
+ "k070": {
+  "model": "inkling-2-mini",
+  "id": "know-02"
+ },
+ "k071": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-39"
+ },
+ "k072": {
+  "model": "inkling-2-mini",
+  "id": "know-36"
+ },
+ "k073": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-30"
+ },
+ "k074": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-08"
+ },
+ "k075": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-29"
+ },
+ "k076": {
+  "model": "inkling-2-mini",
+  "id": "know-03"
+ },
+ "k077": {
+  "model": "inkling-2-mini",
+  "id": "know-58"
+ },
+ "k078": {
+  "model": "inkling-2-mini",
+  "id": "know-37"
+ },
+ "k079": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-49"
+ },
+ "k080": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-62"
+ },
+ "k081": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-76"
+ },
+ "k082": {
+  "model": "inkling-2-mini",
+  "id": "know-30"
+ },
+ "k083": {
+  "model": "inkling-2-mini",
+  "id": "know-78"
+ },
+ "k084": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-46"
+ },
+ "k085": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-56"
+ },
+ "k086": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-36"
+ },
+ "k087": {
+  "model": "inkling-2-mini",
+  "id": "know-07"
+ },
+ "k088": {
+  "model": "inkling-2-mini",
+  "id": "know-12"
+ },
+ "k089": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-04"
+ },
+ "k090": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-14"
+ },
+ "k091": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-50"
+ },
+ "k092": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-78"
+ },
+ "k093": {
+  "model": "inkling-2-mini",
+  "id": "know-41"
+ },
+ "k094": {
+  "model": "inkling-2-mini",
+  "id": "know-75"
+ },
+ "k095": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-59"
+ },
+ "k096": {
+  "model": "inkling-2-mini",
+  "id": "know-55"
+ },
+ "k097": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-53"
+ },
+ "k098": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-82"
+ },
+ "k099": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-38"
+ },
+ "k100": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-75"
+ },
+ "k101": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-27"
+ },
+ "k102": {
+  "model": "inkling-2-mini",
+  "id": "know-81"
+ },
+ "k103": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-17"
+ },
+ "k104": {
+  "model": "inkling-2-mini",
+  "id": "know-52"
+ },
+ "k105": {
+  "model": "inkling-2-mini",
+  "id": "know-08"
+ },
+ "k106": {
+  "model": "inkling-2-mini",
+  "id": "know-25"
+ },
+ "k107": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-57"
+ },
+ "k108": {
+  "model": "inkling-2-mini",
+  "id": "know-18"
+ },
+ "k109": {
+  "model": "inkling-2-mini",
+  "id": "know-43"
+ },
+ "k110": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-00"
+ },
+ "k111": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-88"
+ },
+ "k112": {
+  "model": "inkling-2-mini",
+  "id": "know-82"
+ },
+ "k113": {
+  "model": "inkling-2-mini",
+  "id": "know-68"
+ },
+ "k114": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-65"
+ },
+ "k115": {
+  "model": "inkling-2-mini",
+  "id": "know-35"
+ },
+ "k116": {
+  "model": "inkling-2-mini",
+  "id": "know-80"
+ },
+ "k117": {
+  "model": "inkling-2-mini",
+  "id": "know-59"
+ },
+ "k118": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-31"
+ },
+ "k119": {
+  "model": "inkling-2-mini",
+  "id": "know-10"
+ },
+ "k120": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-80"
+ },
+ "k121": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-79"
+ },
+ "k122": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-15"
+ },
+ "k123": {
+  "model": "inkling-2-mini",
+  "id": "know-33"
+ },
+ "k124": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-83"
+ },
+ "k125": {
+  "model": "inkling-2-mini",
+  "id": "know-29"
+ },
+ "k126": {
+  "model": "inkling-2-mini",
+  "id": "know-20"
+ },
+ "k127": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-26"
+ },
+ "k128": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-21"
+ },
+ "k129": {
+  "model": "inkling-2-mini",
+  "id": "know-73"
+ },
+ "k130": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-19"
+ },
+ "k131": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-16"
+ },
+ "k132": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-63"
+ },
+ "k133": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-41"
+ },
+ "k134": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-61"
+ },
+ "k135": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-60"
+ },
+ "k136": {
+  "model": "inkling-2-mini",
+  "id": "know-01"
+ },
+ "k137": {
+  "model": "inkling-2-mini",
+  "id": "know-76"
+ },
+ "k138": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-58"
+ },
+ "k139": {
+  "model": "inkling-2-mini",
+  "id": "know-71"
+ },
+ "k140": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-32"
+ },
+ "k141": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-54"
+ },
+ "k142": {
+  "model": "inkling-2-mini",
+  "id": "know-45"
+ },
+ "k143": {
+  "model": "inkling-2-mini",
+  "id": "know-63"
+ },
+ "k144": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-40"
+ },
+ "k145": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-10"
+ },
+ "k146": {
+  "model": "inkling-2-mini",
+  "id": "know-86"
+ },
+ "k147": {
+  "model": "inkling-2-mini",
+  "id": "know-22"
+ },
+ "k148": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-06"
+ },
+ "k149": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-77"
+ },
+ "k150": {
+  "model": "inkling-2-mini",
+  "id": "know-79"
+ },
+ "k151": {
+  "model": "inkling-2-mini",
+  "id": "know-42"
+ },
+ "k152": {
+  "model": "inkling-2-mini",
+  "id": "know-49"
+ },
+ "k153": {
+  "model": "inkling-2-mini",
+  "id": "know-69"
+ },
+ "k154": {
+  "model": "inkling-2-mini",
+  "id": "know-66"
+ },
+ "k155": {
+  "model": "inkling-2-mini",
+  "id": "know-06"
+ },
+ "k156": {
+  "model": "inkling-2-mini",
+  "id": "know-54"
+ },
+ "k157": {
+  "model": "inkling-2-mini",
+  "id": "know-67"
+ },
+ "k158": {
+  "model": "inkling-2-mini",
+  "id": "know-27"
+ },
+ "k159": {
+  "model": "inkling-2-mini",
+  "id": "know-44"
+ },
+ "k160": {
+  "model": "inkling-2-mini",
+  "id": "know-70"
+ },
+ "k161": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-03"
+ },
+ "k162": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-48"
+ },
+ "k163": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-44"
+ },
+ "k164": {
+  "model": "inkling-2-mini",
+  "id": "know-56"
+ },
+ "k165": {
+  "model": "inkling-2-mini",
+  "id": "know-15"
+ },
+ "k166": {
+  "model": "inkling-2-mini",
+  "id": "know-74"
+ },
+ "k167": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-51"
+ },
+ "k168": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-13"
+ },
+ "k169": {
+  "model": "inkling-2-mini",
+  "id": "know-05"
+ },
+ "k170": {
+  "model": "inkling-2-mini",
+  "id": "know-17"
+ },
+ "k171": {
+  "model": "inkling-2-mini",
+  "id": "know-23"
+ },
+ "k172": {
+  "model": "inkling-2-mini",
+  "id": "know-39"
+ },
+ "k173": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-33"
+ },
+ "k174": {
+  "model": "inkling-2-mini-deepinfra",
+  "id": "know-12"
+ },
+ "k175": {
+  "model": "inkling-2-mini",
+  "id": "know-26"
+ },
+ "k176": {
+  "model": "inkling-2-mini",
+  "id": "know-77"
+ },
+ "k177": {
+  "model": "inkling-2-mini",
+  "id": "know-60"
+ }
+}

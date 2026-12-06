@@ -19,6 +19,9 @@ Backends:
   server  OpenAI-compatible /v1/chat/completions (llama.cpp llama-server), --parallel requests at once
   openrouter  hosted model on OpenRouter, pinned to --provider and --quant (key: OPENROUTER_API_KEY or
           ~/.config/openrouter/key); thinking is switched with OpenRouter's "reasoning" field (added 2026-12-05)
+  ollama  local Ollama, native /api/chat (min_p, top_k, separate thinking); --host http://127.0.0.1:11434
+Inkling (--sampling inkling --nothink-effort minimal): its thinking cannot be switched off, so the thinking-off modes
+run at the lowest effort, and think/nothink use its own default sampling (temperature 1.0, nothing else).
 Usage:
   python run.py --backend mlx --model ../../models/mlx/Qwen3.8-27B-8bit --name qwen38-27b --items items/reasoning.jsonl --mode think
   python run.py --backend server --host http://127.0.0.1:8197 --name qwen38-flash-next --items items/reasoning.jsonl --mode think
@@ -42,6 +45,7 @@ MODES = {
                   system=(Path(__file__).parent / "system_he.txt").read_text(encoding="utf-8").strip()),
 }
 GEMMA = dict(temp=1.0, top_p=0.95, top_k=64, min_p=0.0, presence=0.0)  # Google's recommended sampling (both modes)
+INKLING = dict(temp=1.0, top_p=1.0, top_k=0, min_p=0.0, presence=0.0)  # Inkling's generation_config: temperature 1.0 only
 
 
 def prompt(it):
@@ -156,6 +160,33 @@ def run_openrouter(a, m, jobs):
         yield from ex.map(one, jobs)
 
 
+def run_ollama(a, m, jobs):
+    """Local Ollama through its native /api/chat, which takes min_p and top_k and returns the thinking separately.
+    "think" is the effort name (e.g. "minimal", "high") or False; Ollama passes it to the model's chat template."""
+    import requests
+
+    think = m["kwargs"]["reasoning_effort"] if m["kwargs"].get("enable_thinking") else False
+    opts = {"temperature": m["temp"], "top_p": m["top_p"], "min_p": m["min_p"], "presence_penalty": m["presence"],
+            "seed": 0, "num_predict": a.max_tokens, **({"top_k": m["top_k"]} if m["top_k"] else {}),
+            **({"num_ctx": a.num_ctx} if a.num_ctx else {})}
+
+    def one(it):
+        t0 = time.time()
+        r = requests.post(f"{a.host}/api/chat", timeout=7200, json={
+            "model": a.model, "stream": False, "think": think, "options": opts, "messages": messages(it, m)}).json()
+        if "error" in r:
+            raise RuntimeError(f"{it['id']}: {r['error']}")
+        msg = r["message"]
+        toks = r.get("eval_count", 0)
+        return it, {"answer": (msg.get("content") or "").strip(), "thinking": (msg.get("thinking") or "").strip(),
+                    "gen_tokens": toks, "seconds": round(time.time() - t0, 1),
+                    "decode_tok_s": round(toks / max(r.get("eval_duration", 1) / 1e9, 1e-9), 1),
+                    "truncated": r.get("done_reason") == "length"}
+
+    with ThreadPoolExecutor(a.parallel) as ex:
+        yield from ex.map(one, jobs)
+
+
 def run_mlx(a, m, jobs):
     import gc
 
@@ -236,8 +267,9 @@ def run_mlx_seq(a, m, jobs, model, tok, sampler, procs):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--backend", choices=["mlx", "server", "openrouter"], required=True)
-    ap.add_argument("--model", default="", help="mlx: model folder; openrouter: model id, e.g. qwen/qwen3.8-flash")
+    ap.add_argument("--backend", choices=["mlx", "server", "openrouter", "ollama"], required=True)
+    ap.add_argument("--model", default="",
+                    help="mlx: model folder; openrouter: model id, e.g. qwen/qwen3.8-flash; ollama: model tag")
     ap.add_argument("--provider", default="Featherless", help="openrouter: the one provider to use (no fallback)")
     ap.add_argument("--quant", default="", help="openrouter: required precision, e.g. fp8 or bf16")
     ap.add_argument("--drop-min-p", action="store_true",
@@ -246,8 +278,12 @@ def main():
     ap.add_argument("--host", default="http://127.0.0.1:8197")
     ap.add_argument("--items", required=True)
     ap.add_argument("--mode", choices=list(MODES), required=True)
-    ap.add_argument("--sampling", choices=["qwen", "gemma"], default="qwen",
+    ap.add_argument("--sampling", choices=["qwen", "gemma", "inkling"], default="qwen",
                     help="recommended sampling for think/nothink (tuned is the same for all models)")
+    ap.add_argument("--nothink-effort", default="",
+                    help="for a model whose thinking cannot be switched off (Inkling): run the thinking-off modes "
+                         "(nothink, tuned, plain) with this reasoning effort instead, e.g. minimal")
+    ap.add_argument("--num-ctx", type=int, default=0, help="ollama: context length sent with every request")
     ap.add_argument("--max-tokens", type=int, default=16000)
     ap.add_argument("--batch", type=int, default=8)
     ap.add_argument("--parallel", type=int, default=4)
@@ -262,6 +298,10 @@ def main():
         m["kwargs"] = {**m["kwargs"], "reasoning_effort": a.effort}
     if a.sampling == "gemma" and a.mode != "tuned":
         m.update(GEMMA)
+    if a.sampling == "inkling" and a.mode in ("think", "nothink"):
+        m.update(INKLING)
+    if a.nothink_effort and a.mode != "think":
+        m["kwargs"] = {"enable_thinking": True, "reasoning_effort": a.nothink_effort}
 
     if a.backend == "openrouter":
         openrouter_key()  # fail before creating an empty results file
@@ -274,7 +314,8 @@ def main():
     print(f"{out.name}: {len(jobs)} to run ({len(done)} done)", flush=True)
     t_start, n, toks = time.time(), 0, 0
     with open(out, "a", encoding="utf-8") as f:
-        for it, r in {"mlx": run_mlx, "server": run_server, "openrouter": run_openrouter}[a.backend](a, m, jobs):
+        for it, r in {"mlx": run_mlx, "server": run_server, "openrouter": run_openrouter,
+                      "ollama": run_ollama}[a.backend](a, m, jobs):
             f.write(json.dumps({"id": it["id"], "section": section, "part": it["part"], "kind": it["kind"],
                                 "model": a.name, "mode": a.mode, "question": it["question"], "gold": it["gold"], **r},
                                ensure_ascii=False) + "\n")
