@@ -1,8 +1,11 @@
 # How good are open models at Hebrew?
 
-A hands-on test of Hebrew in five open-weight models, run on one Mac (Apple M5 Max, 128 GB) between 25 November
-and 6 December 2026. Alibaba's closed Qwen4-Max ran the same test as a reference. Three of the open models also ran
-on hosted servers, to check that the local, compressed builds were not the reason for their scores.
+**Qwen3.8 vs Qwen4 vs Gemma 4 vs Inkling-2-Mini: writing, knowledge, grammar, reasoning and reading documents.**
+
+A hands-on test of Hebrew in five open-weight models: Qwen3.8-27B, Qwen3.8-Flash-Next, Qwen4-35B-A3B,
+Gemma-4-26B-A4B and Inkling-2-Mini. All five ran on one Mac (Apple M5 Max, 128 GB) in late November and early
+December 2026. Alibaba's closed Qwen4-Max ran the same test as a reference. Three of the open models also ran on
+hosted servers, to check that the local, compressed builds were not the reason for their scores.
 
 Every prompt, answer, thinking trace and judge score is in this repository.
 
@@ -10,6 +13,7 @@ Every prompt, answer, thinking trace and judge score is in this repository.
 [Models tested](#models-tested) ·
 [How it was tested](#how-it-was-tested) ·
 [All models at a glance](#all-models-at-a-glance) ·
+[Qwen4 vs Qwen3.8](#qwen4-vs-qwen38) ·
 [Writing](#writing) ·
 [Knowledge](#hebrew-knowledge) ·
 [Grammar, reasoning and thinking](#grammar-reasoning-and-thinking) ·
@@ -25,29 +29,30 @@ Every prompt, answer, thinking trace and judge score is in this repository.
 | If you need… | Use | Why |
 |---|---|---|
 | Hebrew writing on your own hardware | **Qwen3.8-Flash-Next**, with the tuned settings | The fewest errors of the open models: 0.5–0.7 per 100 words. With tuned settings the judges preferred it over every other open model on most tasks. |
-| Good Hebrew with no tuning at all | **Gemma-4-26B-A4B** | The best open writer with default settings (0.93 errors per 100 words), and small: 26 GiB at 8-bit. |
-| Reading Hebrew documents from images | **Gemma-4-26B-A4B** | It reads 95–98% of the words and answers 40–41 of 42 questions. The Qwen models sometimes write Hebrew backwards. |
-| Israeli and Hebrew general knowledge | **Qwen3.8-Flash-Next** | 91%, against 64–80% for the other open models tested. Gemma was not tested on knowledge. |
+| Good Hebrew with no tuning at all | **Gemma-4-26B-A4B** | The judges' first choice with default settings: best answer in 20 of 32 judgments, 0.93 errors per 100 words. Small: 26 GiB at 8-bit. |
+| Reading Hebrew documents from images | **Gemma-4-26B-A4B** | It gets 95–98% of the words right (word F1) and answers 40–41 of 42 questions. The Qwen models sometimes write Hebrew backwards. |
+| Israeli and Hebrew general knowledge | **Qwen3.8-Flash-Next** | 91%, against 64–76% for the other open models run locally. Gemma was not tested on knowledge. |
 | The best Hebrew, if an API is acceptable | **Qwen4-Max** (closed) | The best writer (0.11 errors per 100 words with tuned settings) and the best on knowledge (96–97%). It runs only on Alibaba's API. |
 
 Not recommended for Hebrew:
 
-- **Qwen4-35B-A3B.** It writes worse and knows less than both Qwen3.8 models, mixes Chinese, Arabic and English
-  into Hebrew, and gives wrong facts with a Hebrew system prompt. It is the fastest model here.
+- **Qwen4-35B-A3B.** It writes worse than Flash-Next, and worse than the 27B once both use the tuned settings. It
+  knows less than both Qwen3.8 models and mixes Chinese, Arabic and English into Hebrew. It is the fastest of the
+  Qwen models measured ([Qwen4 vs Qwen3.8](#qwen4-vs-qwen38)).
 - **Inkling-2-Mini.** 1.6–2.0 errors per 100 words even with tuned settings, and its thinking cannot be switched off.
-- **Qwen3.8-27B (dense).** With default settings it makes nearly three times as many errors as Flash-Next. Tuned
-  settings halve them, but it stays behind.
+- **Qwen3.8-27B (dense).** With default settings it makes more than two and a half times as many errors as
+  Flash-Next. Tuned settings halve them, but it stays behind.
 
 Four more findings:
 
 - **Tuned settings help most models a lot.** A short Hebrew system prompt, temperature 0.3 and min_p 0.05, with
   thinking off, cut writing errors by about half for the Qwen3.8 models and Inkling. They barely change Gemma and
   Qwen4-35B-A3B. [More](#default-vs-tuned-settings)
-- **Compression is not what holds these models back.** Hosted, less compressed copies of Flash-Next and
-  Qwen4-35B-A3B scored the same as the local builds. Inkling scored the same on a hosted server, apart from about 4
+- **Compression is not what holds these models back.** Hosted copies of Flash-Next (on Alibaba's servers) and
+  Qwen4-35B-A3B (at full precision) scored the same as the local builds. Inkling scored the same on a hosted server, apart from about 4
   points more on knowledge. [More](#does-compression-or-hosting-change-the-results)
-- **Grammar questions and reasoning do not separate the models.** With thinking on, every model gets 26–28 of 28
-  grammar questions and 28–30 of 36 reasoning items. The real differences are in free writing, knowledge and
+- **Grammar questions and reasoning do not separate the models.** With thinking on, each of the six models gets 26–28
+  of 28 grammar questions and 28–30 of 36 reasoning items. The real differences are in free writing, knowledge and
   documents.
 - **They all think mostly in English**, even when everything they are given is in Hebrew.
 
@@ -142,14 +147,108 @@ row.
 | Answers with Chinese, Arabic or Cyrillic letters, of 107 (default settings) | 8 | **0** | **0** | 8 | **0** | 1 |
 
 - Flash-Next was judged in all five writing rounds; its range shows how much the same answers' score moved. The
-  other writing scores come from the round in which each model was added: the 27B and Gemma on 26 November,
-  Qwen4-35B-A3B on 4 December, Qwen4-Max on 5 December, Inkling on 6 December. The 27B's and Qwen4-35B-A3B's
+  other writing scores come from the round in which each model was added: the 27B and Gemma on 25 November,
+  Qwen4-35B-A3B on 4 December, Qwen4-Max and Inkling on 5 December. The 27B's and Qwen4-35B-A3B's
   scores in their second rounds were within 0.25 of these ([all rounds](#every-writing-round)).
 - \* Inkling's "thinking off" still thinks a little, so its first grammar score is not directly comparable.
 - The hosted copies are compared with the local builds in
   [their own section](#does-compression-or-hosting-change-the-results).
 - The foreign-letter count covers every final answer with default settings (writing, grammar with thinking off and
   on, reasoning), except the HE→EN translation. English fragments are not counted here; the judges count them.
+
+## Qwen4 vs Qwen3.8
+
+Qwen4-35B-A3B came out on 4 December 2026. When this test was run it was the only open Qwen4 model: an MoE with 35B
+parameters, about 3.8B active per token, a 20B n-gram embedding table, and vision. It ran on the same Mac with the
+same prompts as the two Qwen3.8 models, and its writing was judged in the same blind round as theirs. Alibaba's
+closed Qwen4-Max ran the same test on Alibaba's API.
+
+**Short answer: Qwen4-35B-A3B is not an upgrade for Hebrew.** It writes worse than Flash-Next, and worse than the
+27B once both use the tuned settings, which help it much less. It knows less than both Qwen3.8 models. It ties on reasoning, answers more questions about document
+images, and is 1.7–4.7 times faster. Qwen3.8-Flash-Next is still the best Qwen model you can run yourself. Qwen4-Max
+is the best Hebrew model in this test, but it runs only on Alibaba's API.
+
+| | Qwen3.8-27B | Qwen3.8-Flash-Next | Qwen4-35B-A3B | Qwen4-Max (closed) |
+|---|---|---|---|---|
+| Writing, errors per 100 words, tuned (lower is better) | 1.50 | 0.52 | 3.11 | **0.11**\* |
+| Writing, errors per 100 words, default | 3.14 | 1.16 | 3.55 | **0.54**\* |
+| Writing, tasks won–lost against Flash-Next, tuned | 2–13 | — | 0–15 | **16–0**\* |
+| Writing, tasks won–lost against Flash-Next, default | 2–14 | — | 3–11 | **14–2**\* |
+| Knowledge, 89 questions: plain / tuned | 75% / 74% | 91% / 91% | 68% / 64% | **96% / 97%** |
+| Hebrew literature, of 12 (plain) | 3 | 9 | 2 | **10.5** |
+| False premises rejected, of 5 (plain) | 4.5 | **4.75** | 1.75 | 4.5 |
+| Grammar, 28 questions: thinking off / tuned / thinking on | 25 / 26 / 27 | 27 / **28** / 27 | 21 / 23 / 27 | **28** / 27 / **28** |
+| Reasoning, 36 items, thinking on | 29 | 28 | 29 | **30** |
+| Documents: questions answered, of 42 | 33 | 32 | **37** | not tested |
+| Documents: pages with Hebrew written backwards, of 24 | **5** | 12 | 9 | not tested |
+| Speed, one stream (tokens/s) | 16 | 43 | **75** | API only |
+| Weights on disk | 27 GiB (8-bit) | 104 GiB (~4.5-bit) | 46 GiB (8-bit) | not public |
+
+\* Qwen4-Max was judged one day later, in a round where Flash-Next scored 1.21 / 0.56. Its head-to-head rows come
+from that round. The writing scores of the other three models come from one round, on 4 December.
+
+**Writing: Qwen4-35B-A3B is the weakest of the three.**
+
+- With default settings it is about level with the 27B: it won 8 tasks and lost 7 (p = 1.0). Flash-Next beat it on
+  11 tasks and lost 3 (p = 0.06).
+- The tuned settings help it much less. The Qwen3.8 models halve their errors; Qwen4 goes only from 3.55 to 3.11
+  errors per 100 words. Flash-Next then beat it on all 15 tasks that had a winner (p = 0.0001), and the 27B beat it
+  11–4 (p = 0.12). Neither judge ranked Qwen4 first on any task.
+- It mixes Chinese, Arabic and English into Hebrew, even with tuned settings: "גבוהה过头 שלנו", "ולוקחים את
+  העז最后一次", "צפיפות תעסוקתית greater".
+- It writes less: 1,971 words across the 16 tasks with default settings, against 3,022–3,295 for the Qwen3.8 models.
+- On 50 more business-writing tasks from a private set, which is not published, the result was the same: with tuned
+  settings, 2.57 errors per 100 words for Qwen4, against 1.99 for the 27B and 0.67 for Flash-Next. Flash-Next beat
+  Qwen4 on 37 tasks and lost 10.
+
+**Knowledge: it knows world facts, but much less about Israel and Hebrew.**
+
+- Like the other models, it answered all 11 world-knowledge questions. Flash-Next beat it on 27 questions and lost 3
+  (p < 0.0001). The 27B beat it 18–8 without a system prompt (p = 0.08) and 16–5 with tuned settings (p = 0.03).
+- It accepts false premises. It said Ben-Gurion was president of Israel from 1951 to 1963, made up a plot for "שעון
+  החול של עכו", an Agnon novel that does not exist, and explained "לרקוד על שני חתולים", an idiom that does not
+  exist.
+- **With the Hebrew system prompt, the local 8-bit build gave wrong facts.** Its score dropped from 68% to 64%.
+  Asked "Who was Israel's first prime minister?", it gave an invented woman's name in the recorded run ("דאגה
+  המפרי", 1949) and "Golda Meir" in 10 of 10 repeats. Without the prompt it says Ben-Gurion. Flash-Next said
+  Ben-Gurion 10 of 10 times with the same prompt.
+- **The full-precision version did not show this.** With the same prompt, BF16 named Ben-Gurion and scored higher,
+  69% against 65% without the prompt. So the problem may come from the 8-bit build rather than from the model.
+  Either way, test a system prompt on your own Qwen4 build before reusing one written for Qwen3.8.
+
+**Where Qwen4-35B-A3B is better.**
+
+- **Speed:** 75 tokens/s for one stream, against 43 for Flash-Next and 16 for the 27B.
+- **Size:** 46 GiB at 8-bit, less than half of Flash-Next at 4.5 bits.
+- **Document questions:** 37 of 42, against 32–33. It still writes Hebrew backwards on 9 of 24 pages, so its
+  transcriptions are not reliable.
+- **Reasoning and grammar with thinking on:** level with the Qwen3.8 models, while thinking less (a median of 577
+  tokens on the reasoning items, against 711–729).
+
+**It is not the compression.** At full precision (BF16, on a hosted server) Qwen4-35B-A3B scored the same overall
+as the local 8-bit build, and mixed in other scripts at least as often
+([check 2](#check-2-qwen4-35b-a3b-local-8-bit-vs-full-precision-bf16)).
+
+**Qwen4-Max is a different model.** It is Alibaba's closed flagship, not a setting of Qwen4-35B-A3B, and its size
+is not published. It beat every model here in writing and knowledge.
+
+### Other people's tests of Qwen4
+
+- **Hebrew:** when Qwen4-35B-A3B came out on 4 December 2026, no Hebrew test of it had been published.
+- **Qwen's own numbers** include no multilingual or knowledge-quiz scores. On GPQA Diamond, Qwen4-35B-A3B is the
+  lowest of the three open Qwen models here: 86.9, against 91.7 for Flash-Next and 89.2 for the 27B. It wins some coding
+  and agent tests, for example DeepSWE v1.1: 61.8, against 58.7 for Flash-Next and 42.2 for the 27B
+  ([blog post](https://huggingface.co/blog/qwen4), [model card](https://huggingface.co/Qwen/Qwen4-35B-A3B),
+  [GitHub](https://github.com/QwenLM/Qwen4)).
+- **Artificial Analysis Intelligence Index:** 25 for Qwen4-35B-A3B, 28 for Flash-Next and 20 for the 27B
+  ([Qwen4](https://artificialanalysis.ai/models/qwen4-35b-a3b),
+  [Flash-Next](https://artificialanalysis.ai/models/qwen3-8-flash-next),
+  [27B](https://artificialanalysis.ai/models/qwen3-8-27b)).
+- **Users report the same language mixing in other languages:** Chinese words in German answers, and English mixed
+  into Japanese. Unsloth reproduced the German problem with the full-precision weights
+  ([HF discussion #45](https://huggingface.co/Qwen/Qwen4-35B-A3B/discussions/45),
+  [Qwen4 issue #15](https://github.com/QwenLM/Qwen4/issues/15),
+  [Unsloth discussion #10](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/10)).
 
 ## Writing
 
@@ -159,11 +258,11 @@ Errors per 100 words, default / tuned settings. Lower is better.
 
 | Round | Flash-Next (the reference) | The other models in the round |
 |---|---|---|
-| 1. 26 Nov: the three open models | 1.22 / 0.56 | Gemma-4-26B-A4B 0.93 / 0.85; Qwen3.8-27B 3.22 / 1.65 |
+| 1. 25 Nov: the three open models | 1.22 / 0.56 | Gemma-4-26B-A4B 0.93 / 0.85; Qwen3.8-27B 3.22 / 1.65 |
 | 2. 4 Dec: Qwen4-35B-A3B | 1.16 / 0.52 | Qwen3.8-27B 3.14 / 1.50; Qwen4-35B-A3B 3.55 / 3.11 |
 | 3. 5 Dec: Flash-Next hosted | 1.31 / 0.66 | Flash-Next on Alibaba 1.07 / 0.60 |
 | 4. 5 Dec: Qwen4 hosted and Qwen4-Max | 1.21 / 0.56 | Qwen4-Max 0.54 / 0.11; Qwen4-35B-A3B BF16 3.16 / 2.55; Qwen4-35B-A3B Q8_0 3.32 / 3.11 |
-| 5. 6 Dec: Inkling-2-Mini | 1.06 / 0.60 | Inkling hosted 5.11 / 1.64; Inkling local 4.53 / 2.04 |
+| 5. 5 Dec: Inkling-2-Mini | 1.06 / 0.60 | Inkling hosted 5.11 / 1.64; Inkling local 4.53 / 2.04 |
 
 A first pass on 25 November judged only the two Qwen3.8 models, with default settings, and gave the same picture:
 3.66 against 1.47 errors per 100 words, and Flash-Next preferred on 14 of 16 tasks
@@ -188,10 +287,6 @@ The other head-to-heads inside a round:
 - **The 27B against Qwen4-35B-A3B:** 8–7 for Qwen4 with default settings (p = 1.0), 11–4 for the 27B with tuned
   settings (p = 0.12).
 - **Qwen4-Max against Qwen4-35B-A3B,** at both 8-bit and BF16: 16–0 with both settings.
-
-On 50 more business-writing tasks from a private set, which is not published, the order was the same: with tuned
-settings, Flash-Next 0.67, Qwen3.8-27B 1.99 and Qwen4-35B-A3B 2.57 errors per 100 words. Flash-Next beat Qwen4 on 37
-tasks and lost 10.
 
 ### Out of the box: the three open models of round 1
 
@@ -250,8 +345,8 @@ What changes with tuned settings:
   weakest of the three.
 - **Gemma hardly changes.** Its task success drops a little: with tuned settings it often offered several versions
   where one was asked for (three translations, two WhatsApp messages), and the judges marked that down.
-- **Qwen4-35B-A3B gains little, and the Hebrew system prompt hurts its facts** ([see below](#hebrew-knowledge)).
-  Test a system prompt on Qwen4 before reusing one written for Qwen3.8.
+- **Qwen4-35B-A3B gains little,** and with the Hebrew system prompt its local 8-bit build gave wrong facts
+  ([Qwen4 vs Qwen3.8](#qwen4-vs-qwen38)). Test a system prompt on Qwen4 before reusing one written for Qwen3.8.
 - **Inkling halves its errors,** but with the Hebrew system prompt it answers "I am not sure" to 7 of the 89
   knowledge questions in each run, even easy ones.
 
@@ -273,24 +368,22 @@ What changes with tuned settings:
 | **Total, tuned settings** | 74% | 91% | 64% | 76% | **97%** |
 
 The models were judged in three rounds (27B, Flash-Next and Qwen4-35B-A3B on 4 December, Qwen4-Max on 5 December,
-Inkling on 6 December). Flash-Next and Qwen4-35B-A3B were judged again in later rounds and scored within about 1 point
-of these numbers, so the rounds compare well.
+Inkling later the same day). Flash-Next and Qwen4-35B-A3B were judged again in later rounds and scored within about
+1 point of these numbers, so the rounds compare well.
 
 - **Every model knows world facts; the differences are in Israeli and Hebrew topics,** above all Hebrew literature:
   10.5 of 12 for Qwen4-Max and 9 for Flash-Next, but 2–3 for the other three.
 - **Flash-Next against the others, question by question:** it beat the 27B 18–3 (p = 0.002) and Qwen4-35B-A3B 27–3
   (p < 0.0001). The 27B beat Qwen4-35B-A3B 18–8 without a system prompt (p = 0.08) and 16–5 with tuned settings
   (p = 0.03).
-- **Qwen4-35B-A3B accepts false premises.** It said Ben-Gurion was president of Israel from 1951 to 1963, made up a
-  plot for "שעון החול של עכו", an Agnon novel that does not exist, and explained "לרקוד על שני חתולים", an idiom that
-  does not exist. The Qwen3.8 models rejected almost all five.
+- **False premises:** the Qwen3.8 models and Qwen4-Max rejected almost all five, Inkling about half, and
+  Qwen4-35B-A3B fewer than half ([examples](#qwen4-vs-qwen38)).
 - **Qwen4-35B-A3B also talks more:** a median of 11–13 words per answer against 7–9 for the others, although every
   question asks for one sentence. 9 of its 89 answers without a system prompt contained foreign words or letters
   ("surface", "Iron", "gegen"); the 27B had 2 and Flash-Next none.
-- **The Hebrew system prompt breaks Qwen4-35B-A3B's facts.** With it, Qwen4 drops from 68% to 64%. Asked "Who was
-  Israel's first prime minister?" with the prompt, it gave an invented woman's name in the recorded run ("דאגה
-  המפרי", 1949) and "Golda Meir" in 10 of 10 repeats. Without the prompt it says Ben-Gurion. Flash-Next said
-  Ben-Gurion 10 of 10 times with the same prompt.
+- **The Hebrew system prompt changed most scores by less than 2 points.** The exception is Qwen4-35B-A3B's local
+  8-bit build: it dropped from 68% to 64% and named the wrong first prime minister. Its BF16 version did not
+  ([details](#qwen4-vs-qwen38)).
 - **Inkling's typical errors:** it credits "ירושלים של זהב" to Natan Alterman, and names Ramat Gan or Rosh HaAyin as
   the city that grew out of Ahuzat Bayit.
 
@@ -426,11 +519,13 @@ here, because the order in which side-by-side fields are read is often a matter 
 
 Every local run used compressed weights: Flash-Next at about 4.5 bits, the 27B, Gemma and Qwen4-35B-A3B at 8 bits.
 Inkling ran in its native NVFP4, but on a local runtime whose support for it is new. To see whether that holds
-them back, three models ran the whole test again on hosted servers through OpenRouter, with the same items, prompts, settings and token limits. Each check was judged in its own blind round,
-with the local build side by side, so every comparison below comes from a single round.
+them back, three models ran the whole test again on hosted servers through OpenRouter, with the same items,
+prompts, settings and token limits. Each check was judged in its own blind round, with the local build side by
+side, so every comparison below comes from a single round.
 
-**Short answer: no.** None of the checks changed a model's ranking. The two visible effects are small: the 4-bit
-Flash-Next makes more spelling mistakes with default settings, and hosted Inkling knows about 4 points more.
+**Short answer: no.** None of the checks changed a model's ranking. The visible effects are small: the 4-bit
+Flash-Next makes more spelling mistakes with default settings, the 8-bit Qwen4-35B-A3B handles the Hebrew system
+prompt worse than BF16, and hosted Inkling knows about 4 points more.
 
 ### Check 1: Qwen3.8-Flash-Next, local 4.5-bit vs Alibaba's servers
 
@@ -479,6 +574,8 @@ Local: `ggml-org` Q8_0 (n-gram table IQ4_NL). Hosted: Featherless, BF16.
 - **A draw.** In writing, p = 0.80 with tuned settings and p = 0.45 with default settings. In knowledge, BF16 won 7
   questions and lost 10 without a prompt, and won 8 and lost 5 with tuned settings.
 - In the same round, Flash-Next beat both: the 8-bit build on 15 of 16 tasks with tuned settings, BF16 on 12.
+- **One difference: the Hebrew system prompt.** With it, the 8-bit build dropped from 68% to 65% on knowledge in
+  this round and named the wrong first prime minister. BF16 rose from 65% to 69% and named Ben-Gurion.
 - **BF16 still mixes other scripts into Hebrew:** "הוא חוזר最后一次 אחרי העז", "להחליף כוח אדם without פגיעה בשירות",
   "(הاسم העט)" and "רחל שпиזאק". Users report the same problem in German and Japanese, and Unsloth reproduced the
   German one with the original weights (see [other people's tests](#other-peoples-tests-of-qwen4)). Qwen4-35B-A3B's
@@ -536,7 +633,7 @@ $0.11 for Inkling.
 - Weak at reading documents (32 of 42 questions), where it sometimes writes Hebrew backwards.
 - Needs 104 GiB at 4.5 bits, so it barely fits on a 128 GB Mac.
 
-**Gemma-4-26B-A4B** (MoE, 26B). The best at reading documents and the best open writer out of the box.
+**Gemma-4-26B-A4B** (MoE, 26B). The best at reading documents, and the judges' first choice out of the box.
 
 - 0.93 errors per 100 words with default settings, and preferred over Flash-Next on 9 of 16 tasks (4 lost, not
   significant). Tuned settings barely help it, so Flash-Next overtakes it there (14–1).
@@ -550,29 +647,31 @@ $0.11 for Inkling.
 - 74–75% on knowledge, 3 of 12 on Hebrew literature.
 - Among the Qwen models it transcribes clean documents best, but it too writes Hebrew backwards (5 of 24 pages).
 
-**Qwen4-35B-A3B** (MoE, 35B). Fast, but not an upgrade for Hebrew.
+**Qwen4-35B-A3B** (MoE, 35B). Fast, but not an upgrade for Hebrew ([details](#qwen4-vs-qwen38)).
 
 - 3.3–3.6 errors per 100 words with default settings and 3.1 with tuned settings, so tuning barely helps. Full
   precision (BF16) is no better. It mixes Chinese, Arabic and English into Hebrew at both precisions.
-- 64–69% on knowledge; it accepts false premises, and the Hebrew system prompt makes it give wrong facts.
-- Ties on reasoning, answers more document questions than the Qwen3.8 models, and is the fastest model here: 75
-  tokens/s for one stream.
+- 64–69% on knowledge, and it accepts false premises. With the Hebrew system prompt, the local 8-bit build gave
+  wrong facts.
+- Ties on reasoning, answers more document questions than the Qwen3.8 models, and is the fastest Qwen model
+  measured: 75 tokens/s for one stream.
 
 **Inkling-2-Mini** (looped MoE, 26B, NVFP4). Strong on grammar questions and reasoning, weak at writing Hebrew.
 
 - 1.6–2.0 errors per 100 words with tuned settings and 4.5–5.1 with default settings, the same locally and hosted.
-  Its answers are short: 2,100–2,300 words across the 16 writing tasks, against 4,800–6,000 for Flash-Next.
+  Its answers are short: 1,050–1,160 words across the 16 writing tasks, against 2,400–3,000 for Flash-Next.
 - 76–80% on knowledge, 3–4 of 12 on Hebrew literature.
 - Its thinking cannot be switched off, so even its "thinking off" answers take 100–500 extra tokens.
 
 **Qwen4-Max** (closed, size not published). The best Hebrew in this test, but only through Alibaba's API.
 
-- With tuned settings, the two judges together found 4 errors in about 3,600 words (0.11 per 100 words). It beat
+- With tuned settings, the two judges together marked 4 errors in its 16 answers (about 1,800 words, read by
+  both judges): 0.11 per 100 words. It beat
   Flash-Next on all 16 tasks with tuned settings and on 14 of 16 with default settings.
 - 96–97% on knowledge, 10.5 of 12 on Hebrew literature, and it rejects false premises.
 - It barely mixes in other scripts. It was slow on Alibaba's API: about 20 seconds for a short knowledge answer, with
   8 requests at a time.
-- It is a different and much larger model than Qwen4-35B-A3B, not a setting of it.
+- It is Alibaba's closed flagship, a separate model from Qwen4-35B-A3B, not a setting of it.
 
 ## What the mistakes look like
 
@@ -586,7 +685,8 @@ $0.11 for Inkling.
 
 **2. Chinese, Arabic, Cyrillic and English inside Hebrew (Qwen4-35B-A3B, also with tuned settings).**
 
-- 8-bit: "גבוהה过头 שלנו", "ולוקחים את העז最后一次", "עברה לחיות בעיירה alongside חסידה".
+- 8-bit, writing: "גבוהה过头 שלנו", "ולוקחים את העז最后一次", "צפיפות תעסוקתית greater". In a knowledge answer:
+  "עברה לחיות בעיירה alongside חסידה".
 - BF16: "הוא חוזר最后一次 אחרי העז", "להחליף כוח אדם without פגיעה בשירות", "(הاسم העט)", "רחל שпиזאק".
 
 **3. Foreign fragments in other models.**
@@ -668,24 +768,6 @@ Memory depends on the **total** number of parameters, because every expert must 
 | Hosted runs | see [Models tested](#models-tested) | OpenRouter, one provider, no fallback | — |
 
 Hardware: Apple M5 Max, 128 GB unified memory. One model ran at a time.
-
-## Other people's tests of Qwen4
-
-- **Hebrew:** as of 4 December 2026, nobody had published a Hebrew test of Qwen4.
-- **Qwen's own numbers** include no multilingual or knowledge-quiz scores. On GPQA Diamond, Qwen4-35B-A3B is the
-  lowest of the three Qwen models here: 86.9, against 91.7 for Flash-Next and 89.2 for the 27B. It wins some coding
-  and agent tests, for example DeepSWE v1.1: 61.8, against 58.7 for Flash-Next and 42.2 for the 27B
-  ([blog post](https://huggingface.co/blog/qwen4), [model card](https://huggingface.co/Qwen/Qwen4-35B-A3B),
-  [GitHub](https://github.com/QwenLM/Qwen4)).
-- **Artificial Analysis Intelligence Index:** 25 for Qwen4-35B-A3B, 28 for Flash-Next and 20 for the 27B
-  ([Qwen4](https://artificialanalysis.ai/models/qwen4-35b-a3b),
-  [Flash-Next](https://artificialanalysis.ai/models/qwen3-8-flash-next),
-  [27B](https://artificialanalysis.ai/models/qwen3-8-27b)).
-- **Users report the same language mixing in other languages:** Chinese words in German answers, and English mixed
-  into Japanese. Unsloth reproduced the German problem with the full-precision weights
-  ([HF discussion #45](https://huggingface.co/Qwen/Qwen4-35B-A3B/discussions/45),
-  [Qwen4 issue #15](https://github.com/QwenLM/Qwen4/issues/15),
-  [Unsloth discussion #10](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/10)).
 
 ## Limitations
 
