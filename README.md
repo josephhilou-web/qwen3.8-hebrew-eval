@@ -5,7 +5,9 @@
 A hands-on test of Hebrew in five open-weight models: Qwen3.8-27B, Qwen3.8-Flash-Next, Qwen4-35B-A3B,
 Gemma-4-26B-A4B and Inkling-2-Mini. All five ran on one Mac (Apple M5 Max, 128 GB) in late November and early
 December 2026. Alibaba's closed Qwen4-Max ran the same test as a reference. Three of the open models also ran on
-hosted servers, to check that the local, compressed builds were not the reason for their scores.
+hosted servers, to check that the local, compressed builds were not the reason for their scores. On 16 and 17
+December, IBM's Granite Docling V2, a small open model made only to convert documents, ran the document part on the
+same Mac.
 
 Every prompt, answer, thinking trace and judge score is in this repository.
 
@@ -30,7 +32,7 @@ Every prompt, answer, thinking trace and judge score is in this repository.
 |---|---|---|
 | Hebrew writing on your own hardware | **Qwen3.8-Flash-Next**, with the tuned settings | The fewest errors of the open models: 0.5–0.7 per 100 words. With tuned settings the judges preferred it over every other open model on most tasks. |
 | Good Hebrew with no tuning at all | **Gemma-4-26B-A4B** | The judges' first choice with default settings: best answer in 20 of 32 judgments, 0.93 errors per 100 words. Small: 26 GiB at 8-bit. |
-| Reading Hebrew documents from images | **Gemma-4-26B-A4B** | It gets 95–98% of the words right (word F1) and answers 40–41 of 42 questions. The Qwen models sometimes write Hebrew backwards. |
+| Reading Hebrew documents from images | **Gemma-4-26B-A4B** | It gets 95–98% of the words right (word F1) and answers 40–41 of 42 questions. The Qwen models sometimes write Hebrew backwards. IBM's document converter Granite Docling V2 reads more words right than the Qwen models, but it leaves out fields such as invoice numbers. |
 | Israeli and Hebrew general knowledge | **Qwen3.8-Flash-Next** | 91%, against 64–76% for the other open models run locally. Gemma was not tested on knowledge. |
 | The best Hebrew, if an API is acceptable | **Qwen4-Max** (closed) | The best writer (0.11 errors per 100 words with tuned settings) and the best on knowledge (96–97%). It runs only on Alibaba's API. |
 
@@ -66,6 +68,8 @@ Four more findings:
 | **Qwen4-35B-A3B** | Alibaba (Qwen) | MoE | 35B, about 3.8B active, plus a 20B n-gram embedding table | locally, GGUF Q8_0 (llama.cpp) | all |
 | **Inkling-2-Mini** | Thinking Machines | looped MoE | 26B; 12 of its 24 layers run three times, so about 5.4B active | locally, NVFP4, its native precision (Ollama) | all except documents |
 | **Qwen4-Max** | Alibaba (Qwen) | closed | not published | hosted only, Alibaba's API | all except documents |
+| **Granite Docling V2 2B** | IBM | document converter | 2.2B | locally, MLX 8-bit (mlx-vlm) | documents only: transcription |
+| **Granite Docling V2 500M** | IBM | document converter | 0.54B | locally, MLX BF16 (mlx-vlm) | documents only: transcription |
 
 Hosted copies, run only to check the local results. Each ran through [OpenRouter](https://openrouter.ai), pinned
 to one provider with no fallback:
@@ -84,7 +88,7 @@ to one provider with no fallback:
 | **Knowledge** | 89 short questions, each to be answered in one sentence: Israeli history (20), Israeli geography (10), Hebrew literature and culture (12), Judaism (8), finance (12), Hebrew language (11), world knowledge (11), false premises (5) | plain and tuned | 2 blind LLM judges, against a reference answer |
 | **Grammar** | 28 multiple-choice questions: numerals and gender, agreement, construct state (סמיכות), prepositions, verb forms and binyanim, roots, unvocalized homographs, idioms, spelling | thinking off, tuned, thinking on | exact answer |
 | **Reasoning** | 36: 12 multi-step math word problems, 12 native Israeli logic and verbal-reasoning exam questions, 6 STEM questions (human-translated), 6 Israeli driving-theory questions | thinking on | exact answer |
-| **Documents** | 12 Hebrew document images, each clean and "scanned": transcribe all 24 pages and answer 42 short questions about the scans | thinking off, greedy | text comparison, exact answer |
+| **Documents** | 12 Hebrew document images, each clean and "scanned": transcribe all 24 pages and answer 42 short questions about the scans (Docling only transcribes) | thinking off, greedy | text comparison, exact answer, key facts kept in the transcription |
 
 The writing tasks, knowledge and grammar questions, math problems and documents were written for this test. An
 independent reviewer checked the grammar questions before the runs, and two were fixed.
@@ -108,7 +112,8 @@ All models got exactly the same prompts.
 - **Inkling cannot switch its thinking off.** In the modes that run the other models with thinking off, it ran at its
   lowest effort, `minimal`, which still used about 100–500 thinking tokens per answer. Its token limits in those
   modes were raised to 2,000 / 4,000 / 6,000, because the thinking counts against them.
-- **Documents:** greedy decoding, thinking off, no system prompt.
+- **Documents:** greedy decoding, thinking off, no system prompt. Granite Docling V2 takes no instructions, so it got
+  its own fixed prompt, `<doclang>`.
 
 Each item ran once.
 
@@ -151,6 +156,8 @@ row.
   Qwen4-35B-A3B on 4 December, Qwen4-Max and Inkling on 5 December. The 27B's and Qwen4-35B-A3B's
   scores in their second rounds were within 0.25 of these ([all rounds](#every-writing-round)).
 - \* Inkling's "thinking off" still thinks a little, so its first grammar score is not directly comparable.
+- Granite Docling V2, IBM's document converter, ran only the document part. It is compared with these models in
+  [Documents](#reading-hebrew-documents-from-images).
 - The hosted copies are compared with the local builds in
   [their own section](#does-compression-or-hosting-change-the-results).
 - The foreign-letter count covers every final answer with default settings (writing, grammar with thinking off and
@@ -474,17 +481,28 @@ dates, names. The prompts were in Hebrew, with thinking off and greedy decoding.
 native resolution (an A4 page is about 900 image tokens). Gemma 4 ran twice: at its default image budget of 280
 tokens per image, and at its maximum, 1120. Inkling-2-Mini and Qwen4-Max were not tested on documents.
 
+IBM's **Granite Docling V2** works differently. It is a small model made only to convert documents. It turns a page
+image into DocLang, IBM's markup for text, tables and layout, and it takes no questions or instructions. Its 2B and
+500M versions transcribed the 24 pages with their fixed prompt, `<doclang>`, and greedy decoding. IBM's docling-core
+turned the output into markdown, which was scored like the other models' transcriptions. Hebrew is not on Docling
+V2's list of languages; Arabic is.
+
+Docling cannot answer the 42 questions, so a second check needs none. 33 of the answers are printed on the scanned
+page: every ID number, date and text answer, and every amount with at least three digits. The check counts how many
+of them appear in each model's own transcription of that scan ([`vision/facts_kept.py`](vision/facts_kept.py)).
+
 [See the pages](vision/images): for example, [a scanned invoice](vision/images/invoice_scan.jpg) and
 [the small print](vision/images/smallprint_clean.png).
 
-| | Qwen3.8-27B | Qwen3.8-Flash-Next | Qwen4-35B-A3B | Gemma-4-26B-A4B, 280 image tokens | Gemma-4-26B-A4B, 1120 image tokens |
-|---|---|---|---|---|---|
-| Word F1, clean pages (higher is better) | 0.82 | 0.59 | 0.58 | 0.96 | **0.98** |
-| Word F1, scanned pages | 0.64 | 0.46 | 0.65 | 0.95 | **0.98** |
-| Questions answered correctly (scans) | 33/42 | 32/42 | 37/42 | 40/42 | **41/42** |
-| Pages (of 24) with Hebrew written backwards | 5 | 12 | 9 | **0** | **0** |
-| Reversed words / reversed numbers | 51 / 3 | 168 / 20 | 156 / 17 | **0 / 0** | **0 / 0** |
-| Seconds per item (Mac) | 11.8 | 5.3 | **2.8** | **2.8** | 5.4 |
+| | Qwen3.8-27B | Qwen3.8-Flash-Next | Qwen4-35B-A3B | Gemma-4-26B-A4B, 280 image tokens | Gemma-4-26B-A4B, 1120 image tokens | Granite Docling V2 500M | Granite Docling V2 2B |
+|---|---|---|---|---|---|---|---|
+| Word F1, clean pages (higher is better) | 0.82 | 0.59 | 0.58 | 0.96 | **0.98** | 0.88 | 0.94 |
+| Word F1, scanned pages | 0.64 | 0.46 | 0.65 | 0.95 | **0.98** | 0.79 | 0.86 |
+| Questions answered correctly (scans) | 33/42 | 32/42 | 37/42 | 40/42 | **41/42** | — | — |
+| Key facts kept in the scan transcriptions, of 33 | 24 | 25 | 28 | **33** | **33** | 26 | 27 |
+| Pages (of 24) with Hebrew written backwards | 5 | 12 | 9 | **0** | **0** | **0** | **0** |
+| Reversed words / reversed numbers | 51 / 3 | 168 / 20 | 156 / 17 | **0 / 0** | **0 / 0** | **0 / 0** | **0 / 0** |
+| Seconds per item (Mac) | 11.8 | 5.3 | **2.8** | **2.8** | 5.4 | 3.8 per page | 6.2 per page |
 
 Word F1 compares the words of the transcription with the words of the page, in any order. It is the main score
 here, because the order in which side-by-side fields are read is often a matter of taste. The character error rate
@@ -514,6 +532,19 @@ here, because the order in which side-by-side fields are read is often a matter 
 - **Flash-Next with more image tokens:** a second run with llama.cpp's `--image-min-tokens 1024` gave the same
   picture (word F1 0.54 / 0.49, 32/42). Flash-Next's vision ran only through llama.cpp, because mlx-vlm does not
   support its architecture yet; part of its weakness may come from llama.cpp's support for this new model.
+- **Granite Docling V2 reads Hebrew words better than every Qwen model, and never writes Hebrew backwards.** The 2B
+  gets 94% of the words right on clean pages and 86% on scans. The Qwen models get 46–82%.
+- **But Docling leaves out whole fields, numbers included, with no sign that anything is missing.** The 2B dropped
+  the invoice number and the letter's claim number, even from the clean pages. From the scans it also lost the VAT
+  amount, the receipt's total, the checked box on the form and the line with the bank account number ("מספר חשבון:
+  512-384920/61"). So it keeps fewer key facts (27 of 33) than Qwen4-35B-A3B (28), though more than Qwen3.8-27B
+  (24). Gemma kept all 33.
+- **Docling writes Hebrew tables from left to right.** The columns come out in reverse order, starting with the total.
+  Each cell stays under its header, so the meaning survives. But its character error rate, which counts order, is
+  23–32%, against 3.5–8.3% for Gemma.
+- **The Docling 500M is weaker than the 2B.** On the scanned procedure it skipped the purpose paragraph and wrote the
+  closing sentence five times. It scrambled the lines that mix Hebrew and English, and read "SecureLink" as
+  "SecureLinux".
 
 ## Does compression or hosting change the results?
 
@@ -673,6 +704,17 @@ $0.11 for Inkling.
   8 requests at a time.
 - It is Alibaba's closed flagship, a separate model from Qwen4-35B-A3B, not a setting of it.
 
+**Granite Docling V2** (IBM document converter, 2B and 500M). Reads Hebrew words well, but drops whole fields.
+
+- It is not a chat model. It converts a page into text and cannot answer questions. Hebrew is not on its list of
+  languages.
+- The 2B gets 94% of the words right on clean pages and 86% on scans, more than any Qwen model. It never writes
+  Hebrew backwards.
+- It leaves out whole fields: the invoice and claim numbers, and on scans a VAT amount, a total and an account
+  number. Do not rely on it alone for numbers.
+- Small and fast: 2.6 GiB at 8-bit, about 6 seconds per page on the Mac. The 500M takes about 4 seconds but reads
+  less.
+
 ## What the mistakes look like
 
 **1. Arabic and Chinese letters inside Hebrew words (Qwen3.8-27B, default settings).** All from final answers:
@@ -735,6 +777,8 @@ Russian proverb quoted in Cyrillic, and a quote from Mishnah Avot. The real sour
 | Gemma-4-26B-A4B | mlx-lm 0.32.2 | 26 GiB (MLX 8-bit) | — | ~42 tokens/s, one at a time |
 | Qwen4-35B-A3B | llama.cpp b12977 (`llama-server`) | 46 GiB (Q8_0) | **75 tokens/s** | ~20 tokens/s per stream, 8 at a time |
 | Inkling-2-Mini | Ollama 0.40.21 (MLX runner) | 19 GiB (NVFP4) | — | 44–60 tokens/s per request, 4 sent at a time |
+| Granite Docling V2 2B | mlx-vlm 0.8.1 | 2.6 GiB (MLX 8-bit) | — | 6.2 seconds per page, one at a time |
+| Granite Docling V2 500M | mlx-vlm 0.8.1 | 1.0 GiB (BF16) | — | 3.8 seconds per page, one at a time |
 
 - "One stream" is the same Hebrew writing prompt, 400 tokens, temperature 0.
 - The speeds come from different runtimes and batch sizes, so they are only a rough guide.
@@ -765,6 +809,8 @@ Memory depends on the **total** number of parameters, because every expert must 
 | Gemma-4-26B-A4B | `mlx-community/gemma-4-26b-a4b-it-8bit` | mlx-lm 0.32.2 | mlx-vlm 0.8.1 |
 | Qwen4-35B-A3B | [`ggml-org/Qwen4-35B-A3B-GGUF`](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF) Q8_0, as re-uploaded on 4 December 2026 at 12:37 UTC (n-gram table IQ4_NL) | llama.cpp b12977 (Qwen4 support starts at b12969) | llama.cpp with the Q8_0 `mmproj` |
 | Inkling-2-Mini | Ollama's `inkling-2-mini` (NVFP4; the same weights as the `26b-a5b-nvfp4` tag) | Ollama 0.40.21, MLX runner | — |
+| Granite Docling V2 2B | [`ibm-granite/granite-docling-v2-2b-mlx`](https://huggingface.co/ibm-granite/granite-docling-v2-2b-mlx) (IBM's MLX 8-bit build) | — | mlx-vlm 0.8.1; DocLang to markdown with docling-core 2.110.0 |
+| Granite Docling V2 500M | [`ibm-granite/granite-docling-v2-500m-mlx`](https://huggingface.co/ibm-granite/granite-docling-v2-500m-mlx) (IBM's MLX build, BF16) | — | the same |
 | Hosted runs | see [Models tested](#models-tested) | OpenRouter, one provider, no fallback | — |
 
 Hardware: Apple M5 Max, 128 GB unified memory. One model ran at a time.
@@ -789,9 +835,11 @@ Hardware: Apple M5 Max, 128 GB unified memory. One model ran at a time.
 - **Hosted endpoints cannot be inspected.** OpenRouter lists Featherless as BF16 and DeepInfra as FP4; Alibaba does
   not state its precision, and its API does not accept min_p.
 - **Not every model ran every part.** Gemma was not tested on knowledge; Inkling and Qwen4-Max were not tested on
-  documents.
-- **New software.** Qwen4's support in llama.cpp was one day old, and support for looped models like Inkling in local
-  runtimes is new.
+  documents. Granite Docling V2 ran only the document transcriptions, because it cannot answer questions.
+- **The key-facts check is lenient.** It asks only whether an answer appears somewhere in the transcription, not
+  whether it sits next to the right label.
+- **New software.** Qwen4's support in llama.cpp was one day old, support for looped models like Inkling in local
+  runtimes is new, and Granite Docling V2 was about two weeks old.
 - **Gemma batching.** mlx-lm 0.32.2's batched generator slowed to under 1 token/s per sequence on Gemma 4 once
   answers passed ~2,400 tokens. Gemma's later runs went one prompt at a time, with the same sampling. This changes
   speed, not results.
@@ -852,6 +900,13 @@ python judge_writing.py build --mode tuned --dir judge/ink_tuned \
   --models qwen38-flash-next inkling-2-mini inkling-2-mini-deepinfra           # same for --mode nothink
 python grade_knowledge.py build --mode plain --dir judge/knowledge_ink_plain \
   --models inkling-2-mini inkling-2-mini-deepinfra                             # same for --mode tuned
+
+# Granite Docling V2 (documents only): mlx-vlm runs the model; docling-core, in its own environment, converts DocLang
+VPY=path/to/mlx-vlm/python; DPY=path/to/docling-core/python   # pip install mlx-vlm==0.8.1 / pip install docling-core
+$VPY vision/run_docling.py generate --model path/to/granite-docling-v2-2b-mlx --name granite-docling-v2-2b
+$DPY vision/run_docling.py convert --name granite-docling-v2-2b               # same for the 500M
+python3 vision/grade_vision.py           # adds Docling to vision/results/summary.json
+python3 vision/facts_kept.py             # key facts kept, every model -> vision/results/facts_kept.json
 ```
 
 Run one model at a time: two of them together do not fit in 128 GB. The runs are resumable, so items that already
@@ -872,10 +927,13 @@ have an answer are skipped. The items are already built in `items/` and `vision/
   `nothink` / `tuned` (round 1), `q4_*` (round 2), `fn_api_*` (round 3), `q4_api_*` (round 4) and `ink_*`
   (round 5); `qwen_pairwise` is the first pass.
 - `results/knowledge_summary_*.json`: knowledge scores per part and per question, for the same rounds.
-- `results/tables.md`: the round-1 tables, generated by `make_tables.py`, with per-document scores.
+- `results/tables.md`: the round-1 tables, generated by `make_tables.py`, with per-document scores for every model
+  that read the documents.
 - `judge/<round>/`: the blind file, both judges' raw scores and the label key. `judge/JUDGE_PROMPT.md` and
   `judge/KNOWLEDGE_JUDGE_PROMPT.md` are the rubrics.
 - `vision/`: the document images, the known text of each page, the questions, every model's output and the scores.
+  `run_docling.py` runs Granite Docling V2, and its raw DocLang output is in `vision/results/docling_raw/`.
+  `facts_kept.py` counts the key facts kept in each transcription (`vision/results/facts_kept.json`).
 
 ## Sources and licence
 

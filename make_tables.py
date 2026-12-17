@@ -7,7 +7,9 @@ from pathlib import Path
 M = ["qwen38-27b", "qwen38-flash-next", "gemma4-26b-a4b"]
 NAME = {"qwen38-27b": "Qwen3.8-27B (dense)", "qwen38-flash-next": "Qwen3.8-Flash-Next (MoE)",
         "gemma4-26b-a4b": "Gemma-4-26B-A4B (MoE)", "gemma4-26b-a4b-1120tok": "Gemma-4-26B-A4B, 1120 image tokens",
-        "qwen38-27b-bf16": "Qwen3.8-27B BF16", "qwen38-flash-next-min1024": "Qwen3.8-Flash-Next, min 1024 image tokens"}
+        "qwen38-27b-bf16": "Qwen3.8-27B BF16", "qwen38-flash-next-min1024": "Qwen3.8-Flash-Next, min 1024 image tokens",
+        "qwen4-35b-a3b": "Qwen4-35B-A3B (MoE)", "granite-docling-v2-500m": "Granite Docling V2 500M",
+        "granite-docling-v2-2b": "Granite Docling V2 2B"}
 s = json.loads(Path("results/summary.json").read_text(encoding="utf-8"))
 M = [m for m in M if any(k.startswith(m + "|") for k in s["accuracy"])]  # models that have results
 
@@ -161,7 +163,12 @@ V = Path("vision/results/summary.json")
 if V.exists():
     v = json.loads(V.read_text(encoding="utf-8"))
     vm = [m for m in ["qwen38-27b", "qwen38-27b-bf16", "qwen38-flash-next", "qwen38-flash-next-min1024",
-                      "gemma4-26b-a4b", "gemma4-26b-a4b-1120tok"] if m in v]
+                      "qwen4-35b-a3b", "gemma4-26b-a4b", "gemma4-26b-a4b-1120tok", "granite-docling-v2-500m",
+                      "granite-docling-v2-2b"] if m in v]
+    F = Path("vision/results/facts_kept.json")
+    fk = json.loads(F.read_text(encoding="utf-8")) if F.exists() else {}
+    qa = lambda m: (f"{v[m]['qa']['all']['correct']}/{v[m]['qa']['all']['n']}" if "all" in v[m]["qa"]
+                    else "– (converts pages only)")
     o = lambda m, ver, k: v[m]["ocr"].get(ver, {}).get(k, "–")
     out.append("### Reading Hebrew documents from images (12 pages, clean and scanned; 42 questions on the scans)\n")
     table(["Metric"] + [NAME[m] for m in vm], [
@@ -169,13 +176,15 @@ if V.exists():
         ["Word F1, scanned pages"] + [o(m, "scan", "word_f1_mean") for m in vm],
         ["Character error rate, clean (lower is better)"] + [f"{100 * o(m, 'clean', 'cer_mean'):.1f}%" for m in vm],
         ["Character error rate, scanned"] + [f"{100 * o(m, 'scan', 'cer_mean'):.1f}%" for m in vm],
-        ["Questions answered correctly (scans)"] + [f"{v[m]['qa']['all']['correct']}/{v[m]['qa']['all']['n']}" for m in vm],
+        ["Questions answered correctly (scans)"] + [qa(m) for m in vm],
+        ["Key facts kept in the scan transcriptions (vision/facts_kept.py)"] + [
+            f"{fk[m]['kept']}/{fk[m]['n']}" if m in fk else "–" for m in vm],
         ["Pages (of 24) with reversed words or numbers"] + [sum(x["pages_with_reversed"] for x in v[m]["ocr"].values()) for m in vm],
         ["Reversed words / reversed numbers"] + [f"{sum(x['reversed_words'] for x in v[m]['ocr'].values())} / "
                                                  f"{sum(x['reversed_numbers'] for x in v[m]['ocr'].values())}" for m in vm],
         ["Transcriptions with Arabic / CJK / Cyrillic"] + [sum(x["foreign"] for x in v[m]["ocr"].values()) for m in vm],
-        ["Transcriptions cut off at 2,500 tokens"] + [sum(x["truncated"] for x in v[m]["ocr"].values()) for m in vm],
-        ["Mean seconds per item"] + [v[m]["seconds_mean"] for m in vm]])
+        ["Transcriptions cut off at the token limit"] + [sum(x["truncated"] for x in v[m]["ocr"].values()) for m in vm],
+        ["Mean seconds per item (Docling: per page)"] + [v[m]["seconds_mean"] for m in vm]])
     docs = sorted({k.split("|")[0] for m in vm for k in v[m]["per_doc"]})
     for ver in ["clean", "scan"]:
         out.append(f"**Word F1 per document, {ver}**\n")
@@ -183,8 +192,8 @@ if V.exists():
               [[d] + [v[m]["per_doc"].get(f"{d}|{ver}", {}).get("word_f1", "–") for m in vm] for d in docs])
     out.append("**Questions per document (scans)**\n")
     table(["Document"] + [NAME[m] for m in vm],
-          [[d] + [f"{sum(v[m]['per_doc'].get(d + '|qa', []))}/{len(v[m]['per_doc'].get(d + '|qa', []))}" for m in vm]
-           for d in docs])
+          [[d] + [f"{sum(v[m]['per_doc'].get(d + '|qa', []))}/{len(v[m]['per_doc'].get(d + '|qa', []))}"
+                  if "all" in v[m]["qa"] else "–" for m in vm] for d in docs])
 
 Path("results/tables.md").write_text("\n".join(out), encoding="utf-8")
 print("\n".join(out))

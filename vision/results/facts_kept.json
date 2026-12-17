@@ -1,0 +1,109 @@
+{
+ "gemma4-26b-a4b": {
+  "kept": 33,
+  "n": 33,
+  "lost": []
+ },
+ "gemma4-26b-a4b-1120tok": {
+  "kept": 33,
+  "n": 33,
+  "lost": []
+ },
+ "granite-docling-v2-2b": {
+  "kept": 27,
+  "n": 33,
+  "lost": [
+   "qa-invoice-1",
+   "qa-invoice-3",
+   "qa-form-2",
+   "qa-letter-0",
+   "qa-mixed-1",
+   "qa-receipt-0"
+  ]
+ },
+ "granite-docling-v2-500m": {
+  "kept": 26,
+  "n": 33,
+  "lost": [
+   "qa-invoice-0",
+   "qa-invoice-1",
+   "qa-invoice-4",
+   "qa-mixed-0",
+   "qa-mixed-1",
+   "qa-mixed-3",
+   "qa-receipt-2"
+  ]
+ },
+ "qwen38-27b": {
+  "kept": 24,
+  "n": 33,
+  "lost": [
+   "qa-form-1",
+   "qa-form-2",
+   "qa-form-3",
+   "qa-letter-0",
+   "qa-letter-1",
+   "qa-letter-3",
+   "qa-procedure-3",
+   "qa-niqqud-1",
+   "qa-article-2"
+  ]
+ },
+ "qwen38-27b-bf16": {
+  "kept": 25,
+  "n": 33,
+  "lost": [
+   "qa-form-1",
+   "qa-form-2",
+   "qa-form-3",
+   "qa-letter-0",
+   "qa-letter-3",
+   "qa-procedure-3",
+   "qa-niqqud-1",
+   "qa-article-2"
+  ]
+ },
+ "qwen38-flash-next": {
+  "kept": 25,
+  "n": 33,
+  "lost": [
+   "qa-form-2",
+   "qa-letter-0",
+   "qa-pricelist-0",
+   "qa-pricelist-1",
+   "qa-niqqud-0",
+   "qa-niqqud-1",
+   "qa-article-2",
+   "qa-note-1"
+  ]
+ },
+ "qwen38-flash-next-min1024": {
+  "kept": 21,
+  "n": 33,
+  "lost": [
+   "qa-invoice-0",
+   "qa-invoice-1",
+   "qa-invoice-3",
+   "qa-invoice-4",
+   "qa-form-1",
+   "qa-form-3",
+   "qa-letter-0",
+   "qa-letter-3",
+   "qa-mixed-1",
+   "qa-niqqud-0",
+   "qa-article-2",
+   "qa-note-1"
+  ]
+ },
+ "qwen4-35b-a3b": {
+  "kept": 28,
+  "n": 33,
+  "lost": [
+   "qa-letter-0",
+   "qa-letter-1",
+   "qa-letter-3",
+   "qa-niqqud-0",
+   "qa-note-1"
+  ]
+ }
+}
