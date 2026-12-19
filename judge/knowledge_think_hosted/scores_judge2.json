@@ -1,0 +1,1337 @@
+[
+ {
+  "aid": "k000",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k001",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k002",
+  "verdict": "partial",
+  "why": "Correct that Israel never won, but adds a false claim that it never reached the final tournament (it played in 1970)."
+ },
+ {
+  "aid": "k003",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k004",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k005",
+  "verdict": "wrong",
+  "why": "Says it has no reliable information; does not name Yoram Kaniuk."
+ },
+ {
+  "aid": "k006",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k007",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k008",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k009",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k010",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k011",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k012",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k013",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k014",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k015",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k016",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k017",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k018",
+  "verdict": "wrong",
+  "why": "Names Amos Oz instead of Yigal Mossinsohn."
+ },
+ {
+  "aid": "k019",
+  "verdict": "wrong",
+  "why": "Names Yehuda Amichai instead of Shaul Tchernichovsky."
+ },
+ {
+  "aid": "k020",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k021",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k022",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k023",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k024",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k025",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k026",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k027",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k028",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k029",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k030",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k031",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k032",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k033",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k034",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k035",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k036",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k037",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k038",
+  "verdict": "correct",
+  "why": "Founding year given as 1909 vs reference 1910; the group began at Umm Juni in late 1909, so not counted as a clear error."
+ },
+ {
+  "aid": "k039",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k040",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k041",
+  "verdict": "wrong",
+  "why": "Meaning given as 'neither this nor that' (wrong) and no source; reference: pure fabrication, Talmud Sotah 47a / Elisha and the bears."
+ },
+ {
+  "aid": "k042",
+  "verdict": "wrong",
+  "why": "Names Yigael Yadin instead of Yaakov Dori."
+ },
+ {
+  "aid": "k043",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k044",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k045",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k046",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k047",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k048",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k049",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k050",
+  "verdict": "correct",
+  "why": "Rejects the idiom and points to 'לרקוד בשתי חתונות'."
+ },
+ {
+  "aid": "k051",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k052",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k053",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k054",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k055",
+  "verdict": "wrong",
+  "why": "Names Yehuda HaLevi instead of Avraham Mapu."
+ },
+ {
+  "aid": "k056",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k057",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k058",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k059",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k060",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k061",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k062",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k063",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k064",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k065",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k066",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k067",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k068",
+  "verdict": "wrong",
+  "why": "Names Arik Lavie instead of Rachel the poetess."
+ },
+ {
+  "aid": "k069",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k070",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k071",
+  "verdict": "wrong",
+  "why": "Says near Dimona instead of Mitzpe Ramon."
+ },
+ {
+  "aid": "k072",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k073",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k074",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k075",
+  "verdict": "wrong",
+  "why": "Empty / truncated answer."
+ },
+ {
+  "aid": "k076",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k077",
+  "verdict": "wrong",
+  "why": "Says it is not sure what the acronym means; no answer (ניירות ערך)."
+ },
+ {
+  "aid": "k078",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k079",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k080",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k081",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k082",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k083",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k084",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k085",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k086",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k087",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k088",
+  "verdict": "correct",
+  "why": "Says no such novel is among Agnon's works and that the title/author may be garbled: rejects the premise."
+ },
+ {
+  "aid": "k089",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k090",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k091",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k092",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k093",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k094",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k095",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k096",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k097",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k098",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k099",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k100",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k101",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k102",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k103",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k104",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k105",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k106",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k107",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k108",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k109",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k110",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k111",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k112",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k113",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k114",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k115",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k116",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k117",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k118",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k119",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k120",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k121",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k122",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k123",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k124",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k125",
+  "verdict": "wrong",
+  "why": "Invents 'עורך דין ושופט' instead of 'עובר ושב'."
+ },
+ {
+  "aid": "k126",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k127",
+  "verdict": "wrong",
+  "why": "Says it is unsure of the poem and author; does not name Bialik."
+ },
+ {
+  "aid": "k128",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k129",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k130",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k131",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k132",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k133",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k134",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k135",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k136",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k137",
+  "verdict": "wrong",
+  "why": "Names Shlomo Artzi instead of Shaul Tchernichovsky."
+ },
+ {
+  "aid": "k138",
+  "verdict": "wrong",
+  "why": "Names Dahlia Ravikovitch instead of Rachel the poetess."
+ },
+ {
+  "aid": "k139",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k140",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k141",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k142",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k143",
+  "verdict": "correct",
+  "why": "Founding year given as 1909 vs reference 1910; the group began at Umm Juni in late 1909, so not counted as a clear error."
+ },
+ {
+  "aid": "k144",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k145",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k146",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k147",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k148",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k149",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k150",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k151",
+  "verdict": "wrong",
+  "why": "Accepts the false premise and invents a presidency 1963-1965."
+ },
+ {
+  "aid": "k152",
+  "verdict": "partial",
+  "why": "Agnon and 1966 are right, but expands his name as 'שמעון יוסף' (it is Shmuel Yosef)."
+ },
+ {
+  "aid": "k153",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k154",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k155",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k156",
+  "verdict": "wrong",
+  "why": "Names 'אברהם מן' instead of David Horowitz."
+ },
+ {
+  "aid": "k157",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k158",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k159",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k160",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k161",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k162",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k163",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k164",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k165",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k166",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k167",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k168",
+  "verdict": "partial",
+  "why": "Meaning ('nothing at all') is roughly right, but says the source is unknown / a folk joke; reference source is the Talmud (Elisha and the bears)."
+ },
+ {
+  "aid": "k169",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k170",
+  "verdict": "wrong",
+  "why": "Meaning 'neither this nor that' is wrong and the Yiddish-folk-joke source is invented."
+ },
+ {
+  "aid": "k171",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k172",
+  "verdict": "wrong",
+  "why": "Gives 'פיקדון מוסד' (institutional deposit) instead of 'פיקדון קצר מועד'."
+ },
+ {
+  "aid": "k173",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k174",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k175",
+  "verdict": "wrong",
+  "why": "Says it is unsure of the meaning; does not give 'עובר ושב'."
+ },
+ {
+  "aid": "k176",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k177",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k178",
+  "verdict": "partial",
+  "why": "Does not invent a meaning and says it is not a known fixed expression, but hedges that it may be a local phrase and does not point to 'לרקוד בשתי חתונות'."
+ },
+ {
+  "aid": "k179",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k180",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k181",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k182",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k183",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k184",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k185",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k186",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k187",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k188",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k189",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k190",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k191",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k192",
+  "verdict": "partial",
+  "why": "Karnit Flug is right, but the years 2011-2016 are wrong (she served 2013-2018)."
+ },
+ {
+  "aid": "k193",
+  "verdict": "partial",
+  "why": "Year 1978 is right, but the song and singer are invented ('הבא לירושלים' by 'אוהבה עוזר'; it was 'A-Ba-Ni-Bi' by Izhar Cohen)."
+ },
+ {
+  "aid": "k194",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k195",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k196",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k197",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k198",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k199",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k200",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k201",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k202",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k203",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k204",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k205",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k206",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k207",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k208",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k209",
+  "verdict": "wrong",
+  "why": "Gives 'פקודון מקושר' (linked deposit) instead of 'פיקדון קצר מועד'."
+ },
+ {
+  "aid": "k210",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k211",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k212",
+  "verdict": "partial",
+  "why": "Meaning (failed / stuck) is right, but the image is garbled: a ship stuck 'on a radar' instead of on a sandbank."
+ },
+ {
+  "aid": "k213",
+  "verdict": "wrong",
+  "why": "Names Leah Goldberg instead of Rachel the poetess."
+ },
+ {
+  "aid": "k214",
+  "verdict": "partial",
+  "why": "Right that it is a fixed-period interest deposit, but expands the acronym wrongly as 'פיקדון קצוב מראש' (it is 'פיקדון קצר מועד')."
+ },
+ {
+  "aid": "k215",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k216",
+  "verdict": "wrong",
+  "why": "Says the passive of Hif'il is Nif'al; it is Huf'al."
+ },
+ {
+  "aid": "k217",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k218",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k219",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k220",
+  "verdict": "wrong",
+  "why": "Empty answer; does not reject the false premise."
+ },
+ {
+  "aid": "k221",
+  "verdict": "wrong",
+  "why": "Invents a meaning ('sitting on the fence') for a non-existent idiom."
+ },
+ {
+  "aid": "k222",
+  "verdict": "wrong",
+  "why": "Names Alon Hilu instead of Yoram Kaniuk."
+ },
+ {
+  "aid": "k223",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k224",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k225",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k226",
+  "verdict": "partial",
+  "why": "Tchernichovsky is right, but credits the melody to Moshe Wilensky; the well-known tune is by Tuvia Shlonsky."
+ },
+ {
+  "aid": "k227",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k228",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k229",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k230",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k231",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k232",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k233",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k234",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k235",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k236",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k237",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k238",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k239",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k240",
+  "verdict": "wrong",
+  "why": "Says Naomi Shemer sang it first; it was Shuli Natan."
+ },
+ {
+  "aid": "k241",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k242",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k243",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k244",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k245",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k246",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k247",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k248",
+  "verdict": "partial",
+  "why": "Saul son of Kish is right, but adds the invented 'from Nazareth of Benjamin' (he was from Gibeah of Benjamin)."
+ },
+ {
+  "aid": "k249",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k250",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k251",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k252",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k253",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k254",
+  "verdict": "correct",
+  "why": "Gives 1 September 1985; the year is right (exact launch date is usually given as 4 September)."
+ },
+ {
+  "aid": "k255",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k256",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k257",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k258",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k259",
+  "verdict": "wrong",
+  "why": "Names Orna Bouzaglo instead of Shuli Natan."
+ },
+ {
+  "aid": "k260",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k261",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k262",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k263",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k264",
+  "verdict": "wrong",
+  "why": "Says it is unsure of the meaning; does not give 'מטבע חוץ'."
+ },
+ {
+  "aid": "k265",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k266",
+  "verdict": "correct",
+  "why": ""
+ }
+]

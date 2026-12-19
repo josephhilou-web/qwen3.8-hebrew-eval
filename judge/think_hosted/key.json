@@ -1,0 +1,84 @@
+{
+ "_mode": "think_tuned",
+ "_section": "writing",
+ "open_he-0": {
+  "A": "or_m5nano",
+  "B": "or_q27_fp8",
+  "C": "or_fn_alibaba"
+ },
+ "open_he-10": {
+  "A": "or_fn_alibaba",
+  "B": "or_q27_fp8",
+  "C": "or_m5nano"
+ },
+ "open_he-7": {
+  "A": "or_q27_fp8",
+  "B": "or_fn_alibaba",
+  "C": "or_m5nano"
+ },
+ "open_he-1": {
+  "A": "or_q27_fp8",
+  "B": "or_m5nano",
+  "C": "or_fn_alibaba"
+ },
+ "open_he-11": {
+  "A": "or_fn_alibaba",
+  "B": "or_q27_fp8",
+  "C": "or_m5nano"
+ },
+ "open_he-2": {
+  "A": "or_m5nano",
+  "B": "or_fn_alibaba",
+  "C": "or_q27_fp8"
+ },
+ "open_he-5": {
+  "A": "or_fn_alibaba",
+  "B": "or_m5nano",
+  "C": "or_q27_fp8"
+ },
+ "open_he-4": {
+  "A": "or_fn_alibaba",
+  "B": "or_m5nano",
+  "C": "or_q27_fp8"
+ },
+ "open_he-6": {
+  "A": "or_q27_fp8",
+  "B": "or_fn_alibaba",
+  "C": "or_m5nano"
+ },
+ "open_he-9": {
+  "A": "or_q27_fp8",
+  "B": "or_m5nano",
+  "C": "or_fn_alibaba"
+ },
+ "open_he-8": {
+  "A": "or_fn_alibaba",
+  "B": "or_m5nano",
+  "C": "or_q27_fp8"
+ },
+ "open_he-3": {
+  "A": "or_q27_fp8",
+  "B": "or_fn_alibaba",
+  "C": "or_m5nano"
+ },
+ "write-translate_he_en": {
+  "A": "or_m5nano",
+  "B": "or_q27_fp8",
+  "C": "or_fn_alibaba"
+ },
+ "write-summary": {
+  "A": "or_fn_alibaba",
+  "B": "or_q27_fp8",
+  "C": "or_m5nano"
+ },
+ "write-register": {
+  "A": "or_q27_fp8",
+  "B": "or_m5nano",
+  "C": "or_fn_alibaba"
+ },
+ "write-niqqud": {
+  "A": "or_m5nano",
+  "B": "or_fn_alibaba",
+  "C": "or_q27_fp8"
+ }
+}

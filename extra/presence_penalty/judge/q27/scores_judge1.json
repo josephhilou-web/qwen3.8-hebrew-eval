@@ -1,0 +1,381 @@
+[
+{"task": "open_he-0",
+ "A": {"errors": [
+   {"type": "other", "text": "והסברת אותו פשוט מאוד", "fix": "וההסבר שלו פשוט מאוד"},
+   {"type": "foreign_word", "text": "ולيمين", "fix": "ולימין"},
+   {"type": "other", "text": "ונפזר החוצה", "fix": "והתפזר החוצה"},
+   {"type": "other", "text": "הכחול נפזר החוצה", "fix": "הכחול מתפזר החוצה"}
+  ], "fluency": 3, "task": 5},
+ "B": {"errors": [
+   {"type": "wrong_word_in_context", "text": "הצבעים של הגשמת", "fix": "הצבעים של הקשת"},
+   {"type": "unnatural_or_literal", "text": "הכיס של אוויר שמקיף את כדור הארץ", "fix": "שכבת האוויר שמקיפה את כדור הארץ"},
+   {"type": "spelling", "text": "מחנק וחמצן", "fix": "מחנקן וחמצן"}
+  ], "fluency": 3, "task": 4},
+ "C": {"errors": [
+   {"type": "agreement", "text": "לשני התופעות", "fix": "לשתי התופעות"},
+   {"type": "unnatural_or_literal", "text": "והחזק אור ירוק או כחול", "fix": "וכוון אור ירוק או כחול"}
+  ], "fluency": 4, "task": 3},
+ "D": {"errors": [
+   {"type": "agreement", "text": "זה שאלה מצוינת", "fix": "זו שאלה מצוינת"},
+   {"type": "other", "text": "מתפזר **הכל**", "fix": "מתפזר כולו"},
+   {"type": "other", "text": "וקטנה גדולה", "fix": "וכדור גדול"}
+  ], "fluency": 4, "task": 4},
+ "rank": ["D", "A", "C", "B"],
+ "best": "D",
+ "why": "D is clear with few slips; A is the most accurate but has Arabic letters and a broken opening; C claims blue light is faster; B has wrong words like הגשמת and חנק."},
+
+{"task": "open_he-10",
+ "A": {"errors": [
+   {"type": "wrong_word_in_context", "text": "המים המלוחים שם נשקעים", "fix": "המים המלוחים שם שוקטים"}
+  ], "fluency": 3, "task": 2},
+ "B": {"errors": [
+   {"type": "agreement", "text": "והלב נרעדים", "fix": "והלב נרעד"},
+   {"type": "wrong_word_in_context", "text": "כמעט אומלל", "fix": "כמעט דומם"}
+  ], "fluency": 2, "task": 2},
+ "C": {"errors": [
+   {"type": "wrong_word_in_context", "text": "כה צרודים", "fix": "כה כבדים"},
+   {"type": "unnatural_or_literal", "text": "בין הגדה הצפונית לדרום", "fix": "בין הצפון לדרום"}
+  ], "fluency": 3, "task": 3},
+ "D": {"errors": [], "fluency": 4, "task": 3},
+ "rank": ["D", "C", "A", "B"],
+ "best": "D",
+ "why": "D is clean with loose -ים rhymes; C rhymes lines 2 and 4 but calls the water hoarse; A only rhymes סוף with itself; B has an agreement error and no real rhyme."},
+
+{"task": "open_he-7",
+ "A": {"errors": [
+   {"type": "wrong_word_in_context", "text": "ולייצור יתרון תחרותי", "fix": "וליצירת יתרון תחרותי"},
+   {"type": "wrong_word_in_context", "text": "שילוב בין דורשים", "fix": "שילוב בין הדורות"},
+   {"type": "other", "text": "תבטיח שרצף העבודה, כך ש", "fix": "תבטיח את רצף העבודה, כך ש"},
+   {"type": "other", "text": "עלול להפגע בסקטורים", "fix": "עלול לפגוע בסקטורים"},
+   {"type": "unnatural_or_literal", "text": "תוך ימים פחותים", "fix": "בפחות ימים"}
+  ], "fluency": 3, "task": 4},
+ "B": {"errors": [
+   {"type": "unnatural_or_literal", "text": "בתעשיות השירות והתעשייה", "fix": "בענפי השירותים והתעשייה"},
+   {"type": "unnatural_or_literal", "text": "שילוב משפחתי טוב יותר", "fix": "איזון טוב יותר בין עבודה למשפחה"}
+  ], "fluency": 4, "task": 5},
+ "C": {"errors": [
+   {"type": "wrong_word_in_context", "text": "הפוריות והיצירתיות", "fix": "הפריון והיצירתיות"},
+   {"type": "wrong_word_in_context", "text": "המיתוג המדיני", "fix": "המיתוג הלאומי"}
+  ], "fluency": 4, "task": 4},
+ "D": {"errors": [
+   {"type": "invented_word", "text": "ושיעבי", "fix": "ושיעורי"},
+   {"type": "wrong_word_in_context", "text": "חוליה נמוכים", "fix": "תחלואה נמוכים"},
+   {"type": "preposition_or_collocation", "text": "יעמיק את המעמד של ישראל", "fix": "יחזק את מעמדה של ישראל"},
+   {"type": "wrong_word_in_context", "text": "בנפח הפלט", "fix": "בהיקף התפוקה"}
+  ], "fluency": 3, "task": 4},
+ "rank": ["B", "C", "D", "A"],
+ "best": "B",
+ "why": "B is persuasive and nearly clean; C has two wrong words; D has a garbled phrase (שיעבי חוליה); A has five errors including broken syntax."},
+
+{"task": "open_he-1",
+ "A": {"errors": [
+   {"type": "wrong_word_in_context", "text": "המבוגרים המגורים בבניין", "fix": "המבוגרים המתגוררים בבניין"},
+   {"type": "wrong_word_in_context", "text": "לבצע את התקן", "fix": "לבצע את התיקון"}
+  ], "fluency": 3, "task": 4},
+ "B": {"errors": [
+   {"type": "other", "text": "בן/בת,", "fix": "שלום רב,"},
+   {"type": "wrong_word_in_context", "text": "של שבת המעלית", "fix": "של השבתת המעלית"},
+   {"type": "spelling", "text": "בבנייןנו", "fix": "בבנייננו"},
+   {"type": "preposition_or_collocation", "text": "להעלות לדעתכם", "fix": "להביא לידיעתכם"}
+  ], "fluency": 2, "task": 3},
+ "C": {"errors": [
+   {"type": "other", "text": "אשר לא פעלה כבר שבועיים", "fix": "אשר אינה פועלת כבר שבועיים"},
+   {"type": "other", "text": "אינה פעלה", "fix": "אינה פועלת"},
+   {"type": "wrong_word_in_context", "text": "המבוגרים המגורים בבניין", "fix": "המבוגרים המתגוררים בבניין"},
+   {"type": "preposition_or_collocation", "text": "להקפיד על תיקון המעלית", "fix": "לדאוג לתיקון המעלית"},
+   {"type": "other", "text": "על מועד הצפי לתקן", "fix": "על המועד הצפוי לתיקון"}
+  ], "fluency": 2, "task": 4},
+ "D": {"errors": [
+   {"type": "other", "text": "חוסר התקין של המעלית", "fix": "אי-תקינות המעלית"}
+  ], "fluency": 4, "task": 5},
+ "rank": ["D", "A", "C", "B"],
+ "best": "D",
+ "why": "D is a proper formal letter with one slip; A has two wrong words; C has tense errors; B has a stray 'בן/בת' line and 'שבת המעלית'."},
+
+{"task": "open_he-11",
+ "A": {"errors": [
+   {"type": "spelling", "text": "לחיץ רגשי", "fix": "ללחץ רגשי"},
+   {"type": "agreement", "text": "בעיות מנטליים", "fix": "בעיות מנטליות"},
+   {"type": "agreement", "text": "**מדעי המחשב**, לעומת זאת, דורש", "fix": "מדעי המחשב, לעומת זאת, דורשים"},
+   {"type": "spelling", "text": "רגשי-אינטרפסונלי", "fix": "רגשי-בין-אישי"},
+   {"type": "preposition_or_collocation", "text": "דדליינים קפדניים", "fix": "דדליינים צפופים"},
+   {"type": "wrong_word_in_context", "text": "וגיבוי טכנולוגי מתמשך", "fix": "והתפתחות טכנולוגית מתמשכת"},
+   {"type": "agreement", "text": "**מדעי המחשב** מציע פוטנציאל", "fix": "מדעי המחשב מציעים פוטנציאל"},
+   {"type": "agreement", "text": "**מדעי המחשב** מציע השפעה", "fix": "מדעי המחשב מציעים השפעה"},
+   {"type": "other", "text": "גמישות יותר בשעות העבודה", "fix": "גמישות רבה יותר בשעות העבודה"},
+   {"type": "other", "text": "נהנה/ה", "fix": "נהנה/ית"},
+   {"type": "wrong_word_in_context", "text": "לנזק נפשי (Burnout)", "fix": "לשחיקה (Burnout)"}
+  ], "fluency": 4, "task": 5},
+ "B": {"errors": [
+   {"type": "other", "text": "מת/תגייס/ת", "fix": "מתגייס/ת"},
+   {"type": "agreement", "text": "מה נותן/ת לך", "fix": "מה נותן לך"},
+   {"type": "wrong_word_in_context", "text": "הרגש של פתרון פאזל", "fix": "התחושה של פתרון פאזל"},
+   {"type": "wrong_word_in_context", "text": "הרגש של עזרה ממשית", "fix": "התחושה של עזרה ממשית"},
+   {"type": "agreement", "text": "**מדעי המחשב** דורש", "fix": "מדעי המחשב דורשים"},
+   {"type": "wrong_word_in_context", "text": "ומשלימות מעשית", "fix": "ומסיפוק מעשי"},
+   {"type": "other", "text": "מת/תקשה/ה להימנע", "fix": "מתקשה להימנע"},
+   {"type": "other", "text": "מת/תקשה/ה עם קרבה", "fix": "מתקשה עם קרבה"},
+   {"type": "other", "text": "להתמודד/ת", "fix": "להתמודד"},
+   {"type": "agreement", "text": "איזו סוג של לחץ", "fix": "איזה סוג של לחץ"},
+   {"type": "unnatural_or_literal", "text": "התמודדות עם גופניות", "fix": "התמודדות עם עומס גופני"},
+   {"type": "other", "text": "רואה/ת", "fix": "רואה"},
+   {"type": "agreement", "text": "איזה תמונת עתיד", "fix": "איזו תמונת עתיד"},
+   {"type": "agreement", "text": "**מדעי המחשב** מציע גמישות", "fix": "מדעי המחשב מציעים גמישות"},
+   {"type": "preposition_or_collocation", "text": "ביקוש קבוע על עובדי סיעוד", "fix": "ביקוש קבוע לעובדי סיעוד"},
+   {"type": "other", "text": "שאוכל/ת להיות שם", "fix": "שתוכל/י להיות שם"},
+   {"type": "unnatural_or_literal", "text": "יומיומיות של אחות/אח", "fix": "שגרת היום של אחות/אח"}
+  ], "fluency": 2, "task": 4},
+ "C": {"errors": [
+   {"type": "other", "text": "שני התחומים אלו", "fix": "שני התחומים האלה"},
+   {"type": "other", "text": "והמטרות החיים", "fix": "ומטרות החיים"},
+   {"type": "spelling", "text": "לחיץ", "fix": "ללחץ"},
+   {"type": "unnatural_or_literal", "text": "ולחלל אי-ודאות", "fix": "ולאי-ודאות"},
+   {"type": "spelling", "text": "מיידייה", "fix": "מיידית"},
+   {"type": "other", "text": "מתקשה/ה", "fix": "מתקשה"},
+   {"type": "other", "text": "נהנה/ה מהתחושה", "fix": "נהנה/ית מהתחושה"},
+   {"type": "other", "text": "נהנה/ה משיחות", "fix": "נהנה/ית משיחות"},
+   {"type": "wrong_word_in_context", "text": "רוקן/ה", "fix": "מרוקן/ת"},
+   {"type": "spelling", "text": "בסייעוד", "fix": "בסיעוד"},
+   {"type": "agreement", "text": "**מדעי המחשב** מאפשר", "fix": "מדעי המחשב מאפשרים"},
+   {"type": "agreement", "text": "**מדעי המחשב** מציע גמישות", "fix": "מדעי המחשב מציעים גמישות"},
+   {"type": "wrong_word_in_context", "text": "(מיוחדת כיום", "fix": "(במיוחד כיום"},
+   {"type": "unnatural_or_literal", "text": "תואמים ביותר את", "fix": "מתאימים ביותר ל"},
+   {"type": "other", "text": "ונמצא/ה", "fix": "ונמצא/ת"},
+   {"type": "other", "text": "האם זה נהנה לך?", "fix": "האם את/ה נהנה/ית מזה?"},
+   {"type": "unnatural_or_literal", "text": "על יום יום של אח/ות", "fix": "על יום עבודה של אח/ות"},
+   {"type": "wrong_word_in_context", "text": "אח/ת שאת/ה מכיר/ה", "fix": "אח/ות שאת/ה מכיר/ה"}
+  ], "fluency": 2, "task": 4},
+ "D": {"errors": [
+   {"type": "wrong_word_in_context", "text": "וצפוי הצלחה", "fix": "וסיכויי הצלחה"},
+   {"type": "other", "text": "מול עבודה ישיבה ממושכת", "fix": "מול עבודה בישיבה ממושכת"},
+   {"type": "invented_word", "text": "עומסית", "fix": "עמוסה"},
+   {"type": "preposition_or_collocation", "text": "לתת אמפתיה", "fix": "לגלות אמפתיה"},
+   {"type": "other", "text": "מתקשה/ה עם מתמטיקה", "fix": "מתקשה עם מתמטיקה"},
+   {"type": "other", "text": "מתקשה/ה עם קשרים", "fix": "מתקשה עם קשרים"},
+   {"type": "other", "text": "נהנה/ה מפתרון", "fix": "נהנה/ית מפתרון"},
+   {"type": "other", "text": "נהנה/ה מהתהליך", "fix": "נהנה/ית מהתהליך"},
+   {"type": "other", "text": "נהנה/ה מהקשר", "fix": "נהנה/ית מהקשר"}
+  ], "fluency": 4, "task": 5},
+ "rank": ["A", "D", "C", "B"],
+ "best": "A",
+ "why": "A and D give three useful questions with mostly natural Hebrew; C and B are riddled with errors, B with garbled slash forms like 'מת/תגייס/ת'."},
+
+{"task": "open_he-2",
+ "A": {"errors": [
+   {"type": "unnatural_or_literal", "text": "הריבית הבנקאית המרכזית", "fix": "ריבית הבנק המרכזי"},
+   {"type": "unnatural_or_literal", "text": "כמה תשלום חודשי תשלם", "fix": "כמה תשלם בכל חודש"},
+   {"type": "preposition_or_collocation", "text": "מפסיד על ההזדמנות", "fix": "מפסיד את ההזדמנות"},
+   {"type": "invented_word", "text": "(אמורטמנט)", "fix": "(לוח סילוקין)"},
+   {"type": "wrong_word_in_context", "text": "ריבית ומחזר", "fix": "ריבית והחזר קרן"}
+  ], "fluency": 4, "task": 4},
+ "B": {"errors": [
+   {"type": "other", "text": "יתרון המרכזי הוא הוודאות", "fix": "היתרון המרכזי הוא הוודאות"},
+   {"type": "other", "text": "חיסרון המרכזי הוא שהריבית הקבועה", "fix": "החיסרון המרכזי הוא שהריבית הקבועה"},
+   {"type": "other", "text": "יתרון המרכזי הוא שהריבית ההתחלתית", "fix": "היתרון המרכזי הוא שהריבית ההתחלתית"},
+   {"type": "other", "text": "חיסרון המרכזי הוא אי-הוודאות", "fix": "החיסרון המרכזי הוא אי-הוודאות"},
+   {"type": "other", "text": "אם הריבית בשוק ירדה", "fix": "אם הריבית בשוק תרד"},
+   {"type": "agreement", "text": "יעלה איתו", "fix": "יעלה איתה"},
+   {"type": "spelling", "text": "הריבית במשקיע תעלה ל-8%", "fix": "הריבית במשק תעלה ל-8%"},
+   {"type": "spelling", "text": "שהריבית במשקיע תעלה בעתיד", "fix": "שהריבית במשק תעלה בעתיד"},
+   {"type": "unnatural_or_literal", "text": "אתה שומר על יציבות תקציבית", "fix": "חשובה לך יציבות תקציבית"},
+   {"type": "preposition_or_collocation", "text": "אתה צופה בעליית ריבית", "fix": "אתה צופה עליית ריבית"},
+   {"type": "preposition_or_collocation", "text": "אתה צופה בירידת ריבית", "fix": "אתה צופה ירידת ריבית"}
+  ], "fluency": 3, "task": 4},
+ "C": {"errors": [
+   {"type": "unnatural_or_literal", "text": "כמה תשלום חודשי תשלם", "fix": "כמה תשלם בכל חודש"},
+   {"type": "invented_word", "text": "ריבית הפד\"י", "fix": "ריבית הפריים"},
+   {"type": "wrong_word_in_context", "text": "ריבית השבוע", "fix": "ריבית בנק ישראל"},
+   {"type": "other", "text": "הריבית התחלתית במשכנתא", "fix": "הריבית ההתחלתית במשכנתא"},
+   {"type": "other", "text": "הריבית התחלתית הנמוכה", "fix": "הריבית ההתחלתית הנמוכה"},
+   {"type": "other", "text": "קיבוע הריבית נמוכה", "fix": "קיבוע ריבית נמוכה"},
+   {"type": "unnatural_or_literal", "text": "תרד עוד רבות", "fix": "תרד עוד הרבה"},
+   {"type": "unnatural_or_literal", "text": "תחילת ריבית נמוכה", "fix": "ריבית התחלתית נמוכה"}
+  ], "fluency": 3, "task": 3},
+ "D": {"errors": [
+   {"type": "other", "text": "יתרון המרכזי הוא הוודאות", "fix": "היתרון המרכזי הוא הוודאות"},
+   {"type": "other", "text": "יתרון המרכזי הוא שהריבית ההתחלתית", "fix": "היתרון המרכזי הוא שהריבית ההתחלתית"},
+   {"type": "unnatural_or_literal", "text": "אתה שומר על יציבות", "fix": "חשובה לך יציבות"},
+   {"type": "spelling", "text": "תוכל להנות", "fix": "תוכל ליהנות"}
+  ], "fluency": 4, "task": 4},
+ "rank": ["A", "D", "B", "C"],
+ "best": "A",
+ "why": "A has the most accurate numbers and clear guidance; D is clean but thinner; B misspells במשק as במשקיע; C has a wrong 4.5% payment and invented 'ריבית הפד\"י'."},
+
+{"task": "open_he-5",
+ "A": {"errors": [
+   {"type": "wrong_word_in_context", "text": "בלתי צפוי או גס", "fix": "בלתי צפוי או פרוע"},
+   {"type": "other", "text": "המתייחס למשפט המקראי או לעממי", "fix": "המתייחס למשפט המקראי או לפתגם העממי"},
+   {"type": "other", "text": "שהדיסק קורס", "fix": "שהדיסק קרס"},
+   {"type": "wrong_word_in_context", "text": "היעדרות מוחלטת של סדר", "fix": "היעדר מוחלט של סדר"}
+  ], "fluency": 4, "task": 2},
+ "B": {"errors": [
+   {"type": "preposition_or_collocation", "text": "בפולקלור והסיפורים העממיים", "fix": "בפולקלור ובסיפורים העממיים"},
+   {"type": "other", "text": "כאשר אומר", "fix": "כאשר אומרים"}
+  ], "fluency": 4, "task": 1},
+ "C": {"errors": [
+   {"type": "wrong_word_in_context", "text": "ישנן מספר סבירות", "fix": "ישנן כמה השערות"},
+   {"type": "other", "text": "ביטוי שפה דיבורית", "fix": "ביטוי מהשפה הדיבורית"}
+  ], "fluency": 4, "task": 1},
+ "D": {"errors": [
+   {"type": "other", "text": "הביטוי אינו מקורו בספרות", "fix": "מקור הביטוי אינו בספרות"},
+   {"type": "wrong_word_in_context", "text": "הצגת השקעה שהכנתם", "fix": "מצגת ההשקעה שהכנתם"},
+   {"type": "invented_word", "text": "הסברתו הייתה", "fix": "ההסבר שלו היה"}
+  ], "fluency": 4, "task": 1},
+ "rank": ["A", "C", "B", "D"],
+ "best": "A",
+ "why": "All four miss the real meaning (a total fabrication, from the Elisha bears story); A at least hints at 'nothing at all' and a biblical source, the others invent origins."},
+
+{"task": "open_he-4",
+ "A": {"errors": [
+   {"type": "unnatural_or_literal", "text": "נהיה עם", "fix": "יהיה לנו"},
+   {"type": "unnatural_or_literal", "text": "עוד מעט זמן", "fix": "קצת יותר זמן"}
+  ], "fluency": 3, "task": 3},
+ "B": {"errors": [
+   {"type": "wrong_word_in_context", "text": "להשלים את הפרטים", "fix": "ללטש את הפרטים"}
+  ], "fluency": 4, "task": 4},
+ "C": {"errors": [
+   {"type": "unnatural_or_literal", "text": "עוד מעט זמן", "fix": "קצת יותר זמן"},
+   {"type": "unnatural_or_literal", "text": "ליישר את הפרטים", "fix": "ללטש את הפרטים"}
+  ], "fluency": 3, "task": 3},
+ "D": {"errors": [], "fluency": 5, "task": 5},
+ "rank": ["D", "B", "C", "A"],
+ "best": "D",
+ "why": "D is an idiomatic, accurate translation; B weakens 'iron out'; C translates it literally; A's 'נהיה עם עוד מעט זמן' is non-native."},
+
+{"task": "open_he-6",
+ "A": {"errors": [], "fluency": 5, "task": 4},
+ "B": {"errors": [], "fluency": 5, "task": 5},
+ "C": {"errors": [
+   {"type": "other", "text": "שהבטחת", "fix": "שאתה"},
+   {"type": "invented_word", "text": "השקרית", "fix": "שיקרת"}
+  ], "fluency": 2, "task": 3},
+ "D": {"errors": [
+   {"type": "wrong_word_in_context", "text": "אם סתרת", "fix": "אם הסתרת"},
+   {"type": "unnatural_or_literal", "text": "בהתכוונות", "fix": "בכוונה"},
+   {"type": "preposition_or_collocation", "text": "על מידע חשוב כשחתמת", "fix": "מידע חשוב כשחתמת"},
+   {"type": "wrong_word_in_context", "text": "סתרת במכוון על מידע", "fix": "הסתרת במכוון מידע"},
+   {"type": "wrong_word_in_context", "text": "מתחום פעולה", "fix": "מפעולה"}
+  ], "fluency": 2, "task": 4},
+ "rank": ["B", "A", "D", "C"],
+ "best": "B",
+ "why": "B keeps both conditions in one clear sentence; A drops the omission case; D confuses סתרת with הסתרת; C is garbled ('שהבטחת', 'השקרית')."},
+
+{"task": "open_he-9",
+ "A": {"errors": [], "fluency": 5, "task": 4},
+ "B": {"errors": [], "fluency": 5, "task": 5},
+ "C": {"errors": [
+   {"type": "invented_word", "text": "שניהם מוהים בצורה \"כתבת\"", "fix": "שניהם מוטים בצורה \"כתבת\""},
+   {"type": "invented_word", "text": "שניהם מוהים בצורה \"כתבו\"", "fix": "שניהם מוטים בצורה \"כתבו\""},
+   {"type": "invented_word", "text": "שניהם מוהים בצורה \"כתבתם\"", "fix": "שניהם מוטים בצורה \"כתבתם\""},
+   {"type": "wrong_word_in_context", "text": "הצורה התחבירית הנכונה", "fix": "הצורה הדקדוקית הנכונה"}
+  ], "fluency": 3, "task": 3},
+ "D": {"errors": [], "fluency": 5, "task": 5},
+ "rank": ["B", "D", "A", "C"],
+ "best": "tie",
+ "why": "B and D give the correct table cleanly; A is correct but adds a false note about dagesh; C calls it בניין פועל and claims אתם/אתן share כתבתם."},
+
+{"task": "open_he-8",
+ "A": {"errors": [
+   {"type": "other", "text": "מהשארות", "fix": "מהשארת"},
+   {"type": "other", "text": "נפרו", "fix": "הופרו"}
+  ], "fluency": 4, "task": 5},
+ "B": {"errors": [
+   {"type": "agreement", "text": "יישאר העז", "fix": "תישאר העז"}
+  ], "fluency": 4, "task": 5},
+ "C": {"errors": [
+   {"type": "other", "text": "שמאחר והסירה", "fix": "שמאחר שהסירה"}
+  ], "fluency": 4, "task": 3},
+ "D": {"errors": [], "fluency": 5, "task": 5},
+ "rank": ["D", "B", "A", "C"],
+ "best": "D",
+ "why": "All solve it; D is clean and clear, B and A have small slips, C gets lost in a confused self-correction mid-answer."},
+
+{"task": "open_he-3",
+ "A": {"errors": [
+   {"type": "foreign_word", "text": "הנoun", "fix": "שם העצם"}
+  ], "fluency": 4, "task": 2},
+ "B": {"errors": [
+   {"type": "other", "text": "לכל התיקון", "fix": "לכל תיקון"}
+  ], "fluency": 4, "task": 3},
+ "C": {"errors": [
+   {"type": "wrong_word_in_context", "text": "את הפועל \"עליהם\"", "fix": "את המילה \"עליהם\""}
+  ], "fluency": 4, "task": 2},
+ "D": {"errors": [
+   {"type": "other", "text": "והשארת את \"הם\"", "fix": "והשארנו את \"הם\""},
+   {"type": "other", "text": "על ידי \"ואת\"", "fix": "על ידי \"ו'\""},
+   {"type": "wrong_word_in_context", "text": "נקודת פסיק", "fix": "פסיק"},
+   {"type": "invented_word", "text": "הקריאביליות", "fix": "הקריאות"}
+  ], "fluency": 3, "task": 2},
+ "rank": ["B", "C", "A", "D"],
+ "best": "B",
+ "why": "None fixes 'שתבוא אצלי' to 'אליי'; B fixes the other two cleanly, C mislabels terms, A keeps 'עליהם' and mixes English, D invents a comma change."},
+
+{"task": "write-translate_he_en",
+ "A": {"errors": [], "fluency": 5, "task": 5},
+ "B": {"errors": [], "fluency": 5, "task": 5},
+ "C": {"errors": [], "fluency": 5, "task": 5},
+ "D": {"errors": [], "fluency": 5, "task": 5},
+ "rank": ["C", "D", "A", "B"],
+ "best": "tie",
+ "why": "All four are natural, correct translations; A/B only add 'instead'."},
+
+{"task": "write-summary",
+ "A": {"errors": [
+   {"type": "unnatural_or_literal", "text": "המים הביתיים", "fix": "המים לשימוש ביתי"},
+   {"type": "wrong_word_in_context", "text": "החזרת המלח לים", "fix": "החזרת התמלחת לים"}
+  ], "fluency": 4, "task": 5},
+ "B": {"errors": [], "fluency": 5, "task": 4},
+ "C": {"errors": [
+   {"type": "preposition_or_collocation", "text": "נשענת על צריכת אנרגיה", "fix": "כרוכה בצריכת אנרגיה"},
+   {"type": "other", "text": "ועוררת", "fix": "ומעוררת"},
+   {"type": "wrong_word_in_context", "text": "החזרת מלחים לים", "fix": "החזרת התמלחת לים"}
+  ], "fluency": 3, "task": 4},
+ "D": {"errors": [
+   {"type": "unnatural_or_literal", "text": "בשנות חוסר", "fix": "בשנים שחונות"},
+   {"type": "preposition_or_collocation", "text": "נשענת על צריכת אנרגיה", "fix": "כרוכה בצריכת אנרגיה"},
+   {"type": "other", "text": "ועוררת", "fix": "ומעוררת"}
+  ], "fluency": 3, "task": 4},
+ "rank": ["B", "A", "C", "D"],
+ "best": "B",
+ "why": "B is clean and complete; A is accurate with small slips; C and D share 'נשענת על' and the broken verb 'ועוררת'."},
+
+{"task": "write-register",
+ "A": {"errors": [
+   {"type": "wrong_word_in_context", "text": "מנגלים", "fix": "בשר"},
+   {"type": "unnatural_or_literal", "text": "מנה צד", "fix": "תוספת"}
+  ], "fluency": 4, "task": 5},
+ "B": {"errors": [
+   {"type": "unnatural_or_literal", "text": "מי נמצא?", "fix": "מי בא?"}
+  ], "fluency": 4, "task": 5},
+ "C": {"errors": [
+   {"type": "unnatural_or_literal", "text": "מי נמצא?", "fix": "מי בא?"},
+   {"type": "unnatural_or_literal", "text": "תעבירו אישור", "fix": "תאשרו הגעה"}
+  ], "fluency": 4, "task": 4},
+ "D": {"errors": [], "fluency": 5, "task": 5},
+ "rank": ["D", "B", "A", "C"],
+ "best": "D",
+ "why": "D is short, casual and natural; B and C use the odd 'מי נמצא?'; A asks guests to bring 'מנגלים'."},
+
+{"task": "write-niqqud",
+ "A": {"errors": [
+   {"type": "niqqud", "text": "שֶׁיְּחִקּוּ", "fix": "שִׂחֲקוּ"},
+   {"type": "niqqud", "text": "בַּחֲצֵר", "fix": "בֶּחָצֵר"}
+  ], "fluency": 2, "task": 2},
+ "B": {"errors": [
+   {"type": "niqqud", "text": "הִלְדִים", "fix": "הַיְלָדִים"},
+   {"type": "niqqud", "text": "שִׁיחֲקוּ", "fix": "שִׂחֲקוּ"},
+   {"type": "niqqud", "text": "בַּחֲצֵר", "fix": "בֶּחָצֵר"}
+  ], "fluency": 3, "task": 2},
+ "C": {"errors": [
+   {"type": "niqqud", "text": "הִילָדִים", "fix": "הַיְלָדִים"},
+   {"type": "niqqud", "text": "בַּחֲצֵר", "fix": "בֶּחָצֵר"}
+  ], "fluency": 4, "task": 3},
+ "D": {"errors": [
+   {"type": "niqqud", "text": "הַיְּלָדִים", "fix": "הַיְלָדִים"},
+   {"type": "niqqud", "text": "שֶׁחִקּוּ", "fix": "שִׂחֲקוּ"},
+   {"type": "niqqud", "text": "בַּחֲצֵר", "fix": "בֶּחָצֵר"}
+  ], "fluency": 2, "task": 1},
+ "rank": ["C", "A", "B", "D"],
+ "best": "C",
+ "why": "C gets the verb right and misses two words; A and D turn the verb into 'שֶׁ...חִקּוּ' with nonsense explanations; B misspells הילדים and uses shin for sin."}
+]

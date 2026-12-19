@@ -1,0 +1,98 @@
+{
+ "open_he-0": {
+  "A": "pg",
+  "B": "pq",
+  "C": "orig",
+  "D": "pd"
+ },
+ "open_he-10": {
+  "A": "pd",
+  "B": "pq",
+  "C": "orig",
+  "D": "pg"
+ },
+ "open_he-7": {
+  "A": "orig",
+  "B": "pq",
+  "C": "pd",
+  "D": "pg"
+ },
+ "open_he-1": {
+  "A": "pq",
+  "B": "pg",
+  "C": "orig",
+  "D": "pd"
+ },
+ "open_he-11": {
+  "A": "orig",
+  "B": "pd",
+  "C": "pg",
+  "D": "pq"
+ },
+ "open_he-2": {
+  "A": "pq",
+  "B": "orig",
+  "C": "pg",
+  "D": "pd"
+ },
+ "open_he-5": {
+  "A": "pd",
+  "B": "orig",
+  "C": "pg",
+  "D": "pq"
+ },
+ "open_he-4": {
+  "A": "pq",
+  "B": "pd",
+  "C": "orig",
+  "D": "pg"
+ },
+ "open_he-6": {
+  "A": "pg",
+  "B": "pd",
+  "C": "pq",
+  "D": "orig"
+ },
+ "open_he-9": {
+  "A": "pd",
+  "B": "pq",
+  "C": "pg",
+  "D": "orig"
+ },
+ "open_he-8": {
+  "A": "pq",
+  "B": "orig",
+  "C": "pd",
+  "D": "pg"
+ },
+ "open_he-3": {
+  "A": "orig",
+  "B": "pd",
+  "C": "pq",
+  "D": "pg"
+ },
+ "write-translate_he_en": {
+  "A": "orig",
+  "B": "pg",
+  "C": "pd",
+  "D": "pq"
+ },
+ "write-summary": {
+  "A": "pg",
+  "B": "pq",
+  "C": "pd",
+  "D": "orig"
+ },
+ "write-register": {
+  "A": "pd",
+  "B": "pg",
+  "C": "orig",
+  "D": "pq"
+ },
+ "write-niqqud": {
+  "A": "pq",
+  "B": "pd",
+  "C": "pg",
+  "D": "orig"
+ }
+}

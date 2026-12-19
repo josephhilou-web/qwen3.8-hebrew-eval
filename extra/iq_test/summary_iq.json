@@ -1,0 +1,114 @@
+{
+ "fn": {
+  "n": 102,
+  "errors": 0,
+  "acc": 96.1,
+  "cats": {
+   "algorithms": "9/12",
+   "code": "17/18",
+   "logic": "18/18",
+   "math": "33/33",
+   "probability": "9/9",
+   "word": "12/12"
+  },
+  "trunc": 3,
+  "tokens": 2073,
+  "cost": 0.1,
+  "sec": 49,
+  "always_wrong": [
+   "q30"
+  ]
+ },
+ "gemma": {
+  "n": 102,
+  "errors": 0,
+  "acc": 92.2,
+  "cats": {
+   "algorithms": "7/12",
+   "code": "18/18",
+   "logic": "18/18",
+   "math": "30/33",
+   "probability": "9/9",
+   "word": "12/12"
+  },
+  "trunc": 8,
+  "tokens": 7321,
+  "cost": 0.22,
+  "sec": 114,
+  "always_wrong": [
+   "q30"
+  ]
+ },
+ "inkling": {
+  "n": 102,
+  "errors": 0,
+  "acc": 98.0,
+  "cats": {
+   "algorithms": "12/12",
+   "code": "18/18",
+   "logic": "18/18",
+   "math": "31/33",
+   "probability": "9/9",
+   "word": "12/12"
+  },
+  "trunc": 2,
+  "tokens": 1894,
+  "cost": 0.06,
+  "sec": 6,
+  "always_wrong": []
+ },
+ "q27": {
+  "n": 102,
+  "errors": 0,
+  "acc": 98.0,
+  "cats": {
+   "algorithms": "11/12",
+   "code": "18/18",
+   "logic": "18/18",
+   "math": "32/33",
+   "probability": "9/9",
+   "word": "12/12"
+  },
+  "trunc": 1,
+  "tokens": 2063,
+  "cost": 0.42,
+  "sec": 6,
+  "always_wrong": []
+ },
+ "q4": {
+  "n": 102,
+  "errors": 0,
+  "acc": 97.1,
+  "cats": {
+   "algorithms": "11/12",
+   "code": "17/18",
+   "logic": "18/18",
+   "math": "32/33",
+   "probability": "9/9",
+   "word": "12/12"
+  },
+  "trunc": 2,
+  "tokens": 1642,
+  "cost": 0.05,
+  "sec": 15,
+  "always_wrong": []
+ },
+ "qmax": {
+  "n": 102,
+  "errors": 0,
+  "acc": 100.0,
+  "cats": {
+   "algorithms": "12/12",
+   "code": "18/18",
+   "logic": "18/18",
+   "math": "33/33",
+   "probability": "9/9",
+   "word": "12/12"
+  },
+  "trunc": 0,
+  "tokens": 933,
+  "cost": 0.42,
+  "sec": 14,
+  "always_wrong": []
+ }
+}

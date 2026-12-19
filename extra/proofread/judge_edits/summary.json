@@ -1,0 +1,45 @@
+{
+ "orig": {
+  "err_per_100w": 2.03,
+  "errors": 97,
+  "fluency": 3.5,
+  "task": 3.56,
+  "mean_rank": 2.66,
+  "per_judge": {
+   "scores_judge1": 2.17,
+   "scores_judge2": 1.88
+  }
+ },
+ "pgc": {
+  "err_per_100w": 1.15,
+  "errors": 55,
+  "fluency": 3.88,
+  "task": 3.84,
+  "mean_rank": 1.41,
+  "per_judge": {
+   "scores_judge1": 1.17,
+   "scores_judge2": 1.13
+  }
+ },
+ "pec": {
+  "err_per_100w": 1.75,
+  "errors": 84,
+  "fluency": 3.59,
+  "task": 3.69,
+  "mean_rank": 1.94,
+  "per_judge": {
+   "scores_judge1": 1.84,
+   "scores_judge2": 1.67
+  }
+ },
+ "errors: better-worse": {
+  "pgc vs orig": "9-0 (p=0.004)",
+  "pec vs orig": "5-0 (p=0.062)",
+  "pec vs pgc": "1-9 (p=0.021)"
+ },
+ "task score: better-worse": {
+  "pgc vs orig": "2-0 (p=0.500)",
+  "pec vs orig": "2-1 (p=1.000)",
+  "pec vs pgc": "0-3 (p=0.250)"
+ }
+}

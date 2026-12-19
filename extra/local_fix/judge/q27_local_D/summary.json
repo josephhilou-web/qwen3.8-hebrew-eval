@@ -1,0 +1,74 @@
+{
+ "d15": {
+  "err_per_100w": 2.95,
+  "errors": 203,
+  "fluency": 2.69,
+  "task": 3.34,
+  "mean_rank": 2.5,
+  "best": 1,
+  "per_judge": {
+   "scores_judge1": 2.88,
+   "scores_judge2": 3.02
+  },
+  "types": {
+   "other": 44,
+   "wrong_word_in_context": 59,
+   "invented_word": 27,
+   "spelling": 15,
+   "unnatural_or_literal": 37,
+   "agreement": 7,
+   "preposition_or_collocation": 4,
+   "foreign_word": 6,
+   "niqqud": 4
+  }
+ },
+ "d0": {
+  "err_per_100w": 1.88,
+  "errors": 113,
+  "fluency": 3.44,
+  "task": 3.78,
+  "mean_rank": 1.28,
+  "best": 25,
+  "per_judge": {
+   "scores_judge1": 1.83,
+   "scores_judge2": 1.93
+  },
+  "types": {
+   "agreement": 11,
+   "unnatural_or_literal": 18,
+   "wrong_word_in_context": 27,
+   "other": 27,
+   "preposition_or_collocation": 6,
+   "invented_word": 12,
+   "spelling": 8,
+   "niqqud": 4
+  }
+ },
+ "d15b": {
+  "err_per_100w": 2.85,
+  "errors": 180,
+  "fluency": 2.91,
+  "task": 3.31,
+  "mean_rank": 2.22,
+  "best": 1,
+  "per_judge": {
+   "scores_judge1": 2.85,
+   "scores_judge2": 2.85
+  },
+  "types": {
+   "other": 35,
+   "wrong_word_in_context": 51,
+   "invented_word": 15,
+   "unnatural_or_literal": 41,
+   "spelling": 17,
+   "agreement": 14,
+   "preposition_or_collocation": 3,
+   "niqqud": 4
+  }
+ },
+ "pairs": {
+  "d0 vs d15": "15-0 (p=0.000)",
+  "d15b vs d15": "2-4 (p=0.688)",
+  "d15b vs d0": "1-14 (p=0.001)"
+ }
+}

@@ -1,0 +1,6 @@
+qwen/qwen3.8-27b|Crusoe|bf16|q27|{"effort":"medium"}|{"temperature":1.0,"top_p":0.95,"top_k":20}
+qwen/qwen3.8-flash|Alibaba||fn|{"effort":"medium"}|{"temperature":1.0,"top_p":0.95,"top_k":20}
+qwen/qwen4-35b-a3b|Featherless|bf16|q4|{"effort":"high"}|{"temperature":1.0,"top_p":0.95,"top_k":20}
+google/gemma-4-26b-a4b-it|CoreWeave|bf16|gemma|{"enabled":true}|{"temperature":1.0,"top_p":0.95,"top_k":64}
+thinkingmachines/inkling-2-mini|DeepInfra|fp4|inkling|{"effort":"high"}|{"temperature":1.0}
+qwen/qwen4-max|Alibaba||qmax|{"effort":"high"}|{"temperature":1.0,"top_p":0.95,"top_k":20}

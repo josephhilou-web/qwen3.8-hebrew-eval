@@ -39,6 +39,9 @@ TAIL_NUM = "פתור שלב אחר שלב. ענה בעברית. בשורה הא�
 MODES = {
     "think": dict(temp=1.0, top_p=0.95, top_k=20, min_p=0.0, presence=0.0,
                   kwargs={"enable_thinking": True, "reasoning_effort": "medium"}),
+    # think_tuned: thinking on (medium) with the tuned sampling and system prompt, as a production setup would run
+    "think_tuned": dict(temp=0.3, top_p=0.95, top_k=20, min_p=0.05, presence=0.0,
+                        kwargs={"enable_thinking": True, "reasoning_effort": "medium"}),
     "nothink": dict(temp=0.7, top_p=0.80, top_k=20, min_p=0.0, presence=1.5, kwargs={"enable_thinking": False}),
     "plain": dict(temp=0.0, top_p=1.0, top_k=0, min_p=0.0, presence=0.0, kwargs={"enable_thinking": False}),
     "tuned": dict(temp=0.3, top_p=0.95, top_k=20, min_p=0.05, presence=0.0, kwargs={"enable_thinking": False},
@@ -122,8 +125,11 @@ def run_openrouter(a, m, jobs):
     samp = {"top_k": m["top_k"]} if m["top_k"] else {}  # 0 = off: leave it out
     if m["min_p"] and not a.drop_min_p:
         samp["min_p"] = m["min_p"]
-    body0 = {"model": a.model, "max_tokens": a.max_tokens, "temperature": m["temp"], "top_p": m["top_p"],
-             **samp, "presence_penalty": m["presence"], "seed": 0,
+    samp = {"temperature": m["temp"], "top_p": m["top_p"], **samp, "presence_penalty": m["presence"]}
+    if a.model_sampling:  # e.g. Mistral 5 Nano: the API fixes sampling by reasoning effort and refuses top_p
+        print("NOTE: no sampling settings sent: the provider's own sampling for this reasoning effort", flush=True)
+        samp = {}
+    body0 = {"model": a.model, "max_tokens": a.max_tokens, **samp, "seed": 0,
              "reasoning": {"effort": m["kwargs"]["reasoning_effort"]} if think else {"enabled": False},
              "provider": {"order": [a.provider], "allow_fallbacks": False, "require_parameters": True,
                           **({"quantizations": [a.quant]} if a.quant else {})}}
@@ -271,6 +277,8 @@ def main():
     ap.add_argument("--model", default="",
                     help="mlx: model folder; openrouter: model id, e.g. qwen/qwen3.8-flash; ollama: model tag")
     ap.add_argument("--provider", default="Featherless", help="openrouter: the one provider to use (no fallback)")
+    ap.add_argument("--model-sampling", action="store_true",
+                    help="openrouter: send no temperature/top_p/top_k/min_p/presence (provider fixes sampling)")
     ap.add_argument("--quant", default="", help="openrouter: required precision, e.g. fp8 or bf16")
     ap.add_argument("--drop-min-p", action="store_true",
                     help="openrouter: leave min_p out, for a provider that does not accept it (tuned mode changes)")
@@ -294,7 +302,7 @@ def main():
     m = dict(MODES[a.mode])
     if a.system_file:
         m["system"] = Path(a.system_file).read_text(encoding="utf-8").strip()
-    if a.mode == "think":
+    if a.mode in ("think", "think_tuned"):
         m["kwargs"] = {**m["kwargs"], "reasoning_effort": a.effort}
     if a.sampling == "gemma" and a.mode != "tuned":
         m.update(GEMMA)

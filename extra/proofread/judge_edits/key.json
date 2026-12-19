@@ -1,0 +1,82 @@
+{
+ "open_he-0": {
+  "A": "pec",
+  "B": "orig",
+  "C": "pgc"
+ },
+ "open_he-10": {
+  "A": "orig",
+  "B": "pgc",
+  "C": "pec"
+ },
+ "open_he-7": {
+  "A": "pgc",
+  "B": "pec",
+  "C": "orig"
+ },
+ "open_he-1": {
+  "A": "pec",
+  "B": "pgc",
+  "C": "orig"
+ },
+ "open_he-11": {
+  "A": "orig",
+  "B": "pec",
+  "C": "pgc"
+ },
+ "open_he-2": {
+  "A": "orig",
+  "B": "pec",
+  "C": "pgc"
+ },
+ "open_he-5": {
+  "A": "pec",
+  "B": "orig",
+  "C": "pgc"
+ },
+ "open_he-4": {
+  "A": "pgc",
+  "B": "orig",
+  "C": "pec"
+ },
+ "open_he-6": {
+  "A": "pgc",
+  "B": "pec",
+  "C": "orig"
+ },
+ "open_he-9": {
+  "A": "orig",
+  "B": "pgc",
+  "C": "pec"
+ },
+ "open_he-8": {
+  "A": "orig",
+  "B": "pec",
+  "C": "pgc"
+ },
+ "open_he-3": {
+  "A": "pec",
+  "B": "pgc",
+  "C": "orig"
+ },
+ "write-translate_he_en": {
+  "A": "pgc",
+  "B": "orig",
+  "C": "pec"
+ },
+ "write-summary": {
+  "A": "pec",
+  "B": "pgc",
+  "C": "orig"
+ },
+ "write-register": {
+  "A": "pec",
+  "B": "orig",
+  "C": "pgc"
+ },
+ "write-niqqud": {
+  "A": "pgc",
+  "B": "pec",
+  "C": "orig"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "mode": "think_tuned",
+ "judges": [
+  "scores_judge1.json",
+  "scores_judge2.json"
+ ],
+ "n_items": 89,
+ "models": {
+  "or_fn_alibaba": {
+   "score": 83.0,
+   "pct": 93.3,
+   "by_part": {
+    "finance": "10/12",
+    "hebrew_lit": "10/12",
+    "il_geo": "10/10",
+    "il_history": "19/20",
+    "judaism": "8/8",
+    "language": "10/11",
+    "premise": "5/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "72/81",
+   "foreign_letters": {},
+   "median_words": 7
+  },
+  "or_m5nano": {
+   "score": 83.5,
+   "pct": 93.8,
+   "by_part": {
+    "finance": "11.5/12",
+    "hebrew_lit": "8.5/12",
+    "il_geo": "10/10",
+    "il_history": "20/20",
+    "judaism": "8/8",
+    "language": "10.5/11",
+    "premise": "4/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "74/81",
+   "foreign_letters": {},
+   "median_words": 8
+  },
+  "or_q27_fp8": {
+   "score": 67.2,
+   "pct": 75.6,
+   "by_part": {
+    "finance": "6.25/12",
+    "hebrew_lit": "4/12",
+    "il_geo": "9/10",
+    "il_history": "19/20",
+    "judaism": "7.5/8",
+    "language": "8.5/11",
+    "premise": "2/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "61/81",
+   "foreign_letters": {},
+   "median_words": 8
+  }
+ },
+ "pairs": {
+  "or_fn_alibaba vs or_m5nano": {
+   "wins": 3,
+   "losses": 5,
+   "sign_p": 0.7266
+  },
+  "or_fn_alibaba vs or_q27_fp8": {
+   "wins": 21,
+   "losses": 1,
+   "sign_p": 0.0
+  },
+  "or_m5nano vs or_q27_fp8": {
+   "wins": 22,
+   "losses": 1,
+   "sign_p": 0.0
+  }
+ },
+ "judge_agreement": "266/267"
+}

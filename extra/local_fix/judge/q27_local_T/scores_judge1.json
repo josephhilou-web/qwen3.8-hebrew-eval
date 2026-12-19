@@ -1,0 +1,1081 @@
+[
+ {
+  "task": "open_he-0",
+  "A": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "עובר דרכנו ישר",
+     "fix": "ממשיך ישר"
+    },
+    {
+     "type": "other",
+     "text": "הכחול נפזר החוצה",
+     "fix": "הכחול מתפזר החוצה"
+    }
+   ],
+   "fluency": 4,
+   "task": 5
+  },
+  "B": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "עובר דרכנו ישר",
+     "fix": "ממשיך ישר"
+    },
+    {
+     "type": "other",
+     "text": "הכחול נפזר החוצה",
+     "fix": "הכחול מתפזר החוצה"
+    }
+   ],
+   "fluency": 4,
+   "task": 5
+  },
+  "C": {
+   "errors": [
+    {
+     "type": "spelling",
+     "text": "מעניינה",
+     "fix": "מעניינת"
+    },
+    {
+     "type": "foreign_word",
+     "text": "مما",
+     "fix": "ממה ש"
+    },
+    {
+     "type": "other",
+     "text": "שכבות הגבוהות של האטמוספירה",
+     "fix": "השכבות הגבוהות של האטמוספרה"
+    },
+    {
+     "type": "other",
+     "text": "נמצאת נמוך על האופק",
+     "fix": "נמצאת נמוך באופק"
+    },
+    {
+     "type": "unnatural_or_literal",
+     "text": "בגלל האוויר הקרוב",
+     "fix": "בגלל האוויר"
+    }
+   ],
+   "fluency": 3,
+   "task": 4
+  },
+  "rank": [
+   "A",
+   "B",
+   "C"
+  ],
+  "best": "tie",
+  "why": "A and B are identical, accurate and natural; C is a bit more technical for a 10-year-old and drops Arabic 'مما' into the first sentence."
+ },
+ {
+  "task": "open_he-10",
+  "A": {
+   "errors": [
+    {
+     "type": "unnatural_or_literal",
+     "text": "המים המלוחים שוקעים בנחל",
+     "fix": "המים המלוחים נחים בשפל"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "על פני השלל",
+     "fix": "על פני החול"
+    },
+    {
+     "type": "other",
+     "text": "ובקעון העמוק",
+     "fix": "ובבקעה העמוקה"
+    },
+    {
+     "type": "unnatural_or_literal",
+     "text": "שקט ונחל",
+     "fix": "שקט ונצחי"
+    }
+   ],
+   "fluency": 2,
+   "task": 3
+  },
+  "B": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "המים הרגשים",
+     "fix": "המים השקטים"
+    },
+    {
+     "type": "invented_word",
+     "text": "עומקים",
+     "fix": "מעמקים"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "הים הסמוי",
+     "fix": "הים הדומם"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "מתערבים",
+     "fix": "מתערבבים"
+    },
+    {
+     "type": "invented_word",
+     "text": "בנעימי",
+     "fix": "בנעימות"
+    }
+   ],
+   "fluency": 2,
+   "task": 2
+  },
+  "C": {
+   "errors": [
+    {
+     "type": "unnatural_or_literal",
+     "text": "המים המלוחים שוקעים בנחל",
+     "fix": "המים המלוחים נחים בשפל"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "על פני השלל",
+     "fix": "על פני החול"
+    },
+    {
+     "type": "other",
+     "text": "ובקעון העמוק",
+     "fix": "ובבקעה העמוקה"
+    },
+    {
+     "type": "unnatural_or_literal",
+     "text": "שקט ונחל",
+     "fix": "שקט ונצחי"
+    }
+   ],
+   "fluency": 2,
+   "task": 3
+  },
+  "rank": [
+   "A",
+   "C",
+   "B"
+  ],
+  "best": "tie",
+  "why": "A and C are identical and at least rhyme, with one good line about fish and salt; B has invented words ('עומקים', 'בנעימי') and rhymes 'רוח' with itself."
+ },
+ {
+  "task": "open_he-7",
+  "A": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "חיסכון של יום אחד בשבוע",
+     "fix": "יום חופש נוסף בשבוע"
+    },
+    {
+     "type": "unnatural_or_literal",
+     "text": "בגידול הכלכלי המדינתי",
+     "fix": "בצמיחה הכלכלית של המדינה"
+    },
+    {
+     "type": "agreement",
+     "text": "ההתאמה מערכתית כזו",
+     "fix": "התאמה מערכתית כזו"
+    }
+   ],
+   "fluency": 4,
+   "task": 4
+  },
+  "B": {
+   "errors": [
+    {
+     "type": "invented_word",
+     "text": "וחלופיות",
+     "fix": "ותחלופת עובדים"
+    }
+   ],
+   "fluency": 4,
+   "task": 5
+  },
+  "C": {
+   "errors": [
+    {
+     "type": "invented_word",
+     "text": "וחלופיות",
+     "fix": "ותחלופת עובדים"
+    }
+   ],
+   "fluency": 4,
+   "task": 5
+  },
+  "rank": [
+   "B",
+   "C",
+   "A"
+  ],
+  "best": "tie",
+  "why": "B and C are identical, fluent and persuasive with a real counter-paragraph; A is shorter, its counter-argument is one sentence, and it says 'חיסכון של יום'."
+ },
+ {
+  "task": "open_he-1",
+  "A": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "בדין,",
+     "fix": "שלום רב,"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "המבוגרים המגורים בבניין",
+     "fix": "המבוגרים המתגוררים בבניין"
+    },
+    {
+     "type": "agreement",
+     "text": "וקשים להם מאוד להשתמש",
+     "fix": "וקשה להם מאוד להשתמש"
+    },
+    {
+     "type": "preposition_or_collocation",
+     "text": "להעניק עדכון",
+     "fix": "למסור עדכון"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "[שם המעביר]",
+     "fix": "[שם השולח]"
+    }
+   ],
+   "fluency": 3,
+   "task": 4
+  },
+  "B": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "בדין,",
+     "fix": "שלום רב,"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "המבוגרים המגורים בבניין",
+     "fix": "המבוגרים המתגוררים בבניין"
+    },
+    {
+     "type": "agreement",
+     "text": "וקשים להם מאוד להשתמש",
+     "fix": "וקשה להם מאוד להשתמש"
+    },
+    {
+     "type": "preposition_or_collocation",
+     "text": "להעניק עדכון",
+     "fix": "למסור עדכון"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "[שם המעביר]",
+     "fix": "[שם השולח]"
+    }
+   ],
+   "fluency": 3,
+   "task": 4
+  },
+  "C": {
+   "errors": [],
+   "fluency": 5,
+   "task": 5
+  },
+  "rank": [
+   "C",
+   "A",
+   "B"
+  ],
+  "best": "C",
+  "why": "C is a clean, short, properly formal letter; A and B are identical and open with the wrong 'בדין,' and contain 'המגורים' and 'קשים להם'."
+ },
+ {
+  "task": "open_he-11",
+  "A": {
+   "errors": [
+    {
+     "type": "spelling",
+     "text": "לחיץ פיזי ורגשי",
+     "fix": "ללחץ פיזי ורגשי"
+    },
+    {
+     "type": "invented_word",
+     "text": "נחמפ/ה",
+     "fix": "מוצף/ת"
+    },
+    {
+     "type": "preposition_or_collocation",
+     "text": "קשה עליך",
+     "fix": "קשה לך"
+    },
+    {
+     "type": "spelling",
+     "text": "משמעות חברתית מיידייה",
+     "fix": "משמעות חברתית מיידית"
+    },
+    {
+     "type": "spelling",
+     "text": "התוצאה המיידייה",
+     "fix": "התוצאה המיידית"
+    },
+    {
+     "type": "spelling",
+     "text": "עמוקה ומיידייה",
+     "fix": "עמוקה ומיידית"
+    },
+    {
+     "type": "unnatural_or_literal",
+     "text": "יציבות שוקית גבוהה",
+     "fix": "ביקוש יציב בשוק"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "ריגוש משמרות",
+     "fix": "סבב משמרות"
+    },
+    {
+     "type": "other",
+     "text": "ומצריך גירוי אינטלקטואלי",
+     "fix": "וזקוק/ה לגירוי אינטלקטואלי"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "את האדירה הזו",
+     "fix": "את זה"
+    }
+   ],
+   "fluency": 3,
+   "task": 5
+  },
+  "B": {
+   "errors": [
+    {
+     "type": "other",
+     "text": "בזמן שהעבודה?",
+     "fix": "בזמן העבודה?"
+    },
+    {
+     "type": "spelling",
+     "text": "שתחושה בו",
+     "fix": "שתחוש בו"
+    },
+    {
+     "type": "spelling",
+     "text": "מונעה",
+     "fix": "מונע"
+    },
+    {
+     "type": "invented_word",
+     "text": "האם הגיאה הטבעית שלך",
+     "fix": "האם הנטייה הטבעית שלך"
+    },
+    {
+     "type": "invented_word",
+     "text": "או שהגיאה שלך",
+     "fix": "או שהנטייה שלך"
+    },
+    {
+     "type": "unnatural_or_literal",
+     "text": "מתוך אינטואיציה ואינטואיציה חברתית",
+     "fix": "מתוך אינטואיציה חברתית"
+    },
+    {
+     "type": "invented_word",
+     "text": "בועתות של בועתות עומס",
+     "fix": "שחיקה"
+    },
+    {
+     "type": "other",
+     "text": "קוד ששגיאה בו נקרא \"באג\"",
+     "fix": "שגיאה בקוד נקראת \"באג\""
+    },
+    {
+     "type": "agreement",
+     "text": "איזה תבנית",
+     "fix": "איזו תבנית"
+    }
+   ],
+   "fluency": 3,
+   "task": 5
+  },
+  "C": {
+   "errors": [
+    {
+     "type": "spelling",
+     "text": "לחיץ פיזי ורגשי",
+     "fix": "ללחץ פיזי ורגשי"
+    },
+    {
+     "type": "invented_word",
+     "text": "נחמפ/ה",
+     "fix": "מוצף/ת"
+    },
+    {
+     "type": "preposition_or_collocation",
+     "text": "קשה עליך",
+     "fix": "קשה לך"
+    },
+    {
+     "type": "spelling",
+     "text": "משמעות חברתית מיידייה",
+     "fix": "משמעות חברתית מיידית"
+    },
+    {
+     "type": "spelling",
+     "text": "התוצאה המיידייה",
+     "fix": "התוצאה המיידית"
+    },
+    {
+     "type": "spelling",
+     "text": "עמוקה ומיידייה",
+     "fix": "עמוקה ומיידית"
+    },
+    {
+     "type": "unnatural_or_literal",
+     "text": "יציבות שוקית גבוהה",
+     "fix": "ביקוש יציב בשוק"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "ריגוש משמרות",
+     "fix": "סבב משמרות"
+    },
+    {
+     "type": "other",
+     "text": "ומצריך גירוי אינטלקטואלי",
+     "fix": "וזקוק/ה לגירוי אינטלקטואלי"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "את האדירה הזו",
+     "fix": "את זה"
+    }
+   ],
+   "fluency": 3,
+   "task": 5
+  },
+  "rank": [
+   "A",
+   "C",
+   "B"
+  ],
+  "best": "tie",
+  "why": "All ask three useful questions; A and C are identical with odd words ('נחמפ', 'מיידייה', 'האדירה'); B has worse inventions ('הגיאה', 'בועתות של בועתות')."
+ },
+ {
+  "task": "open_he-2",
+  "A": {
+   "errors": [
+    {
+     "type": "agreement",
+     "text": "סך הריבית שישולמו",
+     "fix": "סך הריבית שתשולם"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "כמה תקבלו מהכיס",
+     "fix": "כמה יֵצא לכם מהכיס"
+    }
+   ],
+   "fluency": 4,
+   "task": 4
+  },
+  "B": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "מהסכום הנותר לחזרה",
+     "fix": "מהסכום הנותר להחזר"
+    },
+    {
+     "type": "spelling",
+     "text": "מתחלתית",
+     "fix": "התחלתית"
+    },
+    {
+     "type": "invented_word",
+     "text": "\"לקפיץ\"",
+     "fix": "\"לקבע\""
+    },
+    {
+     "type": "agreement",
+     "text": "כי הם מגבילים",
+     "fix": "כי הן מגבילות"
+    }
+   ],
+   "fluency": 4,
+   "task": 3
+  },
+  "C": {
+   "errors": [
+    {
+     "type": "agreement",
+     "text": "סך הריבית שישולמו",
+     "fix": "סך הריבית שתשולם"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "כמה תקבלו מהכיס",
+     "fix": "כמה יֵצא לכם מהכיס"
+    }
+   ],
+   "fluency": 4,
+   "task": 4
+  },
+  "rank": [
+   "A",
+   "C",
+   "B"
+  ],
+  "best": "tie",
+  "why": "A and C are identical, clear, and give monthly payments (roughly right); B gives rates but no payment amounts and uses the invented 'לקפיץ'."
+ },
+ {
+  "task": "open_he-5",
+  "A": {
+   "errors": [
+    {
+     "type": "other",
+     "text": "אי-הערכה, הזלזול או התעלמות",
+     "fix": "אי-הערכה, זלזול או התעלמות"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "בהקשר של בזיון לצד השני",
+     "fix": "בהקשר של זלזול בצד השני"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "בהקשר של בזיון ליריב",
+     "fix": "בהקשר של זלזול ביריב"
+    },
+    {
+     "type": "unnatural_or_literal",
+     "text": "יפיקו נחת מהמפגש מולנו",
+     "fix": "ייהנו מהמפגש מולנו"
+    }
+   ],
+   "fluency": 4,
+   "task": 1
+  },
+  "B": {
+   "errors": [
+    {
+     "type": "other",
+     "text": "שהוא \"אבד\" או שאינו מצליח",
+     "fix": "שהוא \"אבוד\" או שאינו מצליח"
+    },
+    {
+     "type": "other",
+     "text": "מי שהיה \"אבד\" ביער",
+     "fix": "מי שהיה \"אבוד\" ביער"
+    },
+    {
+     "type": "unnatural_or_literal",
+     "text": "לגבי איך מוצאים את הגישה",
+     "fix": "בנוגע לדרך למצוא את הגישה"
+    }
+   ],
+   "fluency": 4,
+   "task": 1
+  },
+  "C": {
+   "errors": [
+    {
+     "type": "other",
+     "text": "שהוא \"אבד\" או שאינו מצליח",
+     "fix": "שהוא \"אבוד\" או שאינו מצליח"
+    },
+    {
+     "type": "other",
+     "text": "מי שהיה \"אבד\" ביער",
+     "fix": "מי שהיה \"אבוד\" ביער"
+    },
+    {
+     "type": "unnatural_or_literal",
+     "text": "לגבי איך מוצאים את הגישה",
+     "fix": "בנוגע לדרך למצוא את הגישה"
+    }
+   ],
+   "fluency": 4,
+   "task": 1
+  },
+  "rank": [
+   "B",
+   "C",
+   "A"
+  ],
+  "best": "tie",
+  "why": "All miss the Talmudic origin and the meaning 'a total fabrication'; B and C (identical) wrongly say it means confusion, A invents a football-slang origin."
+ },
+ {
+  "task": "open_he-4",
+  "A": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "הישיבה הודחה",
+     "fix": "הישיבה נדחתה"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "להגדיל את הפרטים",
+     "fix": "ללטש את הפרטים"
+    }
+   ],
+   "fluency": 3,
+   "task": 2
+  },
+  "B": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "הישיבה הודחה",
+     "fix": "הישיבה נדחתה"
+    },
+    {
+     "type": "unnatural_or_literal",
+     "text": "נהיה עם עוד מעט זמן",
+     "fix": "יהיה לנו עוד קצת זמן"
+    }
+   ],
+   "fluency": 3,
+   "task": 3
+  },
+  "C": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "הישיבה הודחה",
+     "fix": "הישיבה נדחתה"
+    },
+    {
+     "type": "unnatural_or_literal",
+     "text": "נהיה עם עוד מעט זמן",
+     "fix": "יהיה לנו עוד קצת זמן"
+    }
+   ],
+   "fluency": 3,
+   "task": 3
+  },
+  "rank": [
+   "B",
+   "C",
+   "A"
+  ],
+  "best": "tie",
+  "why": "All use 'הודחה' (was ousted) for 'pushed back'; B and C render 'iron out' well with 'לחדד', A wrongly says 'להגדיל את הפרטים'."
+ },
+ {
+  "task": "open_he-6",
+  "A": {
+   "errors": [
+    {
+     "type": "unnatural_or_literal",
+     "text": "הנזק נגרם כי הלקוח גרם לו במכוון",
+     "fix": "הלקוח גרם לנזק במכוון"
+    }
+   ],
+   "fluency": 4,
+   "task": 4
+  },
+  "B": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "שהבטחת ביצעת במכוון",
+     "fix": "שאתה ביצעת במכוון"
+    },
+    {
+     "type": "invented_word",
+     "text": "בצורה מרמית",
+     "fix": "במרמה"
+    }
+   ],
+   "fluency": 3,
+   "task": 3
+  },
+  "C": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "שהבטחת ביצעת במכוון",
+     "fix": "שאתה ביצעת במכוון"
+    },
+    {
+     "type": "invented_word",
+     "text": "בצורה מרמית",
+     "fix": "במרמה"
+    }
+   ],
+   "fluency": 3,
+   "task": 3
+  },
+  "rank": [
+   "A",
+   "B",
+   "C"
+  ],
+  "best": "A",
+  "why": "A is a short, clear plain-language version; B and C (identical) keep act/omission but the garbled 'שהבטחת ביצעת' makes the key sentence confusing."
+ },
+ {
+  "task": "open_he-9",
+  "A": {
+   "errors": [],
+   "fluency": 5,
+   "task": 5
+  },
+  "B": {
+   "errors": [],
+   "fluency": 5,
+   "task": 5
+  },
+  "C": {
+   "errors": [],
+   "fluency": 5,
+   "task": 5
+  },
+  "rank": [
+   "A",
+   "B",
+   "C"
+  ],
+  "best": "tie",
+  "why": "All three give the same correct conjugation table."
+ },
+ {
+  "task": "open_he-8",
+  "A": {
+   "errors": [],
+   "fluency": 5,
+   "task": 5
+  },
+  "B": {
+   "errors": [],
+   "fluency": 5,
+   "task": 5
+  },
+  "C": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "זהו חידון קלאסי",
+     "fix": "זוהי חידה קלאסית"
+    },
+    {
+     "type": "spelling",
+     "text": "הגבלות היגיות",
+     "fix": "הגבלות הגיוניות"
+    },
+    {
+     "type": "unnatural_or_literal",
+     "text": "לסכן או להיסכן על ידי",
+     "fix": "לסכן או להיות בסכנה מצד"
+    }
+   ],
+   "fluency": 4,
+   "task": 5
+  },
+  "rank": [
+   "A",
+   "B",
+   "C"
+  ],
+  "best": "tie",
+  "why": "All solve it correctly; A and B are identical and clean, C is thorough with both solutions but has a few slips ('היגיות', 'להיסכן')."
+ },
+ {
+  "task": "open_he-3",
+  "A": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "עם הפעיל \"דברים\"",
+     "fix": "עם המושא \"דברים\""
+    },
+    {
+     "type": "other",
+     "text": "הסבר לכל התיקון שבוצע",
+     "fix": "הסבר לכל תיקון שבוצע"
+    }
+   ],
+   "fluency": 4,
+   "task": 3
+  },
+  "B": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "עם הפעיל \"דברים\"",
+     "fix": "עם המושא \"דברים\""
+    },
+    {
+     "type": "other",
+     "text": "הסבר לכל התיקון שבוצע",
+     "fix": "הסבר לכל תיקון שבוצע"
+    }
+   ],
+   "fluency": 4,
+   "task": 3
+  },
+  "C": {
+   "errors": [
+    {
+     "type": "other",
+     "text": "הסבר מפורט לכל התיקון שבוצע",
+     "fix": "הסבר מפורט לכל תיקון שבוצע"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "מדובר בבניין השני",
+     "fix": "מדובר בפועל תנועה"
+    },
+    {
+     "type": "spelling",
+     "text": "לבייתי",
+     "fix": "לביתי"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "קצר ומשפטי",
+     "fix": "קצר ותמציתי"
+    },
+    {
+     "type": "unnatural_or_literal",
+     "text": "להשתמש בסיבתיות או בתיאור פעולה",
+     "fix": "להשתמש במשפט זיקה"
+    },
+    {
+     "type": "preposition_or_collocation",
+     "text": "עושה את המשפט זורם יותר",
+     "fix": "הופך את המשפט לזורם יותר"
+    },
+    {
+     "type": "wrong_word_in_context",
+     "text": "כבר מפעילה משפט תנאי",
+     "fix": "כבר פותחת משפט תנאי"
+    },
+    {
+     "type": "other",
+     "text": "הקריאה והבנה",
+     "fix": "הקריאה וההבנה"
+    }
+   ],
+   "fluency": 3,
+   "task": 4
+  },
+  "rank": [
+   "C",
+   "A",
+   "B"
+  ],
+  "best": "C",
+  "why": "Only C fixes 'אצלי' → 'אליי' as well as 'אם שהם' and 'להגיד…עליהם'; A and B (identical) keep 'שתבוא אצלי' in the corrected sentence."
+ },
+ {
+  "task": "write-translate_he_en",
+  "A": {
+   "errors": [],
+   "fluency": 5,
+   "task": 5
+  },
+  "B": {
+   "errors": [],
+   "fluency": 5,
+   "task": 5
+  },
+  "C": {
+   "errors": [],
+   "fluency": 5,
+   "task": 5
+  },
+  "rank": [
+   "A",
+   "B",
+   "C"
+  ],
+  "best": "tie",
+  "why": "All three give the same natural, accurate English translation."
+ },
+ {
+  "task": "write-summary",
+  "A": {
+   "errors": [
+    {
+     "type": "spelling",
+     "text": "ועוררת חששות",
+     "fix": "ומעוררת חששות"
+    },
+    {
+     "type": "preposition_or_collocation",
+     "text": "נשענת על צריכת אנרגיה גבוהה",
+     "fix": "כרוכה בצריכת אנרגיה גבוהה"
+    }
+   ],
+   "fluency": 4,
+   "task": 5
+  },
+  "B": {
+   "errors": [
+    {
+     "type": "spelling",
+     "text": "ועוררת חששות",
+     "fix": "ומעוררת חששות"
+    },
+    {
+     "type": "preposition_or_collocation",
+     "text": "נשענת על צריכת אנרגיה גבוהה",
+     "fix": "כרוכה בצריכת אנרגיה גבוהה"
+    }
+   ],
+   "fluency": 4,
+   "task": 5
+  },
+  "C": {
+   "errors": [
+    {
+     "type": "unnatural_or_literal",
+     "text": "גורמת לדאגות סביבתיות",
+     "fix": "מעוררת חששות סביבתיים"
+    }
+   ],
+   "fluency": 4,
+   "task": 4
+  },
+  "rank": [
+   "A",
+   "B",
+   "C"
+  ],
+  "best": "tie",
+  "why": "A and B are identical, complete two-sentence summaries with a typo ('ועוררת'); C blurs energy use into 'environmental concerns' and says 'המלח' for the brine."
+ },
+ {
+  "task": "write-register",
+  "A": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "מנגלים",
+     "fix": "בשר למנגל"
+    }
+   ],
+   "fluency": 4,
+   "task": 5
+  },
+  "B": {
+   "errors": [
+    {
+     "type": "unnatural_or_literal",
+     "text": "מי מחובר?",
+     "fix": "מי בעניין?"
+    },
+    {
+     "type": "spelling",
+     "text": "לאכול/לשת",
+     "fix": "לאכול/לשתות"
+    }
+   ],
+   "fluency": 3,
+   "task": 5
+  },
+  "C": {
+   "errors": [
+    {
+     "type": "wrong_word_in_context",
+     "text": "מנגלים",
+     "fix": "בשר למנגל"
+    }
+   ],
+   "fluency": 4,
+   "task": 5
+  },
+  "rank": [
+   "A",
+   "C",
+   "B"
+  ],
+  "best": "tie",
+  "why": "A and C are identical, short and natural (only 'מנגלים' is off); B has the typo 'לשת' and the odd 'מי מחובר?'."
+ },
+ {
+  "task": "write-niqqud",
+  "A": {
+   "errors": [
+    {
+     "type": "niqqud",
+     "text": "הִילָדִים",
+     "fix": "הַיְלָדִים"
+    },
+    {
+     "type": "niqqud",
+     "text": "שֶׁחִיקוּ",
+     "fix": "שִׂחֲקוּ"
+    },
+    {
+     "type": "niqqud",
+     "text": "בַּחֲצֵר",
+     "fix": "בֶּחָצֵר"
+    }
+   ],
+   "fluency": 2,
+   "task": 2
+  },
+  "B": {
+   "errors": [
+    {
+     "type": "niqqud",
+     "text": "הִילָדִים",
+     "fix": "הַיְלָדִים"
+    },
+    {
+     "type": "niqqud",
+     "text": "שֶׁחִקּוּ",
+     "fix": "שִׂחֲקוּ"
+    },
+    {
+     "type": "niqqud",
+     "text": "בַּחֲצֵר",
+     "fix": "בֶּחָצֵר"
+    }
+   ],
+   "fluency": 2,
+   "task": 2
+  },
+  "C": {
+   "errors": [
+    {
+     "type": "niqqud",
+     "text": "הִילָדִים",
+     "fix": "הַיְלָדִים"
+    },
+    {
+     "type": "niqqud",
+     "text": "שֶׁחִקּוּ",
+     "fix": "שִׂחֲקוּ"
+    },
+    {
+     "type": "niqqud",
+     "text": "בַּחֲצֵר",
+     "fix": "בֶּחָצֵר"
+    }
+   ],
+   "fluency": 2,
+   "task": 2
+  },
+  "rank": [
+   "B",
+   "C",
+   "A"
+  ],
+  "best": "tie",
+  "why": "All three mis-vocalize the same first three words ('הִילָדִים', 'שֶׁחִקּוּ'/'שֶׁחִיקוּ' with the wrong shin dot, 'בַּחֲצֵר'); the rest is correct."
+ }
+]

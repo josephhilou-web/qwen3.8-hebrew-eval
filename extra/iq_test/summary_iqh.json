@@ -1,0 +1,116 @@
+{
+ "fn": {
+  "n": 39,
+  "errors": 0,
+  "acc": 84.6,
+  "cats": {
+   "algorithms": "3/3",
+   "code": "6/6",
+   "logic": "3/6",
+   "math": "15/18",
+   "probability": "6/6"
+  },
+  "trunc": 6,
+  "tokens": 4735,
+  "cost": 0.09,
+  "sec": 102,
+  "always_wrong": [
+   "h01",
+   "h08"
+  ]
+ },
+ "gemma": {
+  "n": 39,
+  "errors": 0,
+  "acc": 82.1,
+  "cats": {
+   "algorithms": "3/3",
+   "code": "6/6",
+   "logic": "3/6",
+   "math": "14/18",
+   "probability": "6/6"
+  },
+  "trunc": 7,
+  "tokens": 9215,
+  "cost": 0.11,
+  "sec": 171,
+  "always_wrong": [
+   "h01",
+   "h08"
+  ]
+ },
+ "inkling": {
+  "n": 39,
+  "errors": 0,
+  "acc": 92.3,
+  "cats": {
+   "algorithms": "3/3",
+   "code": "6/6",
+   "logic": "3/6",
+   "math": "18/18",
+   "probability": "6/6"
+  },
+  "trunc": 3,
+  "tokens": 3739,
+  "cost": 0.04,
+  "sec": 11,
+  "always_wrong": [
+   "h08"
+  ]
+ },
+ "q27": {
+  "n": 39,
+  "errors": 0,
+  "acc": 92.3,
+  "cats": {
+   "algorithms": "3/3",
+   "code": "6/6",
+   "logic": "3/6",
+   "math": "18/18",
+   "probability": "6/6"
+  },
+  "trunc": 3,
+  "tokens": 4373,
+  "cost": 0.34,
+  "sec": 13,
+  "always_wrong": [
+   "h08"
+  ]
+ },
+ "q4": {
+  "n": 39,
+  "errors": 0,
+  "acc": 92.3,
+  "cats": {
+   "algorithms": "3/3",
+   "code": "6/6",
+   "logic": "3/6",
+   "math": "18/18",
+   "probability": "6/6"
+  },
+  "trunc": 3,
+  "tokens": 2427,
+  "cost": 0.03,
+  "sec": 15,
+  "always_wrong": [
+   "h08"
+  ]
+ },
+ "qmax": {
+  "n": 39,
+  "errors": 0,
+  "acc": 94.9,
+  "cats": {
+   "algorithms": "3/3",
+   "code": "6/6",
+   "logic": "4/6",
+   "math": "18/18",
+   "probability": "6/6"
+  },
+  "trunc": 2,
+  "tokens": 2011,
+  "cost": 0.34,
+  "sec": 29,
+  "always_wrong": []
+ }
+}
