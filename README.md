@@ -222,7 +222,7 @@ before.
 | **Reasoning**, 36 items | **29** | **29** | 28 |
 
 - **Mistral 5 Nano and Flash-Next are level.** Nano won 9 writing tasks and Flash-Next 6 (p = 0.61). On knowledge,
-  Nano won 5 questions and Flash-Next 3. Nano writes shorter answers: 2,196 words judged against 3,376.
+  Nano won 5 questions and Flash-Next 3. Nano writes shorter answers, about two-thirds as long as Flash-Next's.
 - **Both are far ahead of the 27B.** In writing, Nano beat it 13–2 (p = 0.007) and Flash-Next 12–3 (p = 0.035). In
   knowledge they beat it 22–1 and 21–1. The judges agreed on 266 of 267 knowledge verdicts.
 - **Thinking and FP8 do not rescue the 27B.** Its scores are close to those of its local 8-bit build with thinking off
