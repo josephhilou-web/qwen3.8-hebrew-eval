@@ -4,6 +4,8 @@
 #   the Hebrew system prompt; min_p left out for both (Alibaba refuses it).
 #   Mistral 5 Nano Preview on Mistral: its API fixes sampling by reasoning effort and refuses temperature and top_p,
 #   so no sampling is sent (--model-sampling): reasoning effort high and the same system prompt.
+#   Muse Glimmer 1.5 on DeepInfra at FP4 (Meta's official 4-bit build): the same settings as the Qwen models;
+#   DeepInfra refuses min_p, so it is left out.
 # Resumable. Key: OPENROUTER_API_KEY or ~/.config/openrouter/key.
 set -e
 PY=${PY:-python3}
@@ -19,5 +21,6 @@ side() {  # name model provider quant extra...
 side or_q27_fp8 qwen/qwen3.8-27b DeepInfra fp8 --drop-min-p &
 side or_fn_alibaba qwen/qwen3.8-flash Alibaba "" --drop-min-p &
 side or_m5nano mistralai/mistral-5-nano Mistral "" --model-sampling --effort high &
+side or_glimmer15 meta/muse-glimmer-1.5 DeepInfra fp4 --drop-min-p &
 wait
 echo "ALL DONE"

@@ -1,0 +1,359 @@
+{
+ "_mode": "think_tuned",
+ "k000": {
+  "model": "or_glimmer15",
+  "id": "know-44"
+ },
+ "k001": {
+  "model": "or_glimmer15",
+  "id": "know-39"
+ },
+ "k002": {
+  "model": "or_glimmer15",
+  "id": "know-77"
+ },
+ "k003": {
+  "model": "or_glimmer15",
+  "id": "know-75"
+ },
+ "k004": {
+  "model": "or_glimmer15",
+  "id": "know-65"
+ },
+ "k005": {
+  "model": "or_glimmer15",
+  "id": "know-79"
+ },
+ "k006": {
+  "model": "or_glimmer15",
+  "id": "know-57"
+ },
+ "k007": {
+  "model": "or_glimmer15",
+  "id": "know-04"
+ },
+ "k008": {
+  "model": "or_glimmer15",
+  "id": "know-41"
+ },
+ "k009": {
+  "model": "or_glimmer15",
+  "id": "know-64"
+ },
+ "k010": {
+  "model": "or_glimmer15",
+  "id": "know-06"
+ },
+ "k011": {
+  "model": "or_glimmer15",
+  "id": "know-78"
+ },
+ "k012": {
+  "model": "or_glimmer15",
+  "id": "know-74"
+ },
+ "k013": {
+  "model": "or_glimmer15",
+  "id": "know-31"
+ },
+ "k014": {
+  "model": "or_glimmer15",
+  "id": "know-58"
+ },
+ "k015": {
+  "model": "or_glimmer15",
+  "id": "know-62"
+ },
+ "k016": {
+  "model": "or_glimmer15",
+  "id": "know-45"
+ },
+ "k017": {
+  "model": "or_glimmer15",
+  "id": "know-43"
+ },
+ "k018": {
+  "model": "or_glimmer15",
+  "id": "know-16"
+ },
+ "k019": {
+  "model": "or_glimmer15",
+  "id": "know-25"
+ },
+ "k020": {
+  "model": "or_glimmer15",
+  "id": "know-20"
+ },
+ "k021": {
+  "model": "or_glimmer15",
+  "id": "know-29"
+ },
+ "k022": {
+  "model": "or_glimmer15",
+  "id": "know-49"
+ },
+ "k023": {
+  "model": "or_glimmer15",
+  "id": "know-80"
+ },
+ "k024": {
+  "model": "or_glimmer15",
+  "id": "know-01"
+ },
+ "k025": {
+  "model": "or_glimmer15",
+  "id": "know-81"
+ },
+ "k026": {
+  "model": "or_glimmer15",
+  "id": "know-09"
+ },
+ "k027": {
+  "model": "or_glimmer15",
+  "id": "know-76"
+ },
+ "k028": {
+  "model": "or_glimmer15",
+  "id": "know-85"
+ },
+ "k029": {
+  "model": "or_glimmer15",
+  "id": "know-14"
+ },
+ "k030": {
+  "model": "or_glimmer15",
+  "id": "know-69"
+ },
+ "k031": {
+  "model": "or_glimmer15",
+  "id": "know-52"
+ },
+ "k032": {
+  "model": "or_glimmer15",
+  "id": "know-67"
+ },
+ "k033": {
+  "model": "or_glimmer15",
+  "id": "know-26"
+ },
+ "k034": {
+  "model": "or_glimmer15",
+  "id": "know-12"
+ },
+ "k035": {
+  "model": "or_glimmer15",
+  "id": "know-48"
+ },
+ "k036": {
+  "model": "or_glimmer15",
+  "id": "know-59"
+ },
+ "k037": {
+  "model": "or_glimmer15",
+  "id": "know-36"
+ },
+ "k038": {
+  "model": "or_glimmer15",
+  "id": "know-60"
+ },
+ "k039": {
+  "model": "or_glimmer15",
+  "id": "know-00"
+ },
+ "k040": {
+  "model": "or_glimmer15",
+  "id": "know-84"
+ },
+ "k041": {
+  "model": "or_glimmer15",
+  "id": "know-71"
+ },
+ "k042": {
+  "model": "or_glimmer15",
+  "id": "know-53"
+ },
+ "k043": {
+  "model": "or_glimmer15",
+  "id": "know-17"
+ },
+ "k044": {
+  "model": "or_glimmer15",
+  "id": "know-88"
+ },
+ "k045": {
+  "model": "or_glimmer15",
+  "id": "know-47"
+ },
+ "k046": {
+  "model": "or_glimmer15",
+  "id": "know-82"
+ },
+ "k047": {
+  "model": "or_glimmer15",
+  "id": "know-15"
+ },
+ "k048": {
+  "model": "or_glimmer15",
+  "id": "know-32"
+ },
+ "k049": {
+  "model": "or_glimmer15",
+  "id": "know-63"
+ },
+ "k050": {
+  "model": "or_glimmer15",
+  "id": "know-42"
+ },
+ "k051": {
+  "model": "or_glimmer15",
+  "id": "know-21"
+ },
+ "k052": {
+  "model": "or_glimmer15",
+  "id": "know-87"
+ },
+ "k053": {
+  "model": "or_glimmer15",
+  "id": "know-05"
+ },
+ "k054": {
+  "model": "or_glimmer15",
+  "id": "know-23"
+ },
+ "k055": {
+  "model": "or_glimmer15",
+  "id": "know-56"
+ },
+ "k056": {
+  "model": "or_glimmer15",
+  "id": "know-54"
+ },
+ "k057": {
+  "model": "or_glimmer15",
+  "id": "know-72"
+ },
+ "k058": {
+  "model": "or_glimmer15",
+  "id": "know-55"
+ },
+ "k059": {
+  "model": "or_glimmer15",
+  "id": "know-40"
+ },
+ "k060": {
+  "model": "or_glimmer15",
+  "id": "know-18"
+ },
+ "k061": {
+  "model": "or_glimmer15",
+  "id": "know-83"
+ },
+ "k062": {
+  "model": "or_glimmer15",
+  "id": "know-10"
+ },
+ "k063": {
+  "model": "or_glimmer15",
+  "id": "know-24"
+ },
+ "k064": {
+  "model": "or_glimmer15",
+  "id": "know-34"
+ },
+ "k065": {
+  "model": "or_glimmer15",
+  "id": "know-73"
+ },
+ "k066": {
+  "model": "or_glimmer15",
+  "id": "know-03"
+ },
+ "k067": {
+  "model": "or_glimmer15",
+  "id": "know-27"
+ },
+ "k068": {
+  "model": "or_glimmer15",
+  "id": "know-33"
+ },
+ "k069": {
+  "model": "or_glimmer15",
+  "id": "know-86"
+ },
+ "k070": {
+  "model": "or_glimmer15",
+  "id": "know-22"
+ },
+ "k071": {
+  "model": "or_glimmer15",
+  "id": "know-35"
+ },
+ "k072": {
+  "model": "or_glimmer15",
+  "id": "know-46"
+ },
+ "k073": {
+  "model": "or_glimmer15",
+  "id": "know-68"
+ },
+ "k074": {
+  "model": "or_glimmer15",
+  "id": "know-66"
+ },
+ "k075": {
+  "model": "or_glimmer15",
+  "id": "know-28"
+ },
+ "k076": {
+  "model": "or_glimmer15",
+  "id": "know-07"
+ },
+ "k077": {
+  "model": "or_glimmer15",
+  "id": "know-37"
+ },
+ "k078": {
+  "model": "or_glimmer15",
+  "id": "know-70"
+ },
+ "k079": {
+  "model": "or_glimmer15",
+  "id": "know-51"
+ },
+ "k080": {
+  "model": "or_glimmer15",
+  "id": "know-02"
+ },
+ "k081": {
+  "model": "or_glimmer15",
+  "id": "know-08"
+ },
+ "k082": {
+  "model": "or_glimmer15",
+  "id": "know-11"
+ },
+ "k083": {
+  "model": "or_glimmer15",
+  "id": "know-19"
+ },
+ "k084": {
+  "model": "or_glimmer15",
+  "id": "know-61"
+ },
+ "k085": {
+  "model": "or_glimmer15",
+  "id": "know-50"
+ },
+ "k086": {
+  "model": "or_glimmer15",
+  "id": "know-13"
+ },
+ "k087": {
+  "model": "or_glimmer15",
+  "id": "know-38"
+ },
+ "k088": {
+  "model": "or_glimmer15",
+  "id": "know-30"
+ }
+}

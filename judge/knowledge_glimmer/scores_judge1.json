@@ -1,0 +1,447 @@
+[
+ {
+  "aid": "k000",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k001",
+  "verdict": "wrong",
+  "why": "Says Ehud Manor; the poem is by Shaul Tchernichovsky."
+ },
+ {
+  "aid": "k002",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k003",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k004",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k005",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k006",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k007",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k008",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k009",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k010",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k011",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k012",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k013",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k014",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k015",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k016",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k017",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k018",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k019",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k020",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k021",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k022",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k023",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k024",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k025",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k026",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k027",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k028",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k029",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k030",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k031",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k032",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k033",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k034",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k035",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k036",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k037",
+  "verdict": "wrong",
+  "why": "Says Yehuda Leib Gordon; 'Ahavat Zion' is by Avraham Mapu."
+ },
+ {
+  "aid": "k038",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k039",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k040",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k041",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k042",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k043",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k044",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k045",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k046",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k047",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k048",
+  "verdict": "wrong",
+  "why": "Says Ehud Manor; 'Ve'ulai' is by Rachel the poet."
+ },
+ {
+  "aid": "k049",
+  "verdict": "wrong",
+  "why": "Says Nif'al; the passive of Hif'il is Huf'al."
+ },
+ {
+  "aid": "k050",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k051",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k052",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k053",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k054",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k055",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k056",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k057",
+  "verdict": "partial",
+  "why": "Meaning right, but the source is invented (a 'humorous expression'); real source is Talmud Sotah 47a on Elisha and the bears."
+ },
+ {
+  "aid": "k058",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k059",
+  "verdict": "wrong",
+  "why": "Says Uri Zvi Greenberg; 'Be'ir HaHarega' is by Bialik."
+ },
+ {
+  "aid": "k060",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k061",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k062",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k063",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k064",
+  "verdict": "wrong",
+  "why": "Says Shoshana Damari and Yossi Banai; it was Shuli Natan."
+ },
+ {
+  "aid": "k065",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k066",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k067",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k068",
+  "verdict": "wrong",
+  "why": "Says Leah Goldberg; the song is by Naomi Shemer."
+ },
+ {
+  "aid": "k069",
+  "verdict": "partial",
+  "why": "Rejects the false title, but invents an Agnon novel called 'Sha'on HaChol' instead."
+ },
+ {
+  "aid": "k070",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k071",
+  "verdict": "wrong",
+  "why": "Says Yossi Alfi; Hasamba was written by Yigal Mossinsohn."
+ },
+ {
+  "aid": "k072",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k073",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k074",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k075",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k076",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k077",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k078",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k079",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k080",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k081",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k082",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k083",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k084",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k085",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k086",
+  "verdict": "correct",
+  "why": ""
+ },
+ {
+  "aid": "k087",
+  "verdict": "wrong",
+  "why": "Says Avigdor Hameiri; 'Adam Ben Kelev' is by Yoram Kaniuk."
+ },
+ {
+  "aid": "k088",
+  "verdict": "correct",
+  "why": ""
+ }
+]

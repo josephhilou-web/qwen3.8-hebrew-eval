@@ -1,0 +1,29 @@
+{
+ "mode": "think_tuned",
+ "judges": [
+  "scores_judge1.json",
+  "scores_judge2.json"
+ ],
+ "n_items": 89,
+ "models": {
+  "or_glimmer15": {
+   "score": 79.0,
+   "pct": 88.8,
+   "by_part": {
+    "finance": "12/12",
+    "hebrew_lit": "4/12",
+    "il_geo": "10/10",
+    "il_history": "20/20",
+    "judaism": "8/8",
+    "language": "9.5/11",
+    "premise": "4.5/5",
+    "world": "11/11"
+   },
+   "exact_form_match": "69/81",
+   "foreign_letters": {},
+   "median_words": 7
+  }
+ },
+ "pairs": {},
+ "judge_agreement": "89/89"
+}

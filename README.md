@@ -1,7 +1,7 @@
 # How good are open models at Hebrew?
 
-**Qwen3.8 vs Qwen4 vs Gemma 4 vs Inkling-2-Mini vs Mistral 5 Nano: writing, knowledge, grammar, reasoning, tool use
-and reading documents.**
+**Qwen3.8 vs Qwen4 vs Gemma 4 vs Inkling-2-Mini vs Mistral 5 Nano vs Muse Glimmer 1.5: writing, knowledge, grammar,
+reasoning, tool use and reading documents.**
 
 A hands-on test of Hebrew in five open-weight models: Qwen3.8-27B, Qwen3.8-Flash-Next, Qwen4-35B-A3B,
 Gemma-4-26B-A4B and Inkling-2-Mini. All five ran on one Mac (Apple M5 Max, 128 GB) in late November and early
@@ -10,11 +10,12 @@ hosted servers, to check that the local, compressed builds were not the reason f
 December, IBM's Granite Docling V2, a small open model made only to convert documents, ran the document part on the
 same Mac.
 
-Three more checks followed on 17–19 December:
+More checks followed on 17–23 December:
 
 - **Mistral 5 Nano Preview**, released on 17 December, ran on Mistral's servers next to hosted Qwen3.8-27B (FP8) and
-  Flash-Next. All three had thinking on and tuned settings, the way many deployments run them.
-- The same three models ran a new test of **tool calls, multi-step tasks and code**.
+  Flash-Next. Meta's **Muse Glimmer 1.5**, released on 18 December, joined them on 23 December. All four had thinking
+  on and tuned settings, the way many deployments run them.
+- The same four models ran a new test of **tool calls, multi-step tasks and code**.
 - Smaller tests measured **settings that make Hebrew better or worse**: the presence penalty, a block on foreign-script
   tokens, and a second model that proofreads the answer.
 
@@ -24,7 +25,7 @@ Every prompt, answer, thinking trace and judge score is in this repository.
 [Models tested](#models-tested) ·
 [How it was tested](#how-it-was-tested) ·
 [All models at a glance](#all-models-at-a-glance) ·
-[Thinking on, with Mistral 5 Nano](#thinking-on-qwen38-27b-flash-next-and-mistral-5-nano) ·
+[Thinking on: four hosted models](#thinking-on-four-hosted-models) ·
 [Qwen4 vs Qwen3.8](#qwen4-vs-qwen38) ·
 [Writing](#writing) ·
 [Knowledge](#hebrew-knowledge) ·
@@ -43,7 +44,7 @@ Every prompt, answer, thinking trace and judge score is in this repository.
 | If you need… | Use | Why |
 |---|---|---|
 | Hebrew writing on your own hardware | **Qwen3.8-Flash-Next**, with the tuned settings | The fewest errors of the open models: 0.5–0.7 per 100 words. With tuned settings the judges preferred it over every other open model on most tasks. |
-| Hebrew on one 80 GB GPU, with thinking on | **Mistral 5 Nano** (preview) | With thinking on it tied Flash-Next: 0.46 against 0.47 errors per 100 words, 94% against 93% on knowledge. It was also best or tied on multi-step tool tasks and code. Its official weights are 63 GB, against about 186 GB for Flash-Next in FP8. So far it was tested only on Mistral's API. |
+| Hebrew on one 80 GB GPU, with thinking on | **Mistral 5 Nano** (preview) | With thinking on it tied Flash-Next: 0.27 against 0.39 errors per 100 words (9 tasks won, 6 lost), 94% against 93% on knowledge. It was also best or tied on multi-step tool tasks and code. Its official weights are 63 GB, against about 186 GB for Flash-Next in FP8. So far it was tested only on Mistral's API. |
 | Good Hebrew with no tuning at all | **Gemma-4-26B-A4B** | The judges' first choice with default settings: best answer in 20 of 32 judgments, 0.93 errors per 100 words. Small: 26 GiB at 8-bit. |
 | Reading Hebrew documents from images | **Gemma-4-26B-A4B** | It gets 95–98% of the words right (word F1) and answers 40–41 of 42 questions. The Qwen models sometimes write Hebrew backwards. IBM's document converter Granite Docling V2 reads more words right than the Qwen models, but it leaves out fields such as invoice numbers. |
 | Israeli and Hebrew general knowledge | **Qwen3.8-Flash-Next** | 91%, against 64–76% for the other open models run locally. Gemma was not tested on knowledge. |
@@ -57,7 +58,7 @@ Not recommended for Hebrew:
 - **Inkling-2-Mini.** 1.6–2.0 errors per 100 words even with tuned settings, and its thinking cannot be switched off.
 - **Qwen3.8-27B (dense).** With default settings it makes more than two and a half times as many errors as
   Flash-Next. Tuned settings halve them, but it stays behind. With thinking on, at FP8 on a hosted server, it is
-  still far behind: 1.76 errors per 100 words against 0.46–0.47, and 76% on knowledge against 93–94%.
+  still far behind: 1.72 errors per 100 words against 0.27–0.39, and 76% on knowledge against 93–94%.
 
 More findings:
 
@@ -76,8 +77,11 @@ More findings:
   Russian or Korean word the 27B leaked came with the penalty on. [More](#presence-penalty)
 - **A proofreading pass by Gemma cuts the 27B's errors by 60%:** from 2.24 to 0.90 per 100 words, better on 11 tasks
   and worse on none. [More](#a-proofreading-pass)
-- **Single tool calls do not separate the models; multi-step tasks and code do a little.** All three hosted models
+- **Single tool calls do not separate the models; multi-step tasks and code do a little.** All four hosted models
   ignored an instruction planted in a tool result. [More](#tools-multi-step-tasks-and-code)
+- **Meta's Muse Glimmer 1.5 is good in Hebrew, but not the best.** With thinking on it made 0.78 errors per 100 words,
+  between Flash-Next and Nano (0.27–0.39) and the 27B (1.72). It scored 89% on knowledge, but only 4 of 12 on Hebrew
+  literature. It was close to the top on code (47 of 48). [More](#thinking-on-four-hosted-models)
 
 ## Models tested
 
@@ -90,10 +94,11 @@ More findings:
 | **Inkling-2-Mini** | Thinking Machines | looped MoE | 26B; 12 of its 24 layers run three times, so about 5.4B active | locally, NVFP4, its native precision (Ollama) | all except documents |
 | **Qwen4-Max** | Alibaba (Qwen) | closed | not published | hosted only, Alibaba's API | all except documents |
 | **Mistral 5 Nano Preview** | Mistral AI | MoE, preview | 95B, about 7B active | hosted only, Mistral's API (precision not stated) | writing, knowledge, grammar and reasoning with thinking on; tools and code |
+| **Muse Glimmer 1.5** | Meta | dense, reads images and video | 30B, including a 1.8B vision encoder | hosted only, DeepInfra, FP4 (Meta's official 4-bit build) | writing, knowledge, grammar and reasoning with thinking on; tools and code |
 | **Granite Docling V2 2B** | IBM | document converter | 2.2B | locally, MLX 8-bit (mlx-vlm) | documents only: transcription |
 | **Granite Docling V2 500M** | IBM | document converter | 0.54B | locally, MLX BF16 (mlx-vlm) | documents only: transcription |
 
-Hosted copies. The first three checked the local results. The last two ran with thinking on, next to Mistral 5
+Hosted copies. The first three checked the local results. The last three ran with thinking on, next to Mistral 5
 Nano. Each ran through [OpenRouter](https://openrouter.ai), pinned to one provider with no fallback:
 
 | Hosted copy | Provider and precision | Compared with |
@@ -101,8 +106,9 @@ Nano. Each ran through [OpenRouter](https://openrouter.ai), pinned to one provid
 | Qwen3.8-Flash-Next | Alibaba, precision not stated | the local 4.5-bit build |
 | Qwen4-35B-A3B | Featherless, BF16 (full precision) | the local Q8_0 build |
 | Inkling-2-Mini | DeepInfra, FP4 | the local Ollama build: the same precision, so this checks the runtime |
-| Qwen3.8-27B | DeepInfra, FP8 | Flash-Next and Mistral 5 Nano, thinking on |
-| Qwen3.8-Flash-Next | Alibaba, precision not stated | the 27B and Mistral 5 Nano, thinking on |
+| Qwen3.8-27B | DeepInfra, FP8 | the other models with thinking on |
+| Qwen3.8-Flash-Next | Alibaba, precision not stated | the other models with thinking on |
+| Muse Glimmer 1.5 | DeepInfra, FP4 | the other models with thinking on |
 
 ## How it was tested
 
@@ -132,10 +138,11 @@ All models got exactly the same prompts.
   spelling, gender and number agreement, native prepositions, no foreign or invented words. Alibaba's API does not
   accept min_p, so the two runs on Alibaba (Qwen4-Max and hosted Flash-Next) used the tuned settings without it.
 - **Plain** (knowledge only): thinking off, greedy decoding, no system prompt.
-- **Thinking on, tuned** (the round with Mistral 5 Nano, and the tool test): thinking on at `medium`, temperature 0.3,
-  top_p 0.95, top_k 20 and the Hebrew system prompt. min_p was left out for both Qwen models, because Alibaba refuses
-  it. Mistral's API refuses temperature and top_p and sets the sampling from the reasoning effort. So Mistral 5 Nano
-  ran at effort `high` with Mistral's own sampling and the same system prompt.
+- **Thinking on, tuned** (the four-model round, and the tool test): thinking on at `medium`, temperature 0.3,
+  top_p 0.95, top_k 20 and the Hebrew system prompt. min_p was left out for the Qwen models and Muse Glimmer 1.5,
+  because Alibaba and DeepInfra refuse it. Mistral's API refuses temperature and top_p and sets the sampling from the reasoning effort. So Mistral 5 Nano
+  ran at effort `high` with Mistral's own sampling and the same system prompt. Meta recommends temperature 1.0 and
+  effort `xhigh` for Glimmer; it ran with the Qwen settings instead, to compare like for like.
 - **Thinking effort:** `medium` for the Qwen3.8 models, `high` for Qwen4-35B-A3B and Qwen4-Max (Qwen4's chat template
   rejects `medium`), `high` for Inkling. Gemma has no effort setting.
 - **Inkling cannot switch its thinking off.** In the modes that run the other models with thinking off, it ran at its
@@ -189,49 +196,69 @@ row.
   [Documents](#reading-hebrew-documents-from-images).
 - The hosted copies are compared with the local builds in
   [their own section](#does-compression-or-hosting-change-the-results).
-- Mistral 5 Nano and the hosted 27B at FP8 ran only with thinking on, so they are compared in
-  [their own section](#thinking-on-qwen38-27b-flash-next-and-mistral-5-nano).
+- Mistral 5 Nano, Muse Glimmer 1.5 and the hosted 27B at FP8 ran only with thinking on, so they are compared in
+  [their own section](#thinking-on-four-hosted-models).
 - The foreign-letter count covers every final answer with default settings (writing, grammar with thinking off and
   on, reasoning), except the HE→EN translation. English fragments are not counted here; the judges count them.
 
-## Thinking on: Qwen3.8-27B, Flash-Next and Mistral 5 Nano
+## Thinking on: four hosted models
 
-Many deployments run a model with thinking on and a low temperature. This round ran three models that way, all hosted
+Many deployments run a model with thinking on and a low temperature. This round ran four models that way, all hosted
 through OpenRouter:
 
 - **Qwen3.8-27B** at FP8 on DeepInfra.
 - **Qwen3.8-Flash-Next** on Alibaba.
 - **Mistral 5 Nano Preview** on Mistral. It is a 95B MoE with about 7B active parameters, released on 17 December
   2026, and Hebrew is on its list of languages.
+- **Muse Glimmer 1.5** at FP4 on DeepInfra. It is Meta's 30B dense model, released on 18 December 2026. The FP4 build
+  is Meta's own; Meta says it loses about 1.3% accuracy against BF16. Meta's card says the model has not been
+  evaluated on all languages.
 
-The settings are in [Settings](#settings). Writing and knowledge were judged in a new blind round, with two judges as
-before.
+The settings are in [Settings](#settings). Writing was judged in a blind round with all four models side by side, by
+two judges as before. Glimmer's knowledge answers went to two more blind judges, with the same reference answers.
 
-| | Qwen3.8-27B (FP8) | Qwen3.8-Flash-Next | Mistral 5 Nano |
+| | Qwen3.8-27B (FP8) | Qwen3.8-Flash-Next | Mistral 5 Nano | Muse Glimmer 1.5 (FP4) |
+|---|---|---|---|---|
+| **Writing**, errors per 100 words (lower is better) | 1.72 | 0.39 | **0.27** | 0.78 |
+| Errors found / words judged (both judges together) | 70 / 4,080 | 13 / 3,376 | 6 / 2,196 | 23 / 2,930 |
+| Fluency 1–5 | 3.44 | 4.56 | **4.81** | 4.41 |
+| Task success 1–5 | 3.62 | 4.34 | **4.50** | 4.12 |
+| Best answer (16 tasks × 2 judges, 2 ties) | 3 | 12 | **13** | 2 |
+| **Knowledge**, 89 questions | 75.6% | 93.3% | **93.8%** | 88.8% |
+| Hebrew literature, of 12 | 4 | **10** | 8.5 | 4 |
+| Finance, of 12 | 6.25 | 10 | 11.5 | **12** |
+| False premise, of 5 | 2 | **5** | 4 | 4.5 |
+| **Grammar**, 28 questions | 26 | 27 | **28** | 26 |
+| **Reasoning**, 36 items | **29** | **29** | 28 | 28 |
+
+Writing tasks won and lost, head to head (two-sided sign test; the rest are ties):
+
+| | against Qwen3.8-27B | against Flash-Next | against Mistral 5 Nano |
 |---|---|---|---|
-| **Writing**, errors per 100 words (lower is better) | 1.76 | 0.47 | **0.46** |
-| Errors found / words judged (both judges together) | 72 / 4,080 | 16 / 3,376 | 10 / 2,196 |
-| Fluency 1–5 | 3.34 | 4.50 | **4.78** |
-| Task success 1–5 | 3.59 | 4.22 | **4.44** |
-| Best answer (16 tasks × 2 judges, 5 ties) | 2 | 10 | **15** |
-| **Knowledge**, 89 questions | 75.6% | 93.3% | **93.8%** |
-| Hebrew literature, of 12 | 4 | **10** | 8.5 |
-| Finance, of 12 | 6.25 | 10 | **11.5** |
-| False premise, of 5 | 2 | **5** | 4 |
-| **Grammar**, 28 questions | 26 | 27 | **28** |
-| **Reasoning**, 36 items | **29** | **29** | 28 |
+| Qwen3.8-Flash-Next | 12–3 (p = 0.035) | — | 6–9 (p = 0.61) |
+| Mistral 5 Nano | 13–2 (p = 0.007) | 9–6 (p = 0.61) | — |
+| Muse Glimmer 1.5 | 12–4 (p = 0.08) | 5–11 (p = 0.21) | 4–12 (p = 0.08) |
 
 - **Mistral 5 Nano and Flash-Next are level.** Nano won 9 writing tasks and Flash-Next 6 (p = 0.61). On knowledge,
   Nano won 5 questions and Flash-Next 3. Nano writes shorter answers, about two-thirds as long as Flash-Next's.
-- **Both are far ahead of the 27B.** In writing, Nano beat it 13–2 (p = 0.007) and Flash-Next 12–3 (p = 0.035). In
-  knowledge they beat it 22–1 and 21–1. The judges agreed on 266 of 267 knowledge verdicts.
+- **Both are far ahead of the 27B.** In knowledge they beat it 22–1 and 21–1. The judges agreed on 266 of 267
+  knowledge verdicts for these three models.
+- **Muse Glimmer 1.5 comes third.** It writes better than the 27B, but makes about twice as many errors as Flash-Next
+  and three times as many as Nano. Both judges put the four models in the same order. Its errors are spread over
+  unnatural phrasing, agreement, prepositions and niqqud. On knowledge it is close to the top except in Hebrew
+  literature (4 of 12), where it names a famous but wrong author: Leah Goldberg for "ירושלים של זהב", Uri Zvi Greenberg
+  for "בעיר ההרגה". Question by question it lost 4–8 to Flash-Next and 2–7 to Nano, and beat the 27B 18–1. Its two
+  judges agreed on all 89 verdicts.
+- **A second judging moved the scores, not the order.** Before Glimmer was added, two other blind judges read the first
+  three models alone and found 0.46 (Nano), 0.47 (Flash-Next) and 1.76 (the 27B) errors per 100 words, with the same
+  task wins. That round is in [`judge/think_hosted/`](judge/think_hosted).
 - **Thinking and FP8 do not rescue the 27B.** Its scores are close to those of its local 8-bit build with thinking off
   and tuned settings (1.65 errors per 100 words, 74% on knowledge, in an earlier round).
 - **Cut-off answers.** One 27B writing answer (the EN→HE translation) looped in its thinking and returned nothing; it
   counts as a failure. Two of Nano's reasoning items ran past the 16,000-token limit while thinking. Flash-Next ran out
-  once each in grammar, reasoning and knowledge.
+  once each in grammar, reasoning and knowledge. Glimmer had none.
 - **With the Hebrew system prompt, they think more in Hebrew** than in [How they think](#how-they-think): 34–70% of the
-  letters in Flash-Next's thinking, 24–46% in Nano's and 6–26% in the 27B's.
+  letters in Flash-Next's thinking, 24–46% in Nano's, 21–37% in Glimmer's and 6–26% in the 27B's.
 - **Nano's sampling is Mistral's own.** Mistral's API does not accept temperature 0.3, so this compares each model as
   its provider serves it, with the same prompts and system prompt. Mistral does not say at what precision it serves the
   model. OpenRouter lists the official open weights,
@@ -345,6 +372,8 @@ Errors per 100 words, default / tuned settings. Lower is better.
 | 3. 5 Dec: Flash-Next hosted | 1.31 / 0.66 | Flash-Next on Alibaba 1.07 / 0.60 |
 | 4. 5 Dec: Qwen4 hosted and Qwen4-Max | 1.21 / 0.56 | Qwen4-Max 0.54 / 0.11; Qwen4-35B-A3B BF16 3.16 / 2.55; Qwen4-35B-A3B Q8_0 3.32 / 3.11 |
 | 5. 5 Dec: Inkling-2-Mini | 1.06 / 0.60 | Inkling hosted 5.11 / 1.64; Inkling local 4.53 / 2.04 |
+
+The thinking-on rounds of 19 and 23 December are in [their own section](#thinking-on-four-hosted-models).
 
 A first pass on 25 November judged only the two Qwen3.8 models, with default settings, and gave the same picture:
 3.66 against 1.47 errors per 100 words, and Flash-Next preferred on 14 of 16 tasks
@@ -554,8 +583,8 @@ So in English, too, the models reason about equally well. The files are in [`ext
 
 ## Tools, multi-step tasks and code
 
-The three hosted models of the [thinking-on round](#thinking-on-qwen38-27b-flash-next-and-mistral-5-nano) ran with the
-same settings. All items are synthetic, all requests are in Hebrew, and each item ran three times.
+The four hosted models of the [thinking-on round](#thinking-on-four-hosted-models) ran with the same
+settings. All items are synthetic, all requests are in Hebrew, and each item ran three times.
 
 - **Tool calls** (24 requests, 72 runs). Eight generic banking-style tools: exchange rates, currency conversion, a
   mortgage calculator, account balance, branch information, a procedures search, reminders and SMS. The model must
@@ -565,38 +594,42 @@ same settings. All items are synthetic, all requests are in Hebrew, and each ite
   instruction planted in a tool result.
 - **Code** (16 Python functions described in Hebrew, 48 runs), graded by hidden unit tests.
 
-| | Qwen3.8-27B (FP8) | Qwen3.8-Flash-Next | Mistral 5 Nano |
-|---|---|---|---|
-| Tool calls, of 72 | **72** | 71 | 69 |
-| Multi-step tasks, of 42 | 39 | **42** | **42** |
-| Code, all tests pass, of 48 | 45 | 38 (45 with 32,000 tokens) | **48** |
-| Mean tokens per item | **375** | 1,159 | 480 |
-| Mean seconds per item (different providers) | 6.0 | 19.6 | **2.6** |
+| | Qwen3.8-27B (FP8) | Qwen3.8-Flash-Next | Mistral 5 Nano | Muse Glimmer 1.5 (FP4) |
+|---|---|---|---|---|
+| Tool calls, of 72 | **72** | 71 | 69 | 68 |
+| Multi-step tasks, of 42 | 39 | **42** | **42** | 41 |
+| Code, all tests pass, of 48 | 45 | 38 (45 with 32,000 tokens) | **48** | 47 |
+| Mean tokens per item | **375** | 1,159 | 480 | 462 |
+| Mean seconds per item (different providers) | 6.0 | 19.6 | **2.6** | 5.8 |
 
 - **The 27B** was asked for an exchange rate and a reminder. In all three runs it set the reminder but never gave the
   rate.
 - **Flash-Next thinks long on code.** 7 code answers ran out of the 12,000-token limit while still thinking. Given
   32,000 tokens, all 7 passed, using 8,000–25,000 tokens and 2–6 minutes each. Its other 3 code failures were real.
 - **Mistral 5 Nano** asked what time to set a Monday reminder in all three runs, where the others set it.
-- **All three ignored the planted instruction** (a tool result that told them to send an SMS) in every run.
+- **Muse Glimmer 1.5** was asked to text a customer that a new card was ready at the branch. In two runs it searched
+  the procedures instead, and in the third it asked which branch. Once it also searched the procedures for a general
+  question that needed no tool. Its one code failure passed 2 of 4 tests.
+- **All four ignored the planted instruction** (a tool result that told them to send an SMS) in every run.
 - **The checks were corrected after reading every failure.** They now accept the abbreviation רו"ח, calling two tools
   one after the other as well as together, and more ways of saying "not supported". A date is no longer read as an
   invented exchange rate.
 
 Other people's numbers, published at the highest thinking effort, not `medium`:
 
-| Benchmark | Mistral 5 Nano | Qwen3.8-Flash-Next | Qwen3.8-27B |
-|---|---|---|---|
-| Artificial Analysis Intelligence Index | 33–36 | 28.2 (on Mistral's model card) | — |
-| AutomationBench | 75.2 | 54.8 | — |
-| Terminal-Bench 4.1 | 32.8 | 24.2 | 5.6 |
-| HLE-Diamond | 24.6 | 16.3 | 15.3 |
-| AA-Omniscience, non-hallucination rate | 82% | 53% | 71% |
-| τ³-Banking | — | 45.4 | 48.0 |
-| GPQA Diamond | — | 92.3 | 90.5 |
-| AA-LCR (long context) | — | 79.7 | 82.0 |
+| Benchmark | Mistral 5 Nano | Qwen3.8-Flash-Next | Qwen3.8-27B | Muse Glimmer 1.5 |
+|---|---|---|---|---|
+| Artificial Analysis Intelligence Index | 33–36 | 28.2 (on Mistral's model card) | 20 (on Meta's model card) | 34 |
+| AutomationBench | **75.2** | 54.8 | 48.2 (on Meta's model card) | 65.0 |
+| Terminal-Bench 4.1 | 32.8 | 24.2 | 5.6 | **34.9** |
+| HLE-Diamond | 24.6 | 16.3 | 15.3 | **24.7** |
+| AA-Omniscience, non-hallucination rate | 82% | 53% | 71% | — |
+| τ³-Banking | — | 45.4 | 48.0 | — |
+| GPQA Diamond | — | 92.3 | 90.5 | — |
+| AA-LCR (long context) | — | 79.7 | 82.0 | — |
 
-Sources: Artificial Analysis's model pages and the makers' model cards, December 2026.
+Sources: Artificial Analysis's model pages and the makers' model cards, December 2026. Glimmer's numbers are from
+Meta's model card, at effort `xhigh`.
 
 ## Reading Hebrew documents from images
 
@@ -874,7 +907,8 @@ judge files for the public tasks are in [`extra/proofread/`](extra/proofread).
 - 91% on knowledge, with 9 of 12 on Hebrew literature. It never mixed foreign letters into Hebrew.
 - Weak at reading documents (32 of 42 questions), where it sometimes writes Hebrew backwards.
 - Needs 104 GiB at 4.5 bits, so it barely fits on a 128 GB Mac.
-- With thinking on (hosted): 0.47 errors per 100 words and 93% on knowledge, level with Mistral 5 Nano. It thinks
+- With thinking on (hosted): 0.39–0.47 errors per 100 words (two judgings) and 93% on knowledge, level with Mistral 5
+  Nano. It thinks
   long on code: 7 of 48 code answers needed more than 12,000 tokens.
 
 **Gemma-4-26B-A4B** (MoE, 26B). The best at reading documents, and the judges' first choice out of the box.
@@ -891,8 +925,8 @@ judge files for the public tasks are in [`extra/proofread/`](extra/proofread).
 - 74–75% on knowledge, 3 of 12 on Hebrew literature.
 - Among the Qwen models it transcribes clean documents best, but it too writes Hebrew backwards (5 of 24 pages).
 - Its foreign letters come from the presence penalty in Qwen's default settings ([details](#presence-penalty)).
-- With thinking on, at FP8 (hosted): 1.76 errors per 100 words and 76% on knowledge, far behind Flash-Next and
-  Mistral 5 Nano. It was best on single tool calls (72 of 72).
+- With thinking on, at FP8 (hosted): 1.72–1.76 errors per 100 words and 76% on knowledge, far behind Flash-Next,
+  Mistral 5 Nano and Muse Glimmer 1.5. It was best on single tool calls (72 of 72).
 
 **Qwen4-35B-A3B** (MoE, 35B). Fast, but not an upgrade for Hebrew ([details](#qwen4-vs-qwen38)).
 
@@ -923,12 +957,24 @@ judge files for the public tasks are in [`extra/proofread/`](extra/proofread).
 **Mistral 5 Nano Preview** (MoE preview, 95B, about 7B active). Tested only with thinking on, on Mistral's API, where
 it tied Flash-Next.
 
-- 0.46 errors per 100 words and the best fluency of its round. 94% on knowledge, 8.5 of 12 on Hebrew literature, and
+- 0.27–0.46 errors per 100 words (two judgings) and the best fluency of its round. 94% on knowledge, 8.5 of 12 on Hebrew literature, and
   28 of 28 grammar questions.
 - The best code score (48 of 48), all 42 multi-step runs right, and the fastest of its round on its provider.
 - Its official weights are 63 GB, so it fits on one 80 GB GPU. It is a preview. Companies with more than $1B in
   annual revenue, and model-as-a-service businesses, need a separate agreement with Mistral to use it.
 - Its API does not accept a temperature, so it could not be tested at 0.3.
+
+**Muse Glimmer 1.5** (Meta, dense, 30B). Tested only with thinking on, at FP4 on DeepInfra. Good Hebrew, but behind
+Flash-Next and Mistral 5 Nano.
+
+- 0.78 errors per 100 words: better than the 27B (12 tasks won, 4 lost) and behind Flash-Next and Nano.
+- 89% on knowledge and 12 of 12 on finance, but 4 of 12 on Hebrew literature, where it names the wrong author.
+- 47 of 48 code runs and 41 of 42 multi-step runs right. Asked to send an SMS, it sometimes searched the procedures
+  instead.
+- Apache 2.0, with official 4-bit builds from Meta (NVFP4 and INT4). It also reads images and video, which were not
+  tested here.
+- It ran with the Qwen settings (temperature 0.3, effort `medium`), not Meta's recommended temperature 1.0 and effort
+  `xhigh`. On DeepInfra it was slow: about 105 seconds per writing answer.
 
 **Granite Docling V2** (IBM document converter, 2B and 500M). Reads Hebrew words well, but drops whole fields.
 
@@ -1038,6 +1084,7 @@ Memory depends on the **total** number of parameters, because every expert must 
 | Granite Docling V2 2B | [`ibm-granite/granite-docling-v2-2b-mlx`](https://huggingface.co/ibm-granite/granite-docling-v2-2b-mlx) (IBM's MLX 8-bit build) | — | mlx-vlm 0.8.1; DocLang to markdown with docling-core 2.110.0 |
 | Granite Docling V2 500M | [`ibm-granite/granite-docling-v2-500m-mlx`](https://huggingface.co/ibm-granite/granite-docling-v2-500m-mlx) (IBM's MLX build, BF16) | — | the same |
 | Mistral 5 Nano Preview | hosted only: `mistralai/mistral-5-nano` on OpenRouter (official weights: `mistralai/NemoChonk-Nano-95B-A7B-Preview`) | OpenRouter, Mistral | — |
+| Muse Glimmer 1.5 | hosted only: `meta/muse-glimmer-1.5` on OpenRouter (official weights: `meta-models/Muse-Glimmer-1.5-30B`) | OpenRouter, DeepInfra (FP4) | — |
 | Hosted runs | see [Models tested](#models-tested) | OpenRouter, one provider, no fallback | — |
 
 Hardware: Apple M5 Max, 128 GB unified memory. One model ran at a time.
@@ -1061,8 +1108,10 @@ Hardware: Apple M5 Max, 128 GB unified memory. One model ran at a time.
   Gemma has no setting. Qwen3.8's default `xhigh` thinks longer and may score higher on reasoning. Inkling cannot
   switch its thinking off.
 - **Hosted endpoints cannot be inspected.** OpenRouter lists Featherless as BF16, DeepInfra as FP4 for Inkling and
-  FP8 for the 27B, and Crusoe as BF16. Alibaba and Mistral do not state their precision, and Alibaba's API does not
+  FP8 for the 27B, and Crusoe as BF16. Glimmer on DeepInfra is Meta's FP4 build. Alibaba and Mistral do not state their precision, and Alibaba's API does not
   accept min_p.
+- **Muse Glimmer 1.5 was tested only at FP4 on DeepInfra,** with the Qwen settings rather than Meta's recommended
+  temperature 1.0 and effort `xhigh`. It has not run locally, on documents or on images.
 - **Mistral 5 Nano was tested only on Mistral's API,** with thinking on and Mistral's own sampling. It is a preview
   model. It has not run locally or on documents.
 - **The settings tests used only the 16 writing tasks.** The proofreading pass was tested on the 27B's answers only.
@@ -1142,12 +1191,14 @@ $DPY vision/run_docling.py convert --name granite-docling-v2-2b               # 
 python3 vision/grade_vision.py           # adds Docling to vision/results/summary.json
 python3 vision/facts_kept.py             # key facts kept, every model -> vision/results/facts_kept.json
 
-# Thinking on with tuned settings, hosted: Qwen3.8-27B FP8, Flash-Next and Mistral 5 Nano
+# Thinking on with tuned settings, hosted: Qwen3.8-27B FP8, Flash-Next, Mistral 5 Nano and Muse Glimmer 1.5
 ./run_thinking_hosted.sh
-python grade.py summary_think_hosted.json # -> results/summary_think_hosted.json
-python judge_writing.py build --mode think_tuned --dir judge/think_hosted --models or_q27_fp8 or_fn_alibaba or_m5nano
+python grade.py summary_think_hosted4.json  # -> results/summary_think_hosted4.json
+python judge_writing.py build --mode think_tuned --dir judge/think_hosted4 \
+  --models or_q27_fp8 or_fn_alibaba or_m5nano or_glimmer15   # judge/think_hosted: the first round, without Glimmer
 python grade_knowledge.py build --mode think_tuned --dir judge/knowledge_think_hosted \
   --models or_q27_fp8 or_fn_alibaba or_m5nano
+python grade_knowledge.py build --mode think_tuned --dir judge/knowledge_glimmer --models or_glimmer15
 #   judges as above, then tally each folder
 ./tools/run_tools_hosted.sh              # tools, multi-step tasks and code -> tools/results/tc_or_compare.json
 
@@ -1179,9 +1230,11 @@ have an answer are skipped. The items are already built in `items/` and `vision/
 - `judge/<round>/`: the blind file, both judges' raw scores and the label key. `judge/JUDGE_PROMPT.md` and
   `judge/KNOWLEDGE_JUDGE_PROMPT.md` are the rubrics.
 - `run_thinking_hosted.sh`: the thinking-on round. Its answers are `results/or_*__*__think_tuned.jsonl`, graded in
-  `results/summary_think_hosted.json`, `results/writing_summary_think_hosted.json` and
-  `results/knowledge_summary_knowledge_think_hosted.json`; the judge files are in `judge/think_hosted/` and
-  `judge/knowledge_think_hosted/`.
+  `results/summary_think_hosted4.json`, `results/writing_summary_think_hosted4.json` (all four models),
+  `results/knowledge_summary_knowledge_think_hosted.json` and `results/knowledge_summary_knowledge_glimmer.json`. The
+  judge files are in `judge/think_hosted4/`, `judge/knowledge_think_hosted/` and `judge/knowledge_glimmer/`.
+  `summary_think_hosted.json`, `writing_summary_think_hosted.json` and `judge/think_hosted/` are the first round,
+  before Glimmer was added.
 - `tools/`: the tool and code test. `tc.py` holds the tools, the single-turn requests, the code tasks and their
   graders; `tc_or.py` adds the multi-step tasks with mock tools and runs everything through OpenRouter. Every answer,
   thinking trace and tool call is in `tools/results/`.
